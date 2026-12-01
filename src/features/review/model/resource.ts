@@ -104,7 +104,8 @@ export interface Resource {
   planWarning?: PlanWarning | null;
 }
 
-export type PlanWarningKind = 'overlap' | 'missing_concepts';
+export const planWarningKinds = ['overlap', 'missing_concepts', 'outcome_misaligned', 'previous_unit'] as const;
+export type PlanWarningKind = typeof planWarningKinds[number];
 
 export interface PlanWarning {
   kind: PlanWarningKind;
@@ -116,7 +117,7 @@ export interface PlanWarning {
 export function parsePlanWarning(value: unknown): PlanWarning | null {
   if (!value || typeof value !== 'object') return null;
   const raw = value as Record<string, unknown>;
-  if (raw.kind !== 'overlap' && raw.kind !== 'missing_concepts') return null;
+  if (!planWarningKinds.includes(raw.kind as PlanWarningKind)) return null;
   if (typeof raw.reason !== 'string') return null;
   if (!Array.isArray(raw.developedConcepts) || !raw.developedConcepts.every((c) => typeof c === 'string')) {
     return null;
@@ -125,7 +126,7 @@ export function parsePlanWarning(value: unknown): PlanWarning | null {
     return null;
   }
   return {
-    kind: raw.kind,
+    kind: raw.kind as PlanWarningKind,
     reason: raw.reason,
     developedConcepts: raw.developedConcepts,
     missingOwnConcepts: raw.missingOwnConcepts,

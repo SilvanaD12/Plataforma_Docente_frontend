@@ -7,6 +7,7 @@ import {
   reviewStatusLabel,
   type DiscardReason,
   type DistractorDecision,
+  type PlanWarning,
   type Resource,
 } from '../model/resource';
 import {
@@ -75,6 +76,19 @@ const DECISIONS: { value: DistractorDecision; label: string }[] = [
  * Edición y aprobación de un recurso. Las reglas de qué hacer con cada resultado (conflicto de versión, aprobación
  * bloqueada, vuelta a revisión) están en `model/reviewEditor`; aquí solo se usan.
  */
+function planWarningMessage(warning: PlanWarning) {
+  switch (warning.kind) {
+    case 'overlap':
+      return `Este recurso desarrolla conceptos asignados a otro recurso del plan: ${warning.developedConcepts.join(', ')}.`;
+    case 'missing_concepts':
+      return `Este recurso no desarrolla los conceptos que le asignó el plan: ${warning.missingOwnConcepts.join(', ')}.`;
+    case 'outcome_misaligned':
+      return 'Este recurso no menciona el resultado de aprendizaje elegido ni el tema de la unidad. Revísalo antes de aprobarlo.';
+    case 'previous_unit':
+      return `Este recurso vuelve a explicar conceptos de unidades anteriores: ${warning.developedConcepts.join(', ')}.`;
+  }
+}
+
 export function ResourceEditor({
   resource,
   onSave,
@@ -144,11 +158,7 @@ export function ResourceEditor({
       {planWarning && (
         <div className="alert plan-warning" role="status" aria-label="Aviso pedagógico del plan">
           <div className="plan-warning__body">
-            <p>
-              {planWarning.kind === 'overlap'
-                ? `Este recurso desarrolla conceptos asignados a otro recurso del plan: ${planWarning.developedConcepts.join(', ')}.`
-                : `Este recurso no desarrolla los conceptos que le asignó el plan: ${planWarning.missingOwnConcepts.join(', ')}.`}
-            </p>
+            <p>{planWarningMessage(planWarning)}</p>
             {planWarning.reason && <p className="muted">{planWarning.reason}</p>}
           </div>
         </div>

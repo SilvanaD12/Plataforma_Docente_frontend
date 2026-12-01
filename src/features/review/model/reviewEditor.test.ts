@@ -361,7 +361,7 @@ describe('descartar con motivo', () => {
 });
 
 describe('T014 y F3: validación de modelos y errores de regeneración', () => {
-  it('parsePlanWarning valida estructuras overlap y missing_concepts', () => {
+  it('parsePlanWarning acepta los cuatro tipos de aviso y rechaza uno desconocido', () => {
     const overlap = parsePlanWarning({
       kind: 'overlap',
       reason: 'Se cubren conceptos duplicados.',
@@ -388,6 +388,29 @@ describe('T014 y F3: validación de modelos y errores de regeneración', () => {
       missingOwnConcepts: ['DNS'],
     });
 
+    const misaligned = parsePlanWarning({
+      kind: 'outcome_misaligned',
+      reason: 'Las oraciones citadas no mencionan el resultado elegido.',
+      developedConcepts: [],
+      missingOwnConcepts: [],
+    });
+    expect(misaligned).toMatchObject({ kind: 'outcome_misaligned', reason: 'Las oraciones citadas no mencionan el resultado elegido.' });
+
+    const previous = parsePlanWarning({
+      kind: 'previous_unit',
+      reason: 'TCP ya se trató en la unidad 1.',
+      developedConcepts: ['TCP'],
+      missingOwnConcepts: [],
+    });
+    expect(previous).toEqual({
+      kind: 'previous_unit',
+      reason: 'TCP ya se trató en la unidad 1.',
+      developedConcepts: ['TCP'],
+      missingOwnConcepts: [],
+    });
+
+    expect(parsePlanWarning({ kind: 'unknown_kind', reason: 'x', developedConcepts: [], missingOwnConcepts: [] })).toBeNull();
+    expect(parsePlanWarning({ kind: 'previous_unit', reason: 'x', developedConcepts: [1], missingOwnConcepts: [] })).toBeNull();
     expect(parsePlanWarning(null)).toBeNull();
     expect(parsePlanWarning(undefined)).toBeNull();
     expect(parsePlanWarning({ kind: 'other' })).toBeNull();

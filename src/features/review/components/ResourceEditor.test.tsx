@@ -162,6 +162,32 @@ describe('aviso pedagógico del plan (planWarning)', () => {
     expect(html).toContain('El generador omitió conceptos obligatorios.');
   });
 
+  it('con aviso "outcome_misaligned" muestra su mensaje y el motivo', () => {
+    const html = render(resource({
+      planWarning: {
+        kind: 'outcome_misaligned',
+        reason: 'Las oraciones citadas no mencionan el resultado elegido.',
+        developedConcepts: [],
+        missingOwnConcepts: [],
+      },
+    }));
+    expect(html).toContain('Este recurso no menciona el resultado de aprendizaje elegido ni el tema de la unidad. Revísalo antes de aprobarlo.');
+    expect(html).toContain('Las oraciones citadas no mencionan el resultado elegido.');
+  });
+
+  it('con aviso "previous_unit" muestra los conceptos de unidades anteriores', () => {
+    const html = render(resource({
+      planWarning: {
+        kind: 'previous_unit',
+        reason: 'Ya se trataron en la unidad 1.',
+        developedConcepts: ['TCP', 'Puerto de origen'],
+        missingOwnConcepts: [],
+      },
+    }));
+    expect(html).toContain('Este recurso vuelve a explicar conceptos de unidades anteriores: TCP, Puerto de origen.');
+    expect(html).toContain('Ya se trataron en la unidad 1.');
+  });
+
   it('con planWarning null o indefinido no muestra aviso', () => {
     const html = render(resource({ planWarning: null }));
     expect(html).not.toContain('Aviso pedagógico del plan');

@@ -4,7 +4,7 @@ import type { PlanBusy } from '../hooks/useGenerationPlan';
 import type { GenerationError } from '../model/generationErrors';
 import {
   addConcept, addItem, conceptsOfOtherItems, draftItems, groupItemsByStage, localItemProblems, moveConcept,
-  orderByStage, planActions, planLevelLocalProblem, planStatusLabel, planUpdateBody, problemsByItem, removeConcept,
+  orderByStage, planActions, planLevelLocalProblem, planStatusLabel, planUpdateBody, previousUnitConcepts, problemsByItem, removeConcept,
   removeItem, sameItems, setPurpose, setQuantity, staleConceptMentions, toggleFragment,
   maxConceptLength, maxPurposeLength,
   type DraftPlanItem, type GenerationPlan, type PlanFragment, type UpdateGenerationPlan,
@@ -77,6 +77,7 @@ export function GenerationPlanView({
     ? typesForModality(resourceTypes, plan.inputs.modality)
     : resourceTypes;
   const [lastSession] = plan.sessionContext.previousTypologies;
+  const earlierUnits = previousUnitConcepts(plan);
   const ruleBased = !plan.generator.usesAi || plan.generator.fallback;
   const context: [string, string][] = ([
     ['Tema', plan.inputs.instructions],
@@ -350,6 +351,22 @@ export function GenerationPlanView({
               </li>
             ))}
           </ul>
+        </section>
+      )}
+
+      {earlierUnits.length > 0 && (
+        <section className="stack generation-plan__context" aria-labelledby="plan-previous-units-title" aria-describedby="plan-previous-units-hint">
+          <h3 className="field__label" id="plan-previous-units-title">Conceptos de unidades anteriores</h3>
+          <ul className="generation-list">
+            {earlierUnits.map((unit) => (
+              <li key={unit.unitNumber + unit.unitTitle}>
+                <strong>Unidad {unit.unitNumber} · {unit.unitTitle}</strong>: {unit.concepts.join(', ')}
+              </li>
+            ))}
+          </ul>
+          <p className="field__hint" id="plan-previous-units-hint">
+            Ya se trataron en unidades anteriores. El plan no los vuelve a asignar; los recursos solo los mencionan.
+          </p>
         </section>
       )}
 

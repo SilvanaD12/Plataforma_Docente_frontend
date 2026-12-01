@@ -89,6 +89,35 @@ describe('Pantalla del plan (PLAN-C12)', () => {
     expect(text(html)).toContain('los mismos de la sesión anterior («Sesión 2»)');
   });
 
+  it('muestra los conceptos de unidades anteriores, una línea por unidad, con su texto de ayuda', () => {
+    const html = view(generationPlan({
+      sessionContext: {
+        previousTypologies: [],
+        previousUnitConcepts: [
+          { unitNumber: 1, unitTitle: 'Modelo OSI', concepts: ['Encapsulación', 'Capa de red'] },
+          { unitNumber: 2, unitTitle: 'Direccionamiento IP', concepts: ['Subred'] },
+        ],
+      },
+    }));
+    expect(html).toContain('Conceptos de unidades anteriores');
+    expect(text(html)).toContain('Unidad 1 · Modelo OSI : Encapsulación, Capa de red');
+    expect(text(html)).toContain('Unidad 2 · Direccionamiento IP : Subred');
+    expect(text(html)).toContain('Ya se trataron en unidades anteriores. El plan no los vuelve a asignar; los recursos solo los mencionan.');
+  });
+
+  it('con la lista de unidades anteriores vacía no muestra esa sección', () => {
+    const html = view(generationPlan({ sessionContext: { previousTypologies: [], previousUnitConcepts: [] } }));
+    expect(html).not.toContain('Conceptos de unidades anteriores');
+  });
+
+  it('un plan antiguo sin previousUnitConcepts, o con una forma inválida, se muestra sin esa sección', () => {
+    const old = generationPlan({ sessionContext: { previousTypologies: [] } });
+    expect(view(old)).toContain('Plan de generación');
+    expect(view(old)).not.toContain('Conceptos de unidades anteriores');
+    const invalid = generationPlan({ sessionContext: { previousTypologies: [], previousUnitConcepts: 'x' as never } });
+    expect(view(invalid)).not.toContain('Conceptos de unidades anteriores');
+  });
+
   it('sin referentes, tipologías ni avisos no muestra esas secciones', () => {
     const html = view(generationPlan({ referents: [], sessionContext: { previousTypologies: [] } }));
     expect(html).not.toContain('Referentes');

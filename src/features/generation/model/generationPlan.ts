@@ -89,6 +89,13 @@ export interface PreviousTypology {
   resourceTypes: string[];
 }
 
+/** Conceptos propios de una unidad anterior del curso (PLAN-C16), congelados al crear el plan. */
+export interface PreviousUnitConcepts {
+  unitNumber: number;
+  unitTitle: string;
+  concepts: string[];
+}
+
 export interface PlanGenerator {
   description: string;
   usesAi: boolean;
@@ -108,7 +115,8 @@ export interface GenerationPlan {
   inputs: PlanInputs;
   evidence: { retrievalMode: RetrievalMode | null; retrievedAt: string; fragments: PlanFragment[] };
   referents: Referent[];
-  sessionContext: { previousTypologies: PreviousTypology[] };
+  /** `previousUnitConcepts` es de solo lectura; los planes anteriores a PLAN-C16 no lo traen. */
+  sessionContext: { previousTypologies: PreviousTypology[]; previousUnitConcepts?: PreviousUnitConcepts[] };
   items: PlanItem[];
   validation: { valid: boolean; problems: PlanProblem[] };
   warnings: (PlanWarning | string)[];
@@ -429,4 +437,20 @@ export function isStaleDocument(value: unknown): value is StaleDocument {
   const document = value as Record<string, unknown>;
   return typeof document.documentId === 'string' && typeof document.documentName === 'string'
     && Array.isArray(document.missingFragmentIds);
+}
+
+function isPreviousUnitConcepts(value: unknown): value is PreviousUnitConcepts {
+  if (!value || typeof value !== 'object') return false;
+  const raw = value as Record<string, unknown>;
+  return typeof raw.unitNumber === 'number'
+    && typeof raw.unitTitle === 'string'
+    && Array.isArray(raw.concepts)
+    && raw.concepts.every((concept) => typeof concept === 'string');
+}
+
+/** Conceptos de unidades anteriores del plan. Sin el campo, o con una forma inválida, devuelve `[]`. */
+export function previousUnitConcepts(plan: Pick<GenerationPlan, 'sessionContext'>): PreviousUnitConcepts[] {
+  const value: unknown = plan.sessionContext?.previousUnitConcepts;
+  if (!Array.isArray(value) || !value.every(isPreviousUnitConcepts)) return [];
+  return value.filter((unit) => unit.concepts.length > 0);
 }

@@ -29,7 +29,7 @@ function plan(overrides: Record<string, unknown> = {}) {
       }],
     },
     referents: [],
-    sessionContext: { previousTypologies: [] },
+    sessionContext: { previousTypologies: [], previousUnitConcepts: [] },
     items: [{
       position: 1, stage: 'explain', resourceType: 'glosario', quantity: 2, purpose: 'Fijar los términos de TCP',
       covers: ['puerto de origen', 'control de flujo'], doesNotCover: [], fragmentIds: ['frag-1'],

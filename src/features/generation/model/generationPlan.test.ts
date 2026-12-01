@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { generationPlan, planItem, planTypes } from '../testing/planFixtures';
 import {
+  previousUnitConcepts,
   addConcept, addItem, conceptsOfOtherItems, draftItems, groupItemsByStage, latestOpenPlan, localItemProblems,
   moveConcept, planActions, planLevelLocalProblem, planRequestFromGenerationBody, planRequestFromInputs, planUpdateBody,
   problemsByItem, removeConcept, removeItem, sameItems, setPurpose, setQuantity, staleConceptMentions, toggleFragment, type DraftPlanItem,
@@ -208,5 +209,21 @@ describe('Propósito que menciona conceptos ajenos', () => {
     expect(staleConceptMentions('«Puerto  de origen» y otra vez «puerto de origen»', ['control de flujo'], ['puerto de origen']))
       .toEqual(['Puerto de origen']);
     expect(staleConceptMentions('Sin citas', [], ['puerto de origen'])).toEqual([]);
+  });
+});
+
+describe('previousUnitConcepts', () => {
+  it('devuelve las unidades anteriores del plan', () => {
+    expect(previousUnitConcepts(generationPlan())).toEqual([
+      { unitNumber: 1, unitTitle: 'Modelo OSI', concepts: ['Encapsulación', 'Capa de red'] },
+    ]);
+  });
+
+  it('sin el campo o con una forma inválida devuelve []', () => {
+    expect(previousUnitConcepts({ sessionContext: { previousTypologies: [] } })).toEqual([]);
+    expect(previousUnitConcepts({ sessionContext: { previousTypologies: [], previousUnitConcepts: null as never } })).toEqual([]);
+    expect(previousUnitConcepts({
+      sessionContext: { previousTypologies: [], previousUnitConcepts: [{ unitNumber: '1', unitTitle: 'X', concepts: [] }] as never },
+    })).toEqual([]);
   });
 });

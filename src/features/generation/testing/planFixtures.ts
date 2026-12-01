@@ -67,7 +67,10 @@ export function generationPlan(overrides: Partial<GenerationPlan> = {}): Generat
       ],
     },
     referents: [{ name: 'Andrew Tanenbaum', description: 'Autor de Redes de computadoras', fragmentIds: ['frag-1'] }],
-    sessionContext: { previousTypologies: [{ sessionLabel: 'Sesión 2', usedAt: '2026-11-15T12:00:00Z', resourceTypes: ['pregunta_detonante', 'glosario'] }] },
+    sessionContext: {
+      previousTypologies: [{ sessionLabel: 'Sesión 2', usedAt: '2026-11-15T12:00:00Z', resourceTypes: ['pregunta_detonante', 'glosario'] }],
+      previousUnitConcepts: [{ unitNumber: 1, unitTitle: 'Modelo OSI', concepts: ['Encapsulación', 'Capa de red'] }],
+    },
     items,
     validation: { valid: true, problems: [] },
     warnings: [],

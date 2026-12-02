@@ -34,7 +34,7 @@ export function EvidenceSearchPanel({ onSearch }: EvidenceSearchPanelProps) {
     <section className="card" aria-labelledby="evidence-search-title">
       <h3 className="title" id="evidence-search-title">Búsqueda de evidencia en la unidad</h3>
       <p className="field__hint">
-        Comprueba la relevancia de los fragmentos indexados antes de la generación 5E.
+        Comprueba la relevancia de los fragmentos indexados antes de generar recursos.
       </p>
 
       {error && <p className="alert alert--warn" role="alert">{error}</p>}

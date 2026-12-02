@@ -11,5 +11,6 @@ describe('EvidenceSearchPanel', () => {
     expect(html).toContain('Búsqueda de evidencia en la unidad');
     expect(html).toContain('Términos de búsqueda');
     expect(html).toContain('Buscar evidencias');
+    expect(html).not.toContain('generación 5E');
   });
 });

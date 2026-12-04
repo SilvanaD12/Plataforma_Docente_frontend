@@ -13,6 +13,7 @@ import { defineConfig, devices } from '@playwright/test';
  * - Solo Chromium.
  */
 const port = Number(process.env.PLAYWRIGHT_PORT ?? 5199);
+const chromiumExecutable = process.env.QA09_CHROMIUM_PATH;
 const externalBaseUrl = process.env.PLAYWRIGHT_BASE_URL;
 const baseURL = externalBaseUrl ?? `http://localhost:${port}`;
 
@@ -28,7 +29,7 @@ export default defineConfig({
     screenshot: 'only-on-failure',
   },
   projects: [
-    { name: 'chromium', testIgnore: /[\\/]real[\\/]/, use: { ...devices['Desktop Chrome'] } },
+    { name: 'chromium', testIgnore: /[\\/]real[\\/]/, use: { ...devices['Desktop Chrome'], launchOptions: { executablePath: chromiumExecutable } } },
     {
       name: 'real-backend',
       testDir: './e2e/real',

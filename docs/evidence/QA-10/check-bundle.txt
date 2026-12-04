@@ -1,0 +1,7 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> plataforma-docente-frontend@0.1.0 check:bundle
+> node scripts/check-initial-bundle.mjs
+
+assets/index-BMRBR_YA.js: 70184 bytes gzip
+Initial JavaScript: 70184 bytes gzip. Budget: under 200000 bytes.

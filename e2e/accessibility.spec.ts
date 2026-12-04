@@ -45,11 +45,18 @@ const resource: Resource = {
 
 async function scan(page: Page, screen: string) {
   await test.step(`Axe: ${screen}`, async () => {
-    const { violations } = await new AxeBuilder({ page })
+    const results = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
       .analyze();
 
-    const blocking = violations
+    if (process.env.QA09_ATTACH_AXE === '1') {
+      await test.info().attach(`axe: ${screen}`, {
+        body: JSON.stringify(results, null, 2),
+        contentType: 'application/json',
+      });
+    }
+
+    const blocking = results.violations
       .filter(({ impact }) => impact === 'serious' || impact === 'critical')
       .map(({ id, impact, nodes }) => ({
         id,

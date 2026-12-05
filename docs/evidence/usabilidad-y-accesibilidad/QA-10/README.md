@@ -2,7 +2,7 @@
 
 ## Scripts y criterios
 
-El script [check-initial-bundle.mjs](../../../scripts/check-initial-bundle.mjs) lee el manifiesto de Vite, suma el tamaño gzip del JavaScript de las entradas y sus importaciones estáticas y verifica el límite de **menos de 200.000 bytes**. La segunda comprobación ejecuta `npm audit --audit-level=high`, con fallo si npm reporta vulnerabilidades altas o críticas.
+El script [check-initial-bundle.mjs](../../../../scripts/check-initial-bundle.mjs) lee el manifiesto de Vite, suma el tamaño gzip del JavaScript de las entradas y sus importaciones estáticas y verifica el límite de **menos de 200.000 bytes**. La segunda comprobación ejecuta `npm audit --audit-level=high`, con fallo si npm reporta vulnerabilidades altas o críticas.
 
 ## Entorno
 
@@ -14,10 +14,10 @@ Desde la raíz del frontend, en Bash:
 
 ```bash
 npm ci
-npm run build > docs/evidence/QA-10/build.txt 2>&1
-npm run check:bundle > docs/evidence/QA-10/check-bundle.txt 2>&1
-npm audit --audit-level=high --json > docs/evidence/QA-10/npm-audit.json
-printf '%s\n' "$?" > docs/evidence/QA-10/npm-audit-exit-code.txt
+npm run build > docs/evidence/usabilidad-y-accesibilidad/QA-10/build.txt 2>&1
+npm run check:bundle > docs/evidence/usabilidad-y-accesibilidad/QA-10/check-bundle.txt 2>&1
+npm audit --audit-level=high --json > docs/evidence/usabilidad-y-accesibilidad/QA-10/npm-audit.json
+printf '%s\n' "$?" > docs/evidence/usabilidad-y-accesibilidad/QA-10/npm-audit-exit-code.txt
 ```
 
 El resultado de la auditoría puede cambiar conforme se publiquen avisos de seguridad. El presupuesto comprueba el tamaño inicial del build.

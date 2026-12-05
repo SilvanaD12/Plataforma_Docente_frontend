@@ -2,7 +2,7 @@
 
 ## Script y criterio
 
-[e2e/accessibility.spec.ts](../../../e2e/accessibility.spec.ts) analiza ocho vistas con axe y las etiquetas `wcag2a`, `wcag2aa`, `wcag21a` y `wcag21aa`. La prueba falla si encuentra infracciones serias o críticas. El segundo caso verifica la navegación por teclado, el foco visible y la descarga de Moodle XML.
+[e2e/accessibility.spec.ts](../../../../e2e/accessibility.spec.ts) analiza ocho vistas con axe y las etiquetas `wcag2a`, `wcag2aa`, `wcag21a` y `wcag21aa`. La prueba falla si encuentra infracciones serias o críticas. El segundo caso verifica la navegación por teclado, el foco visible y la descarga de Moodle XML.
 
 ## Entorno
 
@@ -18,8 +18,8 @@ npm ci
 npx playwright install chromium
 QA09_ATTACH_AXE=1 PLAYWRIGHT_PORT=5259 PLAYWRIGHT_JSON_OUTPUT_FILE=test-results/qa09-playwright.json \
   npx playwright test e2e/accessibility.spec.ts --project=chromium --workers=1 --reporter=list,json \
-  2>&1 | tee docs/evidence/QA-09/playwright.txt &&
-node docs/evidence/QA-09/extract-axe.mjs test-results/qa09-playwright.json
+  2>&1 | tee docs/evidence/usabilidad-y-accesibilidad/QA-09/playwright.txt &&
+node docs/evidence/usabilidad-y-accesibilidad/QA-09/extract-axe.mjs test-results/qa09-playwright.json
 ```
 
 La corrida adjunta usó `QA09_CHROMIUM_PATH` para indicar el ejecutable local de Chromium. Con el Chromium que instala Playwright, esa variable se deja sin definir. El comando guarda la salida de consola en `playwright.txt`. El reporte JSON intermedio queda en `test-results/`, que está excluido de Git.

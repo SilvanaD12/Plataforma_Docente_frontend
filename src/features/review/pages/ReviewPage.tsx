@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState, type MouseEvent } from 'react';
 import { Link, useInRouterContext, useOutletContext } from 'react-router-dom';
 import type { UnitContext } from '../../../shared/types/courses';
+import { useResourceTypes } from '../../generation/hooks/useResourceTypes';
 import {
   getDuplicationReport,
   getRegenerationStatus,
@@ -19,7 +20,7 @@ import {
   regenerationProgressNotice,
   waitForRegeneration,
 } from '../model/regenerationView';
-import type { Resource, ReviewStatus } from '../model/resource';
+import type { Resource, ResourceTypeCatalogEntry, ReviewStatus } from '../model/resource';
 import { listFailed, listLoaded, listMessage, replaceResource, type ReviewListState } from '../model/reviewList';
 import {
   REVIEW_SECTIONS,
@@ -61,6 +62,7 @@ interface ReviewPageContentProps {
   onSessionExpired: (token: string) => void;
   exportHref?: string;
   initialReport?: DuplicationReport | null;
+  initialResourceTypes?: readonly ResourceTypeCatalogEntry[];
   initialState?: ReviewListState;
   initialNotice?: { text: string; warn: boolean } | null;
   initialOpenSections?: Record<ReviewStatus, boolean>;
@@ -79,6 +81,7 @@ export function ReviewPageContent({
   onSessionExpired,
   exportHref = '../export',
   initialReport = null,
+  initialResourceTypes = [],
   initialState = { status: 'loading' },
   initialNotice = null,
   initialOpenSections = DEFAULT_OPEN_SECTIONS,
@@ -92,6 +95,8 @@ export function ReviewPageContent({
   // Cuántas veces se volvió a cargar el editor de cada recurso: solo el regenerado, para no perder otros borradores.
   const [remounts, setRemounts] = useState<Record<string, number>>({});
   const [duplicationReport, setDuplicationReport] = useState<DuplicationReport | null>(initialReport);
+  const { types: loadedResourceTypes } = useResourceTypes();
+  const resourceTypes = loadedResourceTypes.length > 0 ? loadedResourceTypes : initialResourceTypes;
   const [openSections, setOpenSections] = useState<Record<ReviewStatus, boolean>>(initialOpenSections);
   const [openCards, setOpenCards] = useState<Record<string, boolean>>(initialOpenCards);
   const [dirtyCards, setDirtyCards] = useState<Record<string, boolean>>({});
@@ -460,6 +465,7 @@ export function ReviewPageContent({
                           <ResourceCard
                             key={`${resource.id}:${remounts[resource.id] ?? 0}`}
                             resource={resource}
+                            resourceTypes={resourceTypes}
                             isOpen={isCardOpen(openCards, resource)}
                             isDirty={Boolean(dirtyCards[resource.id])}
                             closeBlockedWarning={Boolean(closeWarnings[resource.id])}

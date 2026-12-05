@@ -278,4 +278,35 @@ describe('pestaña de revisión', () => {
     // La tarjeta aprobada está cerrada por defecto aunque su sección esté abierta
     expect(html).toContain('<div id="a-1-panel" hidden=""');
   });
+
+  it('muestra el nombre del catálogo en tipos nuevos y usa el respaldo legible cuando el catálogo aún no está disponible', () => {
+    const resources = [
+      resource('n-1', 'Síntesis de protocolos', { type: 'resumen_ideas_clave', stage: 'explain' }),
+    ];
+
+    const withCatalog = renderToStaticMarkup(
+      <ReviewPageContent
+        token="token"
+        unitId="unidad-1"
+        onSessionExpired={() => {}}
+        initialResourceTypes={[{ id: 'resumen_ideas_clave', name: 'Resumen de ideas clave' }]}
+        initialState={{ status: 'ready', resources }}
+      />,
+    );
+    expect(withCatalog).toContain('Resumen de ideas clave');
+    expect(withCatalog).not.toContain('resumen_ideas_clave');
+
+    const withoutCatalog = renderToStaticMarkup(
+      <ReviewPageContent
+        token="token"
+        unitId="unidad-1"
+        onSessionExpired={() => {}}
+        initialResourceTypes={[]}
+        initialState={{ status: 'ready', resources }}
+      />,
+    );
+    expect(withoutCatalog).toContain('Resumen ideas clave');
+    expect(withoutCatalog).not.toContain('resumen_ideas_clave');
+    expect(withoutCatalog).not.toContain('role="alert"');
+  });
 });

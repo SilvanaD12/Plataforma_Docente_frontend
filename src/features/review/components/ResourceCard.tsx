@@ -1,8 +1,9 @@
 import {
   discardReasonLabel,
-  resourceTypeLabel,
+  resourceTypeName,
   stageLabel,
   type Resource,
+  type ResourceTypeCatalogEntry,
 } from '../model/resource';
 import { CitationList } from './CitationList';
 import { ResourceEditor } from './ResourceEditor';
@@ -11,6 +12,7 @@ import '../review.css';
 
 interface ResourceCardProps {
   resource: Resource;
+  resourceTypes?: readonly ResourceTypeCatalogEntry[];
   isOpen: boolean;
   isDirty?: boolean;
   closeBlockedWarning?: boolean;
@@ -30,6 +32,7 @@ interface ResourceCardProps {
  */
 export function ResourceCard({
   resource,
+  resourceTypes = [],
   isOpen,
   isDirty = false,
   closeBlockedWarning = false,
@@ -61,7 +64,7 @@ export function ResourceCard({
           <span className="resource-card__title">{resource.title}</span>
           {' '}
           <span className="resource-card__meta">
-            <span className="review-pill">{resourceTypeLabel(resource.type)}</span>
+            <span className="review-pill">{resourceTypeName(resource.type, resourceTypes)}</span>
             {' '}
             <span className="review-pill">{stageLabel(resource.stage)}</span>
             {' '}

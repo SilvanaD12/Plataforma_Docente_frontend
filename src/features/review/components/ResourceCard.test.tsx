@@ -95,4 +95,38 @@ describe('ResourceCard', () => {
     expect(html).toContain('Cambios sin guardar');
     expect(html).toContain('Guárdalos antes de cerrar la tarjeta.');
   });
+
+  it('muestra el nombre del catálogo para tipos nuevos y el respaldo legible sin guiones bajos si falta', () => {
+    const nuevoRecurso = makeResource({
+      type: 'resumen_ideas_clave',
+      title: 'Ideas clave sobre TCP',
+    });
+
+    const withCatalog = renderToStaticMarkup(
+      <ResourceCard
+        resource={nuevoRecurso}
+        resourceTypes={[{ id: 'resumen_ideas_clave', name: 'Resumen de ideas clave' }]}
+        isOpen={false}
+        onToggle={() => {}}
+        onSave={noop}
+        onReload={noop}
+        onRetry={noop}
+      />,
+    );
+    expect(withCatalog).toContain('Resumen de ideas clave');
+    expect(withCatalog).not.toContain('resumen_ideas_clave');
+
+    const withoutCatalog = renderToStaticMarkup(
+      <ResourceCard
+        resource={nuevoRecurso}
+        isOpen={false}
+        onToggle={() => {}}
+        onSave={noop}
+        onReload={noop}
+        onRetry={noop}
+      />,
+    );
+    expect(withoutCatalog).toContain('Resumen ideas clave');
+    expect(withoutCatalog).not.toContain('resumen_ideas_clave');
+  });
 });

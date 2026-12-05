@@ -254,3 +254,62 @@ test('REV-P5: agrupa por estado, gestiona tarjetas plegables, citas, cambios sin
     mobileAxe.violations.filter((v) => v.impact === 'serious' || v.impact === 'critical'),
   ).toEqual([]);
 });
+
+test('REV-01: carga el catálogo una sola vez en Revisión y muestra el nombre del tipo o respaldo legible si falla', async ({
+  page,
+}) => {
+  await mockApi(page);
+
+  let catalogRequests = 0;
+  await page.route('**/api/v1/resource-types', async (route) => {
+    catalogRequests += 1;
+    await route.fulfill({
+      json: [
+        {
+          id: 'resumen_ideas_clave',
+          name: 'Resumen de ideas clave',
+          singular: 'Resumen de ideas clave',
+          count: ['resumen', 'resúmenes'],
+          stage: 'explain',
+          group: 'Para explicar',
+          format: 'text',
+          hasOptions: false,
+          modalities: ['Textual'],
+        },
+      ],
+    });
+  });
+
+  await page.route(`**/api/v1/units/${UNIT.id}/resources`, async (route) => {
+    await route.fulfill({
+      json: [
+        makeResource('r-new-1', { title: 'Síntesis TCP', type: 'resumen_ideas_clave', stage: 'explain' }),
+        makeResource('r-old-1', { title: 'Pregunta inicial', type: 'pregunta_detonante', stage: 'engage' }),
+      ],
+    });
+  });
+
+  await page.route(`**/api/v1/units/${UNIT.id}/duplication-report*`, async (route) => {
+    await route.fulfill({ json: { threshold: 0.7, comparedPairs: 0, duplicatePairRate: 0, flaggedPairs: [] } });
+  });
+
+  await signIn(page);
+  await page.goto(`${unitPath}/review`);
+
+  const newCard = page.locator('#r-new-1 .resource-card__meta');
+  await expect(newCard).toContainText('Resumen de ideas clave');
+  await expect(newCard).not.toContainText('resumen_ideas_clave');
+  await expect(page.locator('#r-old-1 .resource-card__meta')).toContainText('Pregunta detonante');
+  expect(catalogRequests).toBe(1);
+
+  // Si falla GET /api/v1/resource-types, la página carga sin alerta y muestra el respaldo legible sin guiones bajos
+  await page.route('**/api/v1/resource-types', async (route) => {
+    await route.fulfill({ status: 503, json: { error: { code: 'UNAVAILABLE', message: 'No disponible' } } });
+  });
+
+  await page.reload();
+  await expect(newCard).toContainText('Resumen ideas clave');
+  await expect(newCard).not.toContainText('resumen_ideas_clave');
+  await expect(page.locator('#r-old-1 .resource-card__meta')).toContainText('Pregunta detonante');
+  await expect(page.getByRole('alert')).toHaveCount(0);
+});

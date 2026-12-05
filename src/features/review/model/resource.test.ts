@@ -4,6 +4,7 @@ import {
   discardReasonLabel,
   formatApprovalDate,
   resourceTypeLabel,
+  resourceTypeName,
   reviewStatusLabel,
   stageLabel,
   VERIFICATION_LABELS,
@@ -83,6 +84,19 @@ describe('etiquetas y fecha de aprobación', () => {
     expect(resourceTypeLabel('glosario')).toBe('Glosario');
     expect(resourceTypeLabel('item_opcion_multiple')).toBe('Pregunta de opción múltiple');
     expect(resourceTypeLabel('tipo_nuevo')).toBe('tipo_nuevo');
+  });
+
+  it('resuelve el nombre desde el catálogo, luego desde el mapa fijo y como último recurso humaniza el identificador', () => {
+    const catalog = [
+      { id: 'resumen_ideas_clave', name: 'Resumen de ideas clave' },
+      { id: 'audio_detonante', name: 'Cápsula de audio detonante' },
+    ];
+    expect(resourceTypeName('resumen_ideas_clave', catalog)).toBe('Resumen de ideas clave');
+    expect(resourceTypeName('audio_detonante', catalog)).toBe('Cápsula de audio detonante');
+    expect(resourceTypeName('glosario')).toBe('Glosario');
+    expect(resourceTypeName('item_opcion_multiple', [])).toBe('Pregunta de opción múltiple');
+    expect(resourceTypeName('resumen_ideas_clave', [])).toBe('Resumen ideas clave');
+    expect(resourceTypeName('tipo_desconocido__extra')).toBe('Tipo desconocido extra');
   });
 
   it('formatea decidedAt cuando es una fecha válida y devuelve null si falta o es inválida', () => {

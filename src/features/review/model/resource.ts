@@ -259,6 +259,31 @@ const RESOURCE_TYPE_LABELS: Record<string, string> = {
   completar_espacios: 'Completar espacios',
 };
 
+export interface ResourceTypeCatalogEntry {
+  id: string;
+  name: string;
+}
+
+function humanizeResourceType(type: string): string {
+  const readable = type.replace(/_+/g, ' ').trim();
+  return readable ? readable.charAt(0).toUpperCase() + readable.slice(1) : '';
+}
+
+/**
+ * Resuelve el nombre legible de un tipo de recurso para mostrar al docente:
+ * 1) `name` del catálogo público (`GET /api/v1/resource-types`),
+ * 2) mapa fijo `RESOURCE_TYPE_LABELS` si el catálogo no cargó o no lo incluye,
+ * 3) identificador convertido a texto legible sin guiones bajos.
+ */
+export function resourceTypeName(
+  type: string,
+  catalog: readonly ResourceTypeCatalogEntry[] = [],
+): string {
+  const catalogName = catalog.find((item) => item.id === type)?.name.trim();
+  if (catalogName) return catalogName;
+  return RESOURCE_TYPE_LABELS[type] ?? humanizeResourceType(type);
+}
+
 export function resourceTypeLabel(type: string): string {
   return RESOURCE_TYPE_LABELS[type] ?? type;
 }

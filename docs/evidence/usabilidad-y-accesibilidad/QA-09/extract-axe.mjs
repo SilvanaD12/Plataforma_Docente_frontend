@@ -1,6 +1,6 @@
 import { readFile, writeFile } from 'node:fs/promises';
 
-const [reportPath, outputPath = 'docs/evidence/QA-09/axe-results.json'] = process.argv.slice(2);
+const [reportPath, outputPath = 'docs/evidence/usabilidad-y-accesibilidad/QA-09/axe-results.json'] = process.argv.slice(2);
 if (!reportPath) throw new Error('Pass the Playwright JSON report as the first argument.');
 
 const report = JSON.parse(await readFile(reportPath, 'utf8'));

@@ -1,0 +1,84 @@
+
+Running 2 tests using 2 workers
+
+  x  2 [real-backend] › e2e\real\generation-chat.spec.ts:11:1 › T072: interpreta, edita, planifica y genera un solo pedido en la unidad activa (21.7s)
+  x  1 [real-backend] › e2e\real\moodle-export.spec.ts:37:1 › de la cuenta nueva a la descarga del Moodle XML, validado con el validador del backend (26.6s)
+
+
+  1) [real-backend] › e2e\real\generation-chat.spec.ts:11:1 › T072: interpreta, edita, planifica y genera un solo pedido en la unidad activa 
+
+    Error: expect(locator).toBeChecked() failed
+
+    Locator: getByRole('radio', { name: 'Glosario', exact: true })
+    Expected: checked
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeChecked" getByRole('radio', { name: 'Glosario', exact: true }) with timeout 5000ms
+      - waiting for getByRole('radio', { name: 'Glosario', exact: true })
+
+
+      74 |   await input.fill('Para TCP/IP, quiero dos glosarios');
+      75 |   await interpret.click();
+    > 76 |   await expect(page.getByRole('radio', { name: 'Glosario', exact: true })).toBeChecked();
+         |                                                                            ^
+      77 |
+      78 |   const quantity = page.locator('select[name="quantity"]');
+      79 |   await expect(quantity).toHaveValue('2');
+        at E:\Juan_Ciclo_2026\tallerintegrador\Plataforma_Docente_frontend\e2e\real\generation-chat.spec.ts:76:76
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\generation-chat-T072-inter-c5ca2--pedido-en-la-unidad-activa-real-backend\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\generation-chat-T072-inter-c5ca2--pedido-en-la-unidad-activa-real-backend\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\generation-chat-T072-inter-c5ca2--pedido-en-la-unidad-activa-real-backend\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\generation-chat-T072-inter-c5ca2--pedido-en-la-unidad-activa-real-backend\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [real-backend] › e2e\real\moodle-export.spec.ts:37:1 › de la cuenta nueva a la descarga del Moodle XML, validado con el validador del backend 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('Aprobado', { exact: true })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('Aprobado', { exact: true }) with timeout 5000ms
+      - waiting for getByText('Aprobado', { exact: true })
+
+
+       98 |   }
+       99 |   await page.getByRole('button', { name: 'Aprobar' }).click();
+    > 100 |   await expect(page.getByText('Aprobado', { exact: true })).toBeVisible();
+          |                                                             ^
+      101 |
+      102 |   // Exportación: descargar el Moodle XML desde la interfaz.
+      103 |   await tabs.getByRole('link', { name: 'Exportación' }).click();
+        at E:\Juan_Ciclo_2026\tallerintegrador\Plataforma_Docente_frontend\e2e\real\moodle-export.spec.ts:100:61
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\moodle-export-de-la-cuenta-2436d-on-el-validador-del-backend-real-backend\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\moodle-export-de-la-cuenta-2436d-on-el-validador-del-backend-real-backend\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\moodle-export-de-la-cuenta-2436d-on-el-validador-del-backend-real-backend\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\moodle-export-de-la-cuenta-2436d-on-el-validador-del-backend-real-backend\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    [real-backend] › e2e\real\generation-chat.spec.ts:11:1 › T072: interpreta, edita, planifica y genera un solo pedido en la unidad activa 
+    [real-backend] › e2e\real\moodle-export.spec.ts:37:1 › de la cuenta nueva a la descarga del Moodle XML, validado con el validador del backend 

@@ -1,0 +1,58 @@
+<testsuites id="" name="" tests="21" failures="0" skipped="0" errors="0" time="73.295965">
+<testsuite name="accessibility.spec.ts" timestamp="2026-12-10T02:37:17.378Z" hostname="chromium" tests="2" failures="0" skipped="0" time="47.477" errors="0">
+<testcase name="QA-09: evalúa la accesibilidad de las pantallas del sprint" classname="accessibility.spec.ts" time="33.453">
+</testcase>
+<testcase name="QA-09: navega con teclado y foco visible hasta descargar Moodle XML" classname="accessibility.spec.ts" time="14.024">
+</testcase>
+</testsuite>
+<testsuite name="course-removals.spec.ts" timestamp="2026-12-10T02:37:17.378Z" hostname="chromium" tests="2" failures="0" skipped="0" time="4.935" errors="0">
+<testcase name="envía la unidad retirada y omite los resultados retirados al guardar" classname="course-removals.spec.ts" time="2.311">
+</testcase>
+<testcase name="muestra los vínculos y deshace los retiros sin perder lo editado" classname="course-removals.spec.ts" time="2.624">
+</testcase>
+</testsuite>
+<testsuite name="course-uniqueness.spec.ts" timestamp="2026-12-10T02:37:17.378Z" hostname="chromium" tests="4" failures="0" skipped="0" time="10.932" errors="0">
+<testcase name="CUR-A marca el titulo repetido de una unidad nueva" classname="course-uniqueness.spec.ts" time="1.829">
+</testcase>
+<testcase name="CUR-A marca el cuadro del resultado nuevo cuando su codigo se repite" classname="course-uniqueness.spec.ts" time="3.406">
+</testcase>
+<testcase name="CUR-A marca el texto duplicado de un resultado guardado" classname="course-uniqueness.spec.ts" time="2.802">
+</testcase>
+<testcase name="CUR-A marca el cuadro de un resultado nuevo con texto duplicado" classname="course-uniqueness.spec.ts" time="2.895">
+</testcase>
+</testsuite>
+<testsuite name="demo.spec.ts" timestamp="2026-12-10T02:37:17.378Z" hostname="chromium" tests="4" failures="0" skipped="0" time="10.915" errors="0">
+<testcase name="un inicio de sesión con datos incorrectos muestra el error y no entra" classname="demo.spec.ts" time="1.708">
+</testcase>
+<testcase name="inicia sesión, entra a la unidad y recorre Material, Generación, Revisión y Exportación" classname="demo.spec.ts" time="3.854">
+</testcase>
+<testcase name="el selector de modalidad muestra solo los tipos compatibles" classname="demo.spec.ts" time="3.181">
+</testcase>
+<testcase name="en Exportación, sin recursos aprobados se ve el aviso de NO_APPROVED_RESOURCES con su motivo" classname="demo.spec.ts" time="2.172">
+</testcase>
+</testsuite>
+<testsuite name="generation-plan.spec.ts" timestamp="2026-12-10T02:37:17.378Z" hostname="chromium" tests="1" failures="0" skipped="0" time="7.56" errors="0">
+<testcase name="del chat al plan aprobado: se genera solo desde el plan, nunca con el cuerpo sin plan" classname="generation-plan.spec.ts" time="7.56">
+</testcase>
+</testsuite>
+<testsuite name="review.spec.ts" timestamp="2026-12-10T02:37:17.378Z" hostname="chromium" tests="2" failures="0" skipped="0" time="13.813" errors="0">
+<testcase name="REV-P5: agrupa por estado, gestiona tarjetas plegables, citas, cambios sin guardar, foco y accesibilidad" classname="review.spec.ts" time="10.381">
+</testcase>
+<testcase name="REV-01: carga el catálogo una sola vez en Revisión y muestra el nombre del tipo o respaldo legible si falla" classname="review.spec.ts" time="3.432">
+</testcase>
+</testsuite>
+<testsuite name="unit-overview.spec.ts" timestamp="2026-12-10T02:37:17.378Z" hostname="chromium" tests="6" failures="0" skipped="0" time="14.795" errors="0">
+<testcase name="Resumen sugiere «Añadir material» según el progreso" classname="unit-overview.spec.ts" time="1.949">
+</testcase>
+<testcase name="Resumen sugiere «Procesar material» según el progreso" classname="unit-overview.spec.ts" time="2.803">
+</testcase>
+<testcase name="Resumen sugiere «Ir a Generación» según el progreso" classname="unit-overview.spec.ts" time="2.243">
+</testcase>
+<testcase name="Resumen sugiere «Revisar recursos pendientes» según el progreso" classname="unit-overview.spec.ts" time="2.933">
+</testcase>
+<testcase name="Resumen sugiere «Ver opciones de exportación» según el progreso" classname="unit-overview.spec.ts" time="3.004">
+</testcase>
+<testcase name="Resumen permite reintentar si falla la consulta" classname="unit-overview.spec.ts" time="1.863">
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,996 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="432" failures="0" errors="0" time="2.8854356">
+    <testsuite name="src/app/TeacherWorkspace.test.tsx" timestamp="2026-12-10T02:37:00.812Z" hostname="DESKTOP-UARS5B2" tests="1" failures="0" errors="0" skipped="0" time="0.0333081">
+        <testcase classname="src/app/TeacherWorkspace.test.tsx" name="menú del docente &gt; ofrece «Mis descargas» junto a «Mis cursos», aunque no haya cursos (revisión de Silvana, PR #7)" time="0.0303225">
+            <system-err>
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer&apos;s output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer&apos;s output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10678:5)
+    at NavLinkWithRef (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10757:21)
+    at nav
+    at aside
+    at div
+    at TeacherWorkspace (E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/src/app/TeacherWorkspace.tsx:7:29)
+    at Router (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7183:13)
+    at MemoryRouter (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer&apos;s output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10678:5)
+    at NavLinkWithRef (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10757:21)
+    at nav
+    at aside
+    at div
+    at TeacherWorkspace (E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/src/app/TeacherWorkspace.tsx:7:29)
+    at Router (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7183:13)
+    at MemoryRouter (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
+
+            </system-err>
+        </testcase>
+    </testsuite>
+    <testsuite name="src/shared/api/httpClient.test.ts" timestamp="2026-12-10T02:37:00.818Z" hostname="DESKTOP-UARS5B2" tests="13" failures="0" errors="0" skipped="0" time="0.2475206">
+        <testcase classname="src/shared/api/httpClient.test.ts" name="Cliente HTTP compartido &gt; envía las cabeceras adicionales junto con Authorization y Content-Type" time="0.1595498">
+        </testcase>
+        <testcase classname="src/shared/api/httpClient.test.ts" name="Cliente HTTP compartido &gt; no deja que una cabecera adicional reemplace la sesión" time="0.0014019">
+        </testcase>
+        <testcase classname="src/shared/api/httpClient.test.ts" name="Cliente HTTP compartido &gt; requestWithStatus distingue un pedido nuevo (202) de uno existente (200) y devuelve su cuerpo" time="0.0109357">
+        </testcase>
+        <testcase classname="src/shared/api/httpClient.test.ts" name="Cliente HTTP compartido &gt; requestWithStatus comparte el manejo de 204 y de errores" time="0.0026384">
+        </testcase>
+        <testcase classname="src/shared/api/httpClient.test.ts" name="Cliente HTTP compartido &gt; request sin cabeceras adicionales sigue igual: solo la sesión y sin Content-Type si no hay cuerpo" time="0.0018839">
+        </testcase>
+        <testcase classname="src/shared/api/httpClient.test.ts" name="Cliente HTTP compartido &gt; request devuelve undefined ante un 204 vacío" time="0.0103433">
+        </testcase>
+        <testcase classname="src/shared/api/httpClient.test.ts" name="Cliente HTTP compartido &gt; request lanza ApiError con el message del servidor o uno genérico si no lo hay" time="0.0057666">
+        </testcase>
+        <testcase classname="src/shared/api/httpClient.test.ts" name="cliente HTTP compartido &gt; guarda el código y los detalles del error de la API" time="0.0030604">
+        </testcase>
+        <testcase classname="src/shared/api/httpClient.test.ts" name="cliente HTTP compartido &gt; sin código ni detalles en la respuesta, quedan sin definir" time="0.002164">
+        </testcase>
+        <testcase classname="src/shared/api/httpClient.test.ts" name="cliente HTTP compartido &gt; se sigue pudiendo crear con estado y mensaje, como hasta ahora" time="0.0071195">
+        </testcase>
+        <testcase classname="src/shared/api/httpClient.test.ts" name="descarga de archivos &gt; devuelve el archivo y el nombre que manda el servidor" time="0.003969">
+        </testcase>
+        <testcase classname="src/shared/api/httpClient.test.ts" name="descarga de archivos &gt; sin Content-Disposition el nombre queda sin definir" time="0.0011231">
+        </testcase>
+        <testcase classname="src/shared/api/httpClient.test.ts" name="descarga de archivos &gt; un error trae el código y los detalles, como en las demás solicitudes" time="0.0008749">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/auth/api/authApi.test.ts" timestamp="2026-12-10T02:37:00.823Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.0933746">
+        <testcase classname="src/features/auth/api/authApi.test.ts" name="API de autenticación &gt; inicia sesión sin enviar un token anterior" time="0.0723169">
+        </testcase>
+        <testcase classname="src/features/auth/api/authApi.test.ts" name="API de autenticación &gt; crea una cuenta y devuelve su sesión" time="0.0021083">
+        </testcase>
+        <testcase classname="src/features/auth/api/authApi.test.ts" name="API de autenticación &gt; consulta el perfil con el token de la sesión" time="0.0043205">
+        </testcase>
+        <testcase classname="src/features/auth/api/authApi.test.ts" name="API de autenticación &gt; cierra la sesión con el token y acepta la respuesta sin cuerpo" time="0.0020044">
+        </testcase>
+        <testcase classname="src/features/auth/api/authApi.test.ts" name="API de autenticación &gt; conserva el estado y el mensaje de error del backend" time="0.0028181">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/auth/api/sessionStore.test.ts" timestamp="2026-12-10T02:37:00.825Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.0093291">
+        <testcase classname="src/features/auth/api/sessionStore.test.ts" name="almacenamiento de sesión &gt; persiste el token fuera de la pestaña que inició sesión" time="0.002698">
+        </testcase>
+        <testcase classname="src/features/auth/api/sessionStore.test.ts" name="almacenamiento de sesión &gt; migra el token de una pestaña abierta antes de la actualización" time="0.0026924">
+        </testcase>
+        <testcase classname="src/features/auth/api/sessionStore.test.ts" name="almacenamiento de sesión &gt; usa el almacenamiento de la pestaña si el persistente está bloqueado" time="0.0007066">
+        </testcase>
+        <testcase classname="src/features/auth/api/sessionStore.test.ts" name="almacenamiento de sesión &gt; prioriza la sesión persistente y retira una copia antigua de la pestaña" time="0.0004206">
+        </testcase>
+        <testcase classname="src/features/auth/api/sessionStore.test.ts" name="almacenamiento de sesión &gt; conserva un token más reciente al limpiar el de una sesión anterior" time="0.0004779">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/courses/api/coursesApi.test.ts" timestamp="2026-12-10T02:37:00.826Z" hostname="DESKTOP-UARS5B2" tests="6" failures="0" errors="0" skipped="0" time="0.0672274">
+        <testcase classname="src/features/courses/api/coursesApi.test.ts" name="API de cursos &gt; elimina el curso con el token y acepta una respuesta 204 vacía" time="0.0436815">
+        </testcase>
+        <testcase classname="src/features/courses/api/coursesApi.test.ts" name="API de cursos &gt; carga los cursos y sus unidades con el token de la sesión" time="0.0123682">
+        </testcase>
+        <testcase classname="src/features/courses/api/coursesApi.test.ts" name="API de cursos &gt; distingue una sesión vencida para devolver al docente al acceso" time="0.0024477">
+        </testcase>
+        <testcase classname="src/features/courses/api/coursesApi.test.ts" name="API de cursos &gt; envía el curso con sus unidades y devuelve los identificadores del servidor" time="0.0016605">
+        </testcase>
+        <testcase classname="src/features/courses/api/coursesApi.test.ts" name="API de cursos &gt; conserva el mensaje de conflicto si el código ya existe" time="0.0009244">
+        </testcase>
+        <testcase classname="src/features/courses/api/coursesApi.test.ts" name="API de cursos &gt; actualiza el curso existente con sus identificadores mediante PUT" time="0.0014608">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/courses/model/courseForm.test.ts" timestamp="2026-12-10T02:37:00.828Z" hostname="DESKTOP-UARS5B2" tests="3" failures="0" errors="0" skipped="0" time="0.012679">
+        <testcase classname="src/features/courses/model/courseForm.test.ts" name="Formulario de cursos &gt; normaliza los datos y deja que el servidor numere los resultados sin código" time="0.0051322">
+        </testcase>
+        <testcase classname="src/features/courses/model/courseForm.test.ts" name="Formulario de cursos &gt; exige un curso con al menos una unidad y un título por unidad" time="0.0009568">
+        </testcase>
+        <testcase classname="src/features/courses/model/courseForm.test.ts" name="Formulario de cursos &gt; conserva los identificadores guardados y omite los de las unidades y resultados nuevos" time="0.0010159">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/export/api/exportApi.test.ts" timestamp="2026-12-10T02:37:00.829Z" hostname="DESKTOP-UARS5B2" tests="4" failures="0" errors="0" skipped="0" time="0.0644873">
+        <testcase classname="src/features/export/api/exportApi.test.ts" name="API de exportación &gt; pide el archivo del formato elegido con todos los recursos que cumplen (REV-C7)" time="0.0543844">
+        </testcase>
+        <testcase classname="src/features/export/api/exportApi.test.ts" name="API de exportación &gt; si el servidor no manda el nombre, usa uno con la extensión del formato" time="0.0019227">
+        </testcase>
+        <testcase classname="src/features/export/api/exportApi.test.ts" name="API de exportación &gt; el 422 NO_APPROVED_RESOURCES expone los motivos de details (REV-C7)" time="0.0025795">
+        </testcase>
+        <testcase classname="src/features/export/api/exportApi.test.ts" name="API de exportación &gt; lee el historial del docente y muestra «Curso eliminado» cuando courseName es null (REV-C9)" time="0.0027771">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/export/model/exportView.test.ts" timestamp="2026-12-10T02:37:00.831Z" hostname="DESKTOP-UARS5B2" tests="11" failures="0" errors="0" skipped="0" time="0.1432433">
+        <testcase classname="src/features/export/model/exportView.test.ts" name="formatos de exportación &gt; ofrece SCORM, Moodle y el documento de la unidad" time="0.0065662">
+        </testcase>
+        <testcase classname="src/features/export/model/exportView.test.ts" name="motivo cuando no se puede exportar &gt; formatea motivos de exclusión en singular y plural" time="0.0085567">
+        </testcase>
+        <testcase classname="src/features/export/model/exportView.test.ts" name="motivo cuando no se puede exportar &gt; sin details muestra el message de la API (acordado con Silvana)" time="0.0103048">
+        </testcase>
+        <testcase classname="src/features/export/model/exportView.test.ts" name="motivo cuando no se puede exportar &gt; con details mal formados también usa solo el message" time="0.0040995">
+        </testcase>
+        <testcase classname="src/features/export/model/exportView.test.ts" name="motivo cuando no se puede exportar &gt; nombra cada motivo del filtro común" time="0.0011232">
+        </testcase>
+        <testcase classname="src/features/export/model/exportView.test.ts" name="motivo cuando no se puede exportar &gt; una sesión vencida devuelve al acceso" time="0.0008908">
+        </testcase>
+        <testcase classname="src/features/export/model/exportView.test.ts" name="motivo cuando no se puede exportar &gt; un fallo de conexión muestra el mensaje general" time="0.0005272">
+        </testcase>
+        <testcase classname="src/features/export/model/exportView.test.ts" name="historial de descargas &gt; cada fila tiene fecha, formato, archivo, curso y unidad (REV-C9)" time="0.0112614">
+        </testcase>
+        <testcase classname="src/features/export/model/exportView.test.ts" name="historial de descargas &gt; un curso borrado conserva su nombre en los registros nuevos" time="0.0031409">
+        </testcase>
+        <testcase classname="src/features/export/model/exportView.test.ts" name="historial de descargas &gt; sin datos del curso (registros antiguos de un curso borrado) dice «Curso eliminado»" time="0.0006648">
+        </testcase>
+        <testcase classname="src/features/export/model/exportView.test.ts" name="historial de descargas &gt; avisa mientras carga, si falla y si está vacío" time="0.0008808">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/export/pages/DownloadsPage.test.tsx" timestamp="2026-12-10T02:37:00.834Z" hostname="DESKTOP-UARS5B2" tests="3" failures="0" errors="0" skipped="0" time="0.0235237">
+        <testcase classname="src/features/export/pages/DownloadsPage.test.tsx" name="página «Mis descargas» &gt; carga el historial del docente sin depender de un curso ni de una unidad (REV-C9)" time="0.0124601">
+        </testcase>
+        <testcase classname="src/features/export/pages/DownloadsPage.test.tsx" name="página «Mis descargas» &gt; explica que las descargas se conservan aunque se borre el curso" time="0.0018451">
+        </testcase>
+        <testcase classname="src/features/export/pages/DownloadsPage.test.tsx" name="página «Mis descargas» &gt; no muestra textos de proveedores ni del modelo 5E" time="0.0052323">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/export/pages/ExportPage.test.tsx" timestamp="2026-12-10T02:37:00.837Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.0250869">
+        <testcase classname="src/features/export/pages/ExportPage.test.tsx" name="pestaña de exportación &gt; ofrece un botón por formato y carga el historial" time="0.0146401">
+        </testcase>
+        <testcase classname="src/features/export/pages/ExportPage.test.tsx" name="pestaña de exportación &gt; explica qué recursos entran en el archivo" time="0.0011582">
+        </testcase>
+        <testcase classname="src/features/export/pages/ExportPage.test.tsx" name="pestaña de exportación &gt; no muestra textos de proveedores ni del modelo 5E" time="0.0012021">
+        </testcase>
+        <testcase classname="src/features/export/pages/ExportPage.test.tsx" name="pestaña de exportación &gt; renderiza la vista previa SCORM con sandbox=&quot;allow-scripts&quot; y recursos excluidos formateados" time="0.0022282">
+        </testcase>
+        <testcase classname="src/features/export/pages/ExportPage.test.tsx" name="pestaña de exportación &gt; no muestra el modal de vista previa cuando initialPreview es null" time="0.0014224">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/generation/api/generationApi.test.ts" timestamp="2026-12-10T02:37:00.838Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.0562319">
+        <testcase classname="src/features/generation/api/generationApi.test.ts" name="API de pedidos de generación &gt; crea el pedido con la clave de idempotencia y la sesión, y lo marca como nuevo con 202" time="0.0461089">
+        </testcase>
+        <testcase classname="src/features/generation/api/generationApi.test.ts" name="API de pedidos de generación &gt; devuelve el pedido existente sin marcarlo como nuevo con 200" time="0.001111">
+        </testcase>
+        <testcase classname="src/features/generation/api/generationApi.test.ts" name="API de pedidos de generación &gt; conserva el status y el message de una clave reutilizada con otros datos" time="0.0027997">
+        </testcase>
+        <testcase classname="src/features/generation/api/generationApi.test.ts" name="API de pedidos de generación &gt; consulta un pedido por su identificador" time="0.0020764">
+        </testcase>
+        <testcase classname="src/features/generation/api/generationApi.test.ts" name="API de pedidos de generación &gt; lista los pedidos activos de la unidad" time="0.0011228">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/generation/api/generationPlansApi.test.ts" timestamp="2026-12-10T02:37:00.842Z" hostname="DESKTOP-UARS5B2" tests="11" failures="0" errors="0" skipped="0" time="0.0581519">
+        <testcase classname="src/features/generation/api/generationPlansApi.test.ts" name="API de planes de generación &gt; POST /generation-plans envía la clave y el cuerpo, y marca el plan como nuevo con 201" time="0.0446743">
+        </testcase>
+        <testcase classname="src/features/generation/api/generationPlansApi.test.ts" name="API de planes de generación &gt; con la misma clave y el mismo cuerpo devuelve el plan existente (200)" time="0.0008511">
+        </testcase>
+        <testcase classname="src/features/generation/api/generationPlansApi.test.ts" name="API de planes de generación &gt; INSUFFICIENT_EVIDENCE conserva el código y el mensaje del servidor" time="0.0029075">
+        </testcase>
+        <testcase classname="src/features/generation/api/generationPlansApi.test.ts" name="API de planes de generación &gt; GET /generation-plans lista los planes de la unidad, con filtros opcionales" time="0.001911">
+        </testcase>
+        <testcase classname="src/features/generation/api/generationPlansApi.test.ts" name="API de planes de generación &gt; GET /generation-plans/{id} consulta un plan con el id codificado" time="0.0008515">
+        </testcase>
+        <testcase classname="src/features/generation/api/generationPlansApi.test.ts" name="API de planes de generación &gt; PUT /generation-plans/{id} envía expectedVersion y los ítems" time="0.0007678">
+        </testcase>
+        <testcase classname="src/features/generation/api/generationPlansApi.test.ts" name="API de planes de generación &gt; PUT con otra versión conserva PLAN_VERSION_CONFLICT" time="0.0004681">
+        </testcase>
+        <testcase classname="src/features/generation/api/generationPlansApi.test.ts" name="API de planes de generación &gt; POST /generation-plans/{id}/approve envía la versión revisada" time="0.0008638">
+        </testcase>
+        <testcase classname="src/features/generation/api/generationPlansApi.test.ts" name="API de planes de generación &gt; approve con PLAN_INVALID trae los problemas en details" time="0.0009925">
+        </testcase>
+        <testcase classname="src/features/generation/api/generationPlansApi.test.ts" name="API de planes de generación &gt; POST /generation-requests con {planId, planVersion} y la clave de idempotencia" time="0.0011725">
+        </testcase>
+        <testcase classname="src/features/generation/api/generationPlansApi.test.ts" name="API de planes de generación &gt; PLAN_EVIDENCE_STALE al generar trae los documentos afectados" time="0.0005656">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/generation/api/resourceTypesApi.test.ts" timestamp="2026-12-10T02:37:00.845Z" hostname="DESKTOP-UARS5B2" tests="2" failures="0" errors="0" skipped="0" time="0.1030238">
+        <testcase classname="src/features/generation/api/resourceTypesApi.test.ts" name="API de tipos de recurso &gt; carga el catálogo público sin enviar la sesión" time="0.0939933">
+        </testcase>
+        <testcase classname="src/features/generation/api/resourceTypesApi.test.ts" name="API de tipos de recurso &gt; conserva el mensaje del servidor si el catálogo no está disponible" time="0.006286">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/generation/components/components.test.tsx" timestamp="2026-12-10T02:37:00.846Z" hostname="DESKTOP-UARS5B2" tests="17" failures="0" errors="0" skipped="0" time="0.1731048">
+        <testcase classname="src/features/generation/components/components.test.tsx" name="Formulario de generación &gt; ofrece los tipos del catálogo por etapa, con casillas en modo secuencia" time="0.0338037">
+        </testcase>
+        <testcase classname="src/features/generation/components/components.test.tsx" name="Formulario de generación &gt; usa un solo tipo en modo individual y bloquea el resto al llegar a 8 en secuencia" time="0.0235351">
+        </testcase>
+        <testcase classname="src/features/generation/components/components.test.tsx" name="Formulario de generación &gt; filters the modality catalog and disables submission without a compatible selection" time="0.0057883">
+        </testcase>
+        <testcase classname="src/features/generation/components/components.test.tsx" name="Formulario de generación &gt; keeps the multiple-choice selection when switching to Gamificado" time="0.0058886">
+        </testcase>
+        <testcase classname="src/features/generation/components/components.test.tsx" name="Formulario de generación &gt; avisa si el catálogo no cargó y no permite enviar" time="0.0059251">
+        </testcase>
+        <testcase classname="src/features/generation/components/components.test.tsx" name="Progreso de la generación &gt; muestra los pasos en el orden de las etapas con su estado, recursos verificados y rechazos" time="0.0075584">
+        </testcase>
+        <testcase classname="src/features/generation/components/components.test.tsx" name="Progreso de la generación &gt; muestra la verificación insuficiente y la omite si solo se conocen los ids" time="0.003447">
+        </testcase>
+        <testcase classname="src/features/generation/components/components.test.tsx" name="Errores al iniciar la generación &gt; enlaza con Material solo cuando falta material procesado" time="0.0073045">
+        </testcase>
+        <testcase classname="src/features/generation/components/components.test.tsx" name="Errores al iniciar la generación &gt; ofrece un pedido nuevo con una clave reutilizada y reintentar ante un fallo de red" time="0.0055118">
+        </testcase>
+        <testcase classname="src/features/generation/components/components.test.tsx" name="Errores al iniciar la generación &gt; muestra el motivo del fallo del pedido" time="0.0024697">
+        </testcase>
+        <testcase classname="src/features/generation/components/components.test.tsx" name="Errores al iniciar la generación &gt; ofrece crear un pedido nuevo cuando el pedido se interrumpió" time="0.0325669">
+        </testcase>
+        <testcase classname="src/features/generation/components/components.test.tsx" name="Avisos de respaldo &gt; no muestra nada sin respaldo o con retrievalMode nulo" time="0.0025991">
+        </testcase>
+        <testcase classname="src/features/generation/components/components.test.tsx" name="Avisos de respaldo &gt; distingue el respaldo de búsqueda del respaldo de redacción" time="0.0019717">
+        </testcase>
+        <testcase classname="src/features/generation/components/components.test.tsx" name="Vista previa del pedido (HU-040) &gt; muestra una fila por paso en el orden de las etapas, el contexto elegido y el total" time="0.0124056">
+        </testcase>
+        <testcase classname="src/features/generation/components/components.test.tsx" name="Vista previa del pedido (HU-040) &gt; tiene un encabezado enfocable y los dos botones reales" time="0.0012611">
+        </testcase>
+        <testcase classname="src/features/generation/components/components.test.tsx" name="Vista previa del pedido (HU-040) &gt; bloquea ambos botones mientras se arma el plan" time="0.001246">
+        </testcase>
+        <testcase classname="src/features/generation/components/components.test.tsx" name="Vista previa del pedido (HU-040) &gt; el formulario muestra «Planificar» y no abre la vista previa al renderizarse" time="0.0016137">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/generation/components/generationPlan.test.tsx" timestamp="2026-12-10T02:37:00.850Z" hostname="DESKTOP-UARS5B2" tests="27" failures="0" errors="0" skipped="0" time="0.3308669">
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Pantalla del plan (PLAN-C12) &gt; muestra los ítems agrupados por etapa con su nombre, tipo, cantidad y propósito" time="0.1568179">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Pantalla del plan (PLAN-C12) &gt; los conceptos propios se editan y los de otros ítems son de solo lectura" time="0.0069981">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Pantalla del plan (PLAN-C12) &gt; muestra los fragmentos de cada ítem con su texto y la evidencia completa" time="0.0076834">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Pantalla del plan (PLAN-C12) &gt; muestra los referentes, las tipologías anteriores y el aviso de tipología repetida" time="0.0042055">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Pantalla del plan (PLAN-C12) &gt; muestra los conceptos de unidades anteriores, una línea por unidad, con su texto de ayuda" time="0.0036816">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Pantalla del plan (PLAN-C12) &gt; con la lista de unidades anteriores vacía no muestra esa sección" time="0.0029516">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Pantalla del plan (PLAN-C12) &gt; un plan antiguo sin previousUnitConcepts, o con una forma inválida, se muestra sin esa sección" time="0.0112515">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Pantalla del plan (PLAN-C12) &gt; sin referentes, tipologías ni avisos no muestra esas secciones" time="0.0028407">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Pantalla del plan (PLAN-C12) &gt; avisa cuando el plan lo armó el planificador por reglas, con el motivo y los intentos" time="0.0094673">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Propósito que menciona conceptos de otro ítem &gt; avisa debajo del propósito, sin cambiarlo, cuando cita un concepto que es de otro ítem" time="0.0039384">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Propósito que menciona conceptos de otro ítem &gt; no avisa si el propósito solo cita conceptos propios" time="0.0033003">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Problemas junto a cada ítem &gt; muestra cada problema de validación en su ítem y los del plan arriba" time="0.005062">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Problemas junto a cada ítem &gt; con PLAN_INVALID al aprobar, muestra los problemas del error junto a sus ítems" time="0.0044811">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Aprobar y generar (PLAN-C13) &gt; borrador válido: se aprueba, «Generar» deshabilitado" time="0.0032992">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Aprobar y generar (PLAN-C13) &gt; borrador inválido: no se aprueba ni se genera" time="0.003417">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Aprobar y generar (PLAN-C13) &gt; aprobado: «Generar» habilitado" time="0.0069474">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Aprobar y generar (PLAN-C13) &gt; mientras se envía el pedido o se guarda, nada se habilita" time="0.0055362">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Aprobar y generar (PLAN-C13) &gt; un plan usado no se edita ni se genera" time="0.0031252">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Conflictos y material que cambió &gt; PLAN_VERSION_CONFLICT ofrece recargar el plan" time="0.0035572">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Conflictos y material que cambió &gt; PLAN_EVIDENCE_STALE al generar explica qué documentos cambiaron y ofrece planificar de nuevo" time="0.0035137">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Conflictos y material que cambió &gt; PLAN_VERSION_CONFLICT al generar también ofrece recargar el plan" time="0.0006789">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Conflictos y material que cambió &gt; PLAN_REQUIRED pide planificar primero, con un botón para hacerlo con los mismos datos" time="0.0004673">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Recargar la pantalla (PLAN-C14) &gt; el plan recuperado de la lista se muestra con sus cambios guardados" time="0.0030227">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="«Planificar» como acción principal del formulario &gt; el botón principal es «Planificar» y el formulario no ofrece «Generar»" time="0.0039858">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="«Planificar» como acción principal del formulario &gt; mientras se arma el plan, el formulario queda bloqueado" time="0.0012004">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="«Planificar» como acción principal del formulario &gt; el formulario no tiene ninguna salida para enviar un pedido sin plan" time="0.0011045">
+        </testcase>
+        <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Ningún texto menciona la metodología (PLAN-R8) &gt; los textos de la pantalla de Generación no dicen «5E»" time="0.0641367">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/generation/hooks/generationStorage.test.ts" timestamp="2026-12-10T02:37:00.858Z" hostname="DESKTOP-UARS5B2" tests="3" failures="0" errors="0" skipped="0" time="0.0092402">
+        <testcase classname="src/features/generation/hooks/generationStorage.test.ts" name="Pedido guardado por unidad &gt; guarda, lee y limpia el pedido bajo generation:{unitId}" time="0.0041677">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/generationStorage.test.ts" name="Pedido guardado por unidad &gt; ignora valores dañados o con otra forma" time="0.00098">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/generationStorage.test.ts" name="Pedido guardado por unidad &gt; no falla si el navegador bloquea el almacenamiento" time="0.0015457">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/generation/hooks/useGenerationPlan.test.ts" timestamp="2026-12-10T02:37:00.859Z" hostname="DESKTOP-UARS5B2" tests="3" failures="0" errors="0" skipped="0" time="0.0535827">
+        <testcase classname="src/features/generation/hooks/useGenerationPlan.test.ts" name="Recuperar el plan al recargar (PLAN-C14) &gt; pide la lista de planes de la unidad y restaura el último borrador con sus cambios guardados" time="0.0493413">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useGenerationPlan.test.ts" name="Recuperar el plan al recargar (PLAN-C14) &gt; no restaura un plan ya usado ni nada si la unidad no tiene planes" time="0.00144">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useGenerationPlan.test.ts" name="Clave de idempotencia del plan &gt; reutiliza la clave solo para reenviar el mismo cuerpo tras un fallo de red" time="0.0007354">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/generation/hooks/useGenerationRequest.test.ts" timestamp="2026-12-10T02:37:00.860Z" hostname="DESKTOP-UARS5B2" tests="14" failures="0" errors="0" skipped="0" time="0.036069">
+        <testcase classname="src/features/generation/hooks/useGenerationRequest.test.ts" name="Consulta periódica &gt; espera 2 s y crece hasta 10 s" time="0.0057039">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useGenerationRequest.test.ts" name="Consulta periódica &gt; se detiene al llegar a un estado final" time="0.00288">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useGenerationRequest.test.ts" name="Consulta periódica &gt; con el estado del POST espera antes de la primera consulta, y no consulta si ya terminó" time="0.0014282">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useGenerationRequest.test.ts" name="Consulta periódica &gt; se detiene al desmontar, aunque una consulta esté en curso" time="0.0012694">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useGenerationRequest.test.ts" name="Consulta periódica &gt; la espera termina en cuanto se aborta la señal" time="0.0018256">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useGenerationRequest.test.ts" name="Consulta periódica &gt; sigue consultando ante fallos de red y se detiene con 404 o 401" time="0.0043264">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useGenerationRequest.test.ts" name="Recuperación al recargar &gt; usa el requestId guardado sin reenviar ni consultar la lista" time="0.0011221">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useGenerationRequest.test.ts" name="Recuperación al recargar &gt; un envío sin respuesta recupera su propio pedido con la clave original aunque haya otro activo" time="0.0058502">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useGenerationRequest.test.ts" name="Recuperación al recargar &gt; si el reenvío crea el pedido (202), también lo vincula a la clave original" time="0.0010983">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useGenerationRequest.test.ts" name="Recuperación al recargar &gt; con 409 IDEMPOTENCY_KEY_REUSED limpia lo guardado, propaga el mensaje y no vincula otro pedido" time="0.0018946">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useGenerationRequest.test.ts" name="Recuperación al recargar &gt; con 400 NO_PROCESSED_MATERIAL limpia lo guardado y propaga el mensaje del servidor" time="0.0009859">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useGenerationRequest.test.ts" name="Recuperación al recargar &gt; limpia lo guardado ante otros rechazos definitivos (404, 422)" time="0.0009648">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useGenerationRequest.test.ts" name="Recuperación al recargar &gt; conserva la clave ante un fallo de red, un 5xx, un 429 o una sesión vencida" time="0.0013823">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useGenerationRequest.test.ts" name="Recuperación al recargar &gt; sin nada guardado usa el pedido activo más reciente, o ninguno" time="0.0007116">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/generation/hooks/useProcessedMaterial.test.ts" timestamp="2026-12-10T02:37:00.863Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.0846407">
+        <testcase classname="src/features/generation/hooks/useProcessedMaterial.test.ts" name="Disponibilidad de material en Generación &gt; consulta solo el estado de la unidad solicitada (false)" time="0.076864">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useProcessedMaterial.test.ts" name="Disponibilidad de material en Generación &gt; consulta solo el estado de la unidad solicitada (false)" time="0.0011621">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useProcessedMaterial.test.ts" name="Disponibilidad de material en Generación &gt; consulta solo el estado de la unidad solicitada (false)" time="0.0011684">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useProcessedMaterial.test.ts" name="Disponibilidad de material en Generación &gt; consulta solo el estado de la unidad solicitada (true)" time="0.0009149">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useProcessedMaterial.test.ts" name="Disponibilidad de material en Generación &gt; distingue una consulta fallida de una unidad sin material" time="0.0017459">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/generation/hooks/useStartGeneration.test.ts" timestamp="2026-12-10T02:37:00.865Z" hostname="DESKTOP-UARS5B2" tests="7" failures="0" errors="0" skipped="0" time="0.0300385">
+        <testcase classname="src/features/generation/hooks/useStartGeneration.test.ts" name="Clave de idempotencia &gt; reutiliza la clave solo para el mismo cuerpo sin respuesta confirmada" time="0.0038839">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useStartGeneration.test.ts" name="Clave de idempotencia &gt; crea claves que cumplen el formato del contrato" time="0.0089788">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useStartGeneration.test.ts" name="Envío del pedido &gt; guarda la clave y el cuerpo antes de enviar y el requestId al confirmar" time="0.0071493">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useStartGeneration.test.ts" name="Envío del pedido &gt; reintenta con la misma clave si falla la red" time="0.0012993">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useStartGeneration.test.ts" name="Envío del pedido &gt; tras agotar los reintentos conserva la clave para reenviarla sin duplicar" time="0.0034109">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useStartGeneration.test.ts" name="Envío del pedido &gt; no reintenta los errores del servidor" time="0.0019158">
+        </testcase>
+        <testcase classname="src/features/generation/hooks/useStartGeneration.test.ts" name="Envío del pedido &gt; con fresh usa otra clave aunque el cuerpo sea el mismo (tras un 409)" time="0.0006708">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/generation/model/generationErrors.test.ts" timestamp="2026-12-10T02:37:00.866Z" hostname="DESKTOP-UARS5B2" tests="7" failures="0" errors="0" skipped="0" time="0.0144575">
+        <testcase classname="src/features/generation/model/generationErrors.test.ts" name="Errores de generación &gt; distingue los errores por el code de la API" time="0.0037059">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationErrors.test.ts" name="Errores de generación &gt; con code, el status no decide: un code desconocido es un error general" time="0.0006225">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationErrors.test.ts" name="Errores de generación &gt; sin code, usa el status solo cuando es inequívoco" time="0.0006273">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationErrors.test.ts" name="Errores de generación &gt; muestra el message del servidor o el mensaje de conexión" time="0.0015392">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationErrors.test.ts" name="Errores de generación &gt; reconoce la sesión vencida" time="0.001388">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationErrors.test.ts" name="Errores de generación &gt; distingue los errores del plan por su code" time="0.001366">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationErrors.test.ts" name="Errores de generación &gt; lee los problemas de PLAN_INVALID y los documentos de PLAN_EVIDENCE_STALE, e ignora detalles con otra forma" time="0.0020252">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/generation/model/generationForm.test.ts" timestamp="2026-12-10T02:37:00.873Z" hostname="DESKTOP-UARS5B2" tests="12" failures="0" errors="0" skipped="0" time="0.0190773">
+        <testcase classname="src/features/generation/model/generationForm.test.ts" name="Formulario de generación &gt; agrupa el catálogo por etapa y omite las etapas vacías" time="0.0038832">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationForm.test.ts" name="Formulario de generación &gt; en modo individual reemplaza el tipo elegido y al cambiar de modo conserva solo el primero" time="0.000598">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationForm.test.ts" name="Formulario de generación &gt; en secuencia agrega y quita tipos sin pasar de 8" time="0.000527">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationForm.test.ts" name="Formulario de generación &gt; arma el cuerpo del pedido en el orden de las etapas, sin repetidos y con el resultado opcional" time="0.0018186">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationForm.test.ts" name="Formulario de generación &gt; envía audiencia y competencia junto al resultado de aprendizaje" time="0.0011206">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationForm.test.ts" name="Formulario de generación &gt; retains compatible types and sends the selected modality" time="0.0012184">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationForm.test.ts" name="Formulario de generación &gt; explica qué falta antes de enviar" time="0.0009615">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationForm.test.ts" name="Borrador del chat de Generación &gt; conserva los campos omitidos" time="0.0005158">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationForm.test.ts" name="Borrador del chat de Generación &gt; limpia el resultado cuando outcomeId es null" time="0.0013483">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationForm.test.ts" name="Borrador del chat de Generación &gt; conserva los tipos seleccionados cuando el borrador no identifica ninguno" time="0.0010101">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationForm.test.ts" name="Borrador del chat de Generación &gt; avisa qué tipo queda fuera y bloquea la vista previa de un pedido parcial" time="0.0012591">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationForm.test.ts" name="Borrador del chat de Generación &gt; muestra la incompatibilidad de una imagen sola y la resuelve al elegir Multimedia" time="0.0006138">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/generation/model/generationPlan.test.ts" timestamp="2026-12-10T02:37:00.875Z" hostname="DESKTOP-UARS5B2" tests="24" failures="0" errors="0" skipped="0" time="0.0250297">
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Mover conceptos entre ítems &gt; pasa el concepto al final del destino y lo quita del origen" time="0.0030315">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Mover conceptos entre ítems &gt; si el destino ya tiene el concepto (sin importar mayúsculas), solo lo quita del origen" time="0.0005159">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Mover conceptos entre ítems &gt; no cambia nada con el mismo ítem, un ítem inexistente o un concepto ajeno" time="0.0004696">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Edición del borrador &gt; agrega conceptos normalizados sin repetirlos y los quita" time="0.0006421">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Edición del borrador &gt; cambia propósito, cantidad y fragmentos solo del ítem indicado" time="0.0011588">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Edición del borrador &gt; agrega un ítem al final de su etapa y lo quita" time="0.0006291">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Edición del borrador &gt; agrupa por etapa con el nombre de la etapa disponible para la pantalla" time="0.0025394">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Cuerpo del PUT &gt; lleva expectedVersion y los ítems en orden de etapa, sin stage ni doesNotCover" time="0.0008682">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Cuerpo del PUT &gt; sin cambios, el borrador es igual al plan guardado" time="0.0005317">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Problemas &gt; bloquea guardar lo que el servidor rechazaría por esquema y lo marca en su ítem" time="0.0011286">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Problemas &gt; une los problemas del servidor a su ítem guardado aunque se quite otro ítem" time="0.0004164">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Acciones según el estado &gt; borrador válido: se aprueba, pero no se genera" time="0.0002298">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Acciones según el estado &gt; borrador inválido o con cambios sin guardar: no se aprueba" time="0.0002029">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Acciones según el estado &gt; aprobado: «Generar» se habilita; con cambios sin guardar, no" time="0.0002554">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Acciones según el estado &gt; usado: nada se edita ni se genera" time="0.0002013">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Crear y recuperar el plan &gt; pide el plan con los mismos datos que el cuerpo de generación del formulario" time="0.000461">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Crear y recuperar el plan &gt; vuelve a planificar con las entradas guardadas del plan" time="0.0002829">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Crear y recuperar el plan &gt; recupera el plan más reciente si sigue en borrador o aprobado" time="0.0065368">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Propósito que menciona conceptos ajenos &gt; señala un concepto citado que se movió a otro ítem" time="0.0008996">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Propósito que menciona conceptos ajenos &gt; señala un concepto citado que se quitó del ítem" time="0.0002217">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Propósito que menciona conceptos ajenos &gt; no señala conceptos propios ni citas que no son conceptos del plan" time="0.00028">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Propósito que menciona conceptos ajenos &gt; compara sin distinguir mayúsculas ni espacios y no repite el aviso" time="0.0001617">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="previousUnitConcepts &gt; devuelve las unidades anteriores del plan" time="0.0003154">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPlan.test.ts" name="previousUnitConcepts &gt; sin el campo o con una forma inválida devuelve []" time="0.000385">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/generation/model/generationPreview.test.ts" timestamp="2026-12-10T02:37:00.880Z" hostname="DESKTOP-UARS5B2" tests="8" failures="0" errors="0" skipped="0" time="0.0195956">
+        <testcase classname="src/features/generation/model/generationPreview.test.ts" name="Vista previa del pedido (HU-040) &gt; muestra los pasos en el mismo orden que el cuerpo del pedido para una selección desordenada" time="0.0046566">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPreview.test.ts" name="Vista previa del pedido (HU-040) &gt; ordena una secuencia que recorre las 5 etapas como el cuerpo del pedido" time="0.0008564">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPreview.test.ts" name="Vista previa del pedido (HU-040) &gt; ordena también un cuerpo armado fuera del formulario, sin cambiarlo" time="0.0018876">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPreview.test.ts" name="Vista previa del pedido (HU-040) &gt; calcula el total como tipos por cantidad" time="0.0007638">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPreview.test.ts" name="Vista previa del pedido (HU-040) &gt; muestra la unidad, el modo y la modalidad" time="0.0015035">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPreview.test.ts" name="Vista previa del pedido (HU-040) &gt; incluye el contexto opcional solo cuando tiene valor" time="0.000981">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPreview.test.ts" name="Confirmación desde la vista previa &gt; el cuerpo confirmado es idéntico al que se armaba sin vista previa" time="0.0019173">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationPreview.test.ts" name="Confirmación desde la vista previa &gt; no abre la vista previa si el pedido tiene un problema" time="0.0004839">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/generation/model/generationRequest.test.ts" timestamp="2026-12-10T02:37:00.882Z" hostname="DESKTOP-UARS5B2" tests="6" failures="0" errors="0" skipped="0" time="0.0056507">
+        <testcase classname="src/features/generation/model/generationRequest.test.ts" name="Pedido de generación &gt; reconoce los estados finales para dejar de consultar" time="0.001846">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationRequest.test.ts" name="Pedido de generación &gt; nombra en español cada estado del pedido y de los pasos" time="0.0008821">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationRequest.test.ts" name="Pedido de generación &gt; nombra la verificación con los mismos textos que Revisión" time="0.0002969">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationRequest.test.ts" name="Pedido de generación &gt; ordena los pasos por posición y cuenta los que ya terminaron" time="0.0003942">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationRequest.test.ts" name="Pedido de generación &gt; identifica solo los pasos redactados por el generador por reglas" time="0.0003261">
+        </testcase>
+        <testcase classname="src/features/generation/model/generationRequest.test.ts" name="Pedido de generación &gt; enlaza cada recurso con la pestaña Revisión de la misma unidad" time="0.0001884">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/materials/api/materialsApi.test.ts" timestamp="2026-12-10T02:37:00.885Z" hostname="DESKTOP-UARS5B2" tests="6" failures="0" errors="0" skipped="0" time="0.0931765">
+        <testcase classname="src/features/materials/api/materialsApi.test.ts" name="API de materiales (MAT-01) &gt; lista los documentos enviando el token de autenticación" time="0.068709">
+        </testcase>
+        <testcase classname="src/features/materials/api/materialsApi.test.ts" name="API de materiales (MAT-01) &gt; procesa el material mediante POST a /process" time="0.0019754">
+        </testcase>
+        <testcase classname="src/features/materials/api/materialsApi.test.ts" name="API de materiales (MAT-01) &gt; elimina un documento con método DELETE" time="0.0068314">
+        </testcase>
+        <testcase classname="src/features/materials/api/materialsApi.test.ts" name="API de materiales (MAT-01) &gt; obtiene los fragmentos asociados a un documento" time="0.0018121">
+        </testcase>
+        <testcase classname="src/features/materials/api/materialsApi.test.ts" name="API de materiales (MAT-01) &gt; importa material desde una URL pública mediante POST a /documents/from-url" time="0.002549">
+        </testcase>
+        <testcase classname="src/features/materials/api/materialsApi.test.ts" name="API de materiales (MAT-01) &gt; ejecuta búsqueda de evidencia por unidad" time="0.002332">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/materials/components/ChunkListModal.test.tsx" timestamp="2026-12-10T02:37:00.887Z" hostname="DESKTOP-UARS5B2" tests="4" failures="0" errors="0" skipped="0" time="0.0257663">
+        <testcase classname="src/features/materials/components/ChunkListModal.test.tsx" name="ChunkListModal &gt; no renderiza nada si isOpen es false" time="0.0142133">
+        </testcase>
+        <testcase classname="src/features/materials/components/ChunkListModal.test.tsx" name="ChunkListModal &gt; renderiza la lista de fragmentos indexados cuando está abierto" time="0.0023443">
+        </testcase>
+        <testcase classname="src/features/materials/components/ChunkListModal.test.tsx" name="ChunkListModal &gt; muestra aviso cuando no hay fragmentos disponibles" time="0.0011793">
+        </testcase>
+        <testcase classname="src/features/materials/components/ChunkListModal.test.tsx" name="ChunkListModal &gt; muestra el mensaje de error dentro del diálogo si la carga falla" time="0.0034823">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/materials/components/DocumentCard.test.tsx" timestamp="2026-12-10T02:37:00.888Z" hostname="DESKTOP-UARS5B2" tests="6" failures="0" errors="0" skipped="0" time="0.0347077">
+        <testcase classname="src/features/materials/components/DocumentCard.test.tsx" name="DocumentCard &gt; renderiza la información del documento en estado registrado" time="0.0259885">
+        </testcase>
+        <testcase classname="src/features/materials/components/DocumentCard.test.tsx" name="DocumentCard &gt; muestra el botón para ver fragmentos cuando el estado es procesado" time="0.0009771">
+        </testcase>
+        <testcase classname="src/features/materials/components/DocumentCard.test.tsx" name="DocumentCard &gt; muestra el mensaje de alerta si el documento está en estado de error" time="0.0010176">
+        </testcase>
+        <testcase classname="src/features/materials/components/DocumentCard.test.tsx" name="DocumentCard &gt; no muestra el conteo de páginas cuando el material es de origen web" time="0.0013528">
+        </testcase>
+        <testcase classname="src/features/materials/components/DocumentCard.test.tsx" name="DocumentCard &gt; muestra el aviso no bloqueante de relevancia con opciones Conservar y Eliminar" time="0.0018995">
+        </testcase>
+        <testcase classname="src/features/materials/components/DocumentCard.test.tsx" name="DocumentCard &gt; muestra el aviso no bloqueante de duplicado entre unidades" time="0.0010988">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/materials/components/EvidenceSearchPanel.test.tsx" timestamp="2026-12-10T02:37:00.890Z" hostname="DESKTOP-UARS5B2" tests="1" failures="0" errors="0" skipped="0" time="0.0193566">
+        <testcase classname="src/features/materials/components/EvidenceSearchPanel.test.tsx" name="EvidenceSearchPanel &gt; renderiza el formulario de consulta de evidencias" time="0.0163512">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/materials/components/MaterialUploadForm.test.tsx" timestamp="2026-12-10T02:37:00.892Z" hostname="DESKTOP-UARS5B2" tests="3" failures="0" errors="0" skipped="0" time="0.0201424">
+        <testcase classname="src/features/materials/components/MaterialUploadForm.test.tsx" name="MaterialUploadForm &gt; renderiza los campos de selección de archivo, tipo de documento y autorización sin mencionar 5E" time="0.0138707">
+        </testcase>
+        <testcase classname="src/features/materials/components/MaterialUploadForm.test.tsx" name="MaterialUploadForm &gt; renderiza el selector de resultados de aprendizaje cuando la unidad los tiene configurados" time="0.0021461">
+        </testcase>
+        <testcase classname="src/features/materials/components/MaterialUploadForm.test.tsx" name="MaterialUploadForm &gt; muestra estado deshabilitado/ocupado mientras se realiza la carga" time="0.0010935">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/materials/components/TopicSearchModal.test.tsx" timestamp="2026-12-10T02:37:00.895Z" hostname="DESKTOP-UARS5B2" tests="2" failures="0" errors="0" skipped="0" time="0.021308">
+        <testcase classname="src/features/materials/components/TopicSearchModal.test.tsx" name="TopicSearchModal &gt; no muestra el diálogo abierto si isOpen es false" time="0.0162911">
+        </testcase>
+        <testcase classname="src/features/materials/components/TopicSearchModal.test.tsx" name="TopicSearchModal &gt; renderiza el formulario de búsqueda de fuente abierta cuando está abierto" time="0.0015893">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/materials/components/UrlImportModal.test.tsx" timestamp="2026-12-10T02:37:00.896Z" hostname="DESKTOP-UARS5B2" tests="2" failures="0" errors="0" skipped="0" time="0.0198247">
+        <testcase classname="src/features/materials/components/UrlImportModal.test.tsx" name="UrlImportModal &gt; no muestra el diálogo abierto si isOpen es false" time="0.0156346">
+        </testcase>
+        <testcase classname="src/features/materials/components/UrlImportModal.test.tsx" name="UrlImportModal &gt; renderiza el formulario de importación desde URL cuando está abierto" time="0.0012543">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/materials/model/materialList.test.ts" timestamp="2026-12-10T02:37:00.897Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.0126161">
+        <testcase classname="src/features/materials/model/materialList.test.ts" name="materialList model &gt; inicializa en estado ready con los documentos dados" time="0.0039611">
+        </testcase>
+        <testcase classname="src/features/materials/model/materialList.test.ts" name="materialList model &gt; detecta expiración de sesión por código 401" time="0.000497">
+        </testcase>
+        <testcase classname="src/features/materials/model/materialList.test.ts" name="materialList model &gt; reemplaza un documento existente si ya estaba en la lista" time="0.000448">
+        </testcase>
+        <testcase classname="src/features/materials/model/materialList.test.ts" name="materialList model &gt; elimina un documento por su id" time="0.0005626">
+        </testcase>
+        <testcase classname="src/features/materials/model/materialList.test.ts" name="materialList model &gt; devuelve el mensaje adecuado según el estado" time="0.0004953">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/materials/model/materialValidation.test.ts" timestamp="2026-12-10T02:37:00.898Z" hostname="DESKTOP-UARS5B2" tests="6" failures="0" errors="0" skipped="0" time="0.0100276">
+        <testcase classname="src/features/materials/model/materialValidation.test.ts" name="materialValidation model &gt; rechaza archivos nulos" time="0.00219">
+        </testcase>
+        <testcase classname="src/features/materials/model/materialValidation.test.ts" name="materialValidation model &gt; rechaza extensiones no soportadas como .docx o .exe" time="0.0007972">
+        </testcase>
+        <testcase classname="src/features/materials/model/materialValidation.test.ts" name="materialValidation model &gt; rechaza archivos que superen los 25 MB" time="0.0004405">
+        </testcase>
+        <testcase classname="src/features/materials/model/materialValidation.test.ts" name="materialValidation model &gt; acepta archivos PDF, PPTX y TXT dentro del límite" time="0.000365">
+        </testcase>
+        <testcase classname="src/features/materials/model/materialValidation.test.ts" name="materialValidation model &gt; valida URLs públicas para importación web" time="0.001133">
+        </testcase>
+        <testcase classname="src/features/materials/model/materialValidation.test.ts" name="materialValidation model &gt; formatea correctamente los tamaños en bytes, KB y MB" time="0.002264">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/materials/pages/MaterialPage.test.tsx" timestamp="2026-12-10T02:37:00.900Z" hostname="DESKTOP-UARS5B2" tests="2" failures="0" errors="0" skipped="0" time="0.1121166">
+        <testcase classname="src/features/materials/pages/MaterialPage.test.tsx" name="pestaña de material y evidencia &gt; renderiza el título y el estado de carga inicial" time="0.0852891">
+        </testcase>
+        <testcase classname="src/features/materials/pages/MaterialPage.test.tsx" name="pestaña de material y evidencia &gt; incluye las secciones principales del módulo" time="0.0100759">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/api/reviewApi.test.ts" timestamp="2026-12-10T02:37:00.902Z" hostname="DESKTOP-UARS5B2" tests="13" failures="0" errors="0" skipped="0" time="0.2032367">
+        <testcase classname="src/features/review/api/reviewApi.test.ts" name="API de revisión &gt; lista los recursos de la unidad con el token de la sesión" time="0.0867786">
+        </testcase>
+        <testcase classname="src/features/review/api/reviewApi.test.ts" name="API de revisión &gt; guarda enviando la versión de la que parte la edición (REV-R12)" time="0.0020988">
+        </testcase>
+        <testcase classname="src/features/review/api/reviewApi.test.ts" name="API de revisión &gt; envía solo lo editable de la revisión, sin los datos que calcula el servidor" time="0.0664487">
+        </testcase>
+        <testcase classname="src/features/review/api/reviewApi.test.ts" name="API de revisión &gt; expone el aviso de que un recurso aprobado volvió a revisión (REV-C1)" time="0.0030183">
+        </testcase>
+        <testcase classname="src/features/review/api/reviewApi.test.ts" name="API de revisión &gt; reconoce el conflicto de versión para pedir recargar el recurso (REV-C14)" time="0.0081608">
+        </testcase>
+        <testcase classname="src/features/review/api/reviewApi.test.ts" name="API de revisión &gt; una aprobación bloqueada también es 409, pero no es un conflicto de versión" time="0.0032085">
+        </testcase>
+        <testcase classname="src/features/review/api/reviewApi.test.ts" name="API de revisión &gt; recarga un recurso desde la lista de su unidad" time="0.0020407">
+        </testcase>
+        <testcase classname="src/features/review/api/reviewApi.test.ts" name="API de revisión &gt; reintenta la comprobación con la versión leída (REV-C3)" time="0.0134458">
+        </testcase>
+        <testcase classname="src/features/review/api/reviewApi.test.ts" name="API de revisión &gt; genera de nuevo la imagen o el audio con lo guardado (REV-C8)" time="0.0021544">
+        </testcase>
+        <testcase classname="src/features/review/api/reviewApi.test.ts" name="API de revisión &gt; regenera el recurso enviando la versión leída (REV-C12)" time="0.0031596">
+        </testcase>
+        <testcase classname="src/features/review/api/reviewApi.test.ts" name="API de revisión &gt; consulta el estado de la última regeneración del recurso (D10)" time="0.0045434">
+        </testcase>
+        <testcase classname="src/features/review/api/reviewApi.test.ts" name="API de revisión &gt; un rechazo de Generación trae su código y su motivo (REV-C13)" time="0.001552">
+        </testcase>
+        <testcase classname="src/features/review/api/reviewApi.test.ts" name="API de revisión &gt; consulta el reporte de duplicidad incluyendo otras unidades del curso por defecto (REV-P4)" time="0.0013294">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/components/CitationList.test.tsx" timestamp="2026-12-10T02:37:00.907Z" hostname="DESKTOP-UARS5B2" tests="4" failures="0" errors="0" skipped="0" time="0.0230297">
+        <testcase classname="src/features/review/components/CitationList.test.tsx" name="CitationList &gt; inicia cerrado por defecto con botón accesible aria-expanded=&quot;false&quot;" time="0.0115288">
+        </testcase>
+        <testcase classname="src/features/review/components/CitationList.test.tsx" name="CitationList &gt; muestra la etiqueta F1, extracto hasta 300 caracteres, ubicación y enlace «Ver fuente»" time="0.0020397">
+        </testcase>
+        <testcase classname="src/features/review/components/CitationList.test.tsx" name="CitationList &gt; oculta «Wikipedia» en documentName mostrando el dominio o «Fuente web»" time="0.0018379">
+        </testcase>
+        <testcase classname="src/features/review/components/CitationList.test.tsx" name="CitationList &gt; muestra aviso cuando el recurso no cita fragmentos del material" time="0.0027619">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/components/ResourceCard.test.tsx" timestamp="2026-12-10T02:37:00.908Z" hostname="DESKTOP-UARS5B2" tests="4" failures="0" errors="0" skipped="0" time="0.0443779">
+        <testcase classname="src/features/review/components/ResourceCard.test.tsx" name="ResourceCard &gt; cerrada muestra solo la cabecera compacta sin montar el editor" time="0.0217934">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceCard.test.tsx" name="ResourceCard &gt; abierta muestra el editor y la sección Fuentes citadas" time="0.0143976">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceCard.test.tsx" name="ResourceCard &gt; en descartados muestra el motivo en la cabecera y con cambios sin guardar muestra el aviso" time="0.0025089">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceCard.test.tsx" name="ResourceCard &gt; muestra el nombre del catálogo para tipos nuevos y el respaldo legible sin guiones bajos si falta" time="0.0017977">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/components/ResourceEditor.test.tsx" timestamp="2026-12-10T02:37:00.909Z" hostname="DESKTOP-UARS5B2" tests="26" failures="0" errors="0" skipped="0" time="0.1131095">
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="editor de un recurso &gt; muestra el título, el enunciado y las alternativas para editar" time="0.0187897">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="editor de un recurso &gt; sin una solicitud en curso, los campos se pueden editar" time="0.0037861">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="editor de un recurso &gt; muestra el estado de revisión del recurso" time="0.0050966">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="editor de un recurso &gt; muestra los bloqueos que informa el servidor y no ofrece aprobar sin cambios" time="0.006128">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="editor de un recurso &gt; mientras haya distractores por decidir, lo indica junto al botón de aprobar" time="0.002518">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="editor de un recurso &gt; muestra el aviso de fiabilidad de un distractor (REV-C4)" time="0.002204">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="editor de un recurso &gt; incluye la insignia de verificación del recurso" time="0.0023587">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="editor de un recurso &gt; no muestra textos de proveedores ni del modelo 5E" time="0.0088349">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="descartar un recurso &gt; un recurso en revisión ofrece descartar eligiendo el motivo" time="0.0030829">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="descartar un recurso &gt; un recurso descartado muestra su motivo y ofrece volver a revisión" time="0.0018007">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="estructura del recurso &gt; una actividad muestra sus elementos para editar; una pregunta no" time="0.0109659">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="multimedia invalidada &gt; muestra el aviso y «Generar de nuevo» en un recurso pendiente (REV-C8)" time="0.0044937">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="regenerar el recurso &gt; un recurso en revisión ofrece «Regenerar» (REV-C12)" time="0.0115099">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="regenerar el recurso &gt; un recurso descartado no lo ofrece" time="0.0012359">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="aviso pedagógico del plan (planWarning) &gt; con aviso &quot;overlap&quot; muestra el texto formateado y el motivo pedagógico" time="0.0016832">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="aviso pedagógico del plan (planWarning) &gt; con aviso &quot;missing_concepts&quot; muestra el texto formateado y el motivo" time="0.0028304">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="aviso pedagógico del plan (planWarning) &gt; con aviso &quot;outcome_misaligned&quot; muestra su mensaje y el motivo" time="0.0025965">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="aviso pedagógico del plan (planWarning) &gt; con aviso &quot;previous_unit&quot; muestra los conceptos de unidades anteriores" time="0.0013685">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="aviso pedagógico del plan (planWarning) &gt; con planWarning null o indefinido no muestra aviso" time="0.0039499">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="aviso pedagógico del plan (planWarning) &gt; con una forma inválida en planWarning no rompe la pantalla y no muestra aviso" time="0.0015233">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="aviso pedagógico del plan (planWarning) &gt; el aviso planWarning no bloquea el botón Aprobar" time="0.0015848">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="rechazo de regeneración por evidencia desactualizada (T014) &gt; con 409 PLAN_EVIDENCE_STALE y dos documentos muestra mensaje y lista con fragmentos faltantes" time="0.0022392">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="rechazo de regeneración por evidencia desactualizada (T014) &gt; con PLAN_EVIDENCE_STALE y details inválido/vacío muestra solo el mensaje sin lista" time="0.0014709">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="rechazo de regeneración por evidencia desactualizada (T014) &gt; otros errores de regeneración siguen mostrándose como antes" time="0.0013634">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="recurso ya aprobado (REV-P5) &gt; si está aprobado y sin cambios oculta el botón Aprobar y muestra «Aprobado el {fecha}»" time="0.0011706">
+        </testcase>
+        <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="recurso ya aprobado (REV-P5) &gt; si un recurso aprobado tiene cambios sin guardar vuelve a mostrar el botón Aprobar" time="0.0013158">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/components/RichTextEditor.test.tsx" timestamp="2026-12-10T02:37:00.914Z" hostname="DESKTOP-UARS5B2" tests="11" failures="0" errors="0" skipped="0" time="0.0469431">
+        <testcase classname="src/features/review/components/RichTextEditor.test.tsx" name="escapeHtml &gt; escapa caracteres especiales HTML" time="0.0053217">
+        </testcase>
+        <testcase classname="src/features/review/components/RichTextEditor.test.tsx" name="initialContent &gt; devuelve párrafo vacío si no hay valores" time="0.0005996">
+        </testcase>
+        <testcase classname="src/features/review/components/RichTextEditor.test.tsx" name="initialContent &gt; prioriza valueHtml cuando está presente" time="0.0003416">
+        </testcase>
+        <testcase classname="src/features/review/components/RichTextEditor.test.tsx" name="initialContent &gt; escapa valueText y no pierde caracteres como &lt; o &gt;" time="0.0007621">
+        </testcase>
+        <testcase classname="src/features/review/components/RichTextEditor.test.tsx" name="initialContent &gt; convierte saltos de párrafo y escapa etiquetas potencialmente maliciosas" time="0.0005517">
+        </testcase>
+        <testcase classname="src/features/review/components/RichTextEditor.test.tsx" name="RichTextEditor en fallback SSR (!editor) &gt; renderiza con role=&quot;textbox&quot;, aria-multiline y aria-busy=&quot;true&quot;" time="0.0163832">
+        </testcase>
+        <testcase classname="src/features/review/components/RichTextEditor.test.tsx" name="RichTextEditor en fallback SSR (!editor) &gt; muestra el texto completo sin evaluar etiquetas ni perder a&lt;b y b&gt;c" time="0.0013738">
+        </testcase>
+        <testcase classname="src/features/review/components/RichTextEditor.test.tsx" name="RichTextEditor en fallback SSR (!editor) &gt; no crea elementos HTML ejecutables ante inyecciones de script o img" time="0.001216">
+        </testcase>
+        <testcase classname="src/features/review/components/RichTextEditor.test.tsx" name="RichTextEditor con editor activo &gt; muestra la barra de herramientas con botones de formato" time="0.0118303">
+        </testcase>
+        <testcase classname="src/features/review/components/RichTextEditor.test.tsx" name="RichTextEditor con editor activo &gt; marca botón activo según estado del editor" time="0.0028842">
+        </testcase>
+        <testcase classname="src/features/review/components/RichTextEditor.test.tsx" name="RichTextEditor con editor activo &gt; deshabilita controles cuando disabled=true" time="0.0021117">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/components/StructureEditor.test.tsx" timestamp="2026-12-10T02:37:00.918Z" hostname="DESKTOP-UARS5B2" tests="3" failures="0" errors="0" skipped="0" time="0.0268893">
+        <testcase classname="src/features/review/components/StructureEditor.test.tsx" name="editor de la estructura &gt; muestra los campos y cada elemento de la lista para editar" time="0.0164811">
+        </testcase>
+        <testcase classname="src/features/review/components/StructureEditor.test.tsx" name="editor de la estructura &gt; en verdadero o falso se elige si cada enunciado es verdadero" time="0.0023426">
+        </testcase>
+        <testcase classname="src/features/review/components/StructureEditor.test.tsx" name="editor de la estructura &gt; con una solicitud en curso los campos quedan desactivados" time="0.005115">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/components/VerificationBadge.test.tsx" timestamp="2026-12-10T02:37:00.921Z" hostname="DESKTOP-UARS5B2" tests="7" failures="0" errors="0" skipped="0" time="0.0411225">
+        <testcase classname="src/features/review/components/VerificationBadge.test.tsx" name="insignia de verificación &gt; muestra el estado vigente sin botones" time="0.0216061">
+        </testcase>
+        <testcase classname="src/features/review/components/VerificationBadge.test.tsx" name="insignia de verificación &gt; muestra el motivo y el botón para reintentar una comprobación pendiente" time="0.0032447">
+        </testcase>
+        <testcase classname="src/features/review/components/VerificationBadge.test.tsx" name="insignia de verificación &gt; con cambios sin guardar, el reintento queda desactivado con su aviso" time="0.0010861">
+        </testcase>
+        <testcase classname="src/features/review/components/VerificationBadge.test.tsx" name="insignia de verificación &gt; sin copia completa muestra el aviso de regenerar en lugar del botón" time="0.0026007">
+        </testcase>
+        <testcase classname="src/features/review/components/VerificationBadge.test.tsx" name="insignia de verificación &gt; un respaldo insuficiente se anuncia como alerta con su motivo" time="0.0015882">
+        </testcase>
+        <testcase classname="src/features/review/components/VerificationBadge.test.tsx" name="insignia de verificación &gt; no muestra textos de proveedores ni del modelo 5E" time="0.0011801">
+        </testcase>
+        <testcase classname="src/features/review/components/VerificationBadge.test.tsx" name="insignia de verificación &gt; en modo compacto muestra solo la etiqueta en un span sin botones anidados" time="0.0031442">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/model/citations.test.ts" timestamp="2026-12-10T02:37:00.923Z" hostname="DESKTOP-UARS5B2" tests="3" failures="0" errors="0" skipped="0" time="0.0079232">
+        <testcase classname="src/features/review/model/citations.test.ts" name="extractCitedFragments &gt; asigna etiquetas F1, F2… según el orden de citas y recorta extractos a 300 caracteres" time="0.0039692">
+        </testcase>
+        <testcase classname="src/features/review/model/citations.test.ts" name="extractCitedFragments &gt; oculta documentName cuando contiene Wikipedia y usa el dominio o «Fuente web»" time="0.0006016">
+        </testcase>
+        <testcase classname="src/features/review/model/citations.test.ts" name="extractCitedFragments &gt; ignora URLs no http/https" time="0.0002377">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/model/mediaView.test.ts" timestamp="2026-12-10T02:37:00.926Z" hostname="DESKTOP-UARS5B2" tests="7" failures="0" errors="0" skipped="0" time="0.0121683">
+        <testcase classname="src/features/review/model/mediaView.test.ts" name="multimedia invalidada (REV-C8) &gt; sin multimedia invalidada no hay aviso" time="0.0033006">
+        </testcase>
+        <testcase classname="src/features/review/model/mediaView.test.ts" name="multimedia invalidada (REV-C8) &gt; avisa que el archivo ya no se usa y ofrece generarlo de nuevo" time="0.0035344">
+        </testcase>
+        <testcase classname="src/features/review/model/mediaView.test.ts" name="multimedia invalidada (REV-C8) &gt; con cambios sin guardar pide guardar primero, porque se genera con lo guardado" time="0.0005083">
+        </testcase>
+        <testcase classname="src/features/review/model/mediaView.test.ts" name="multimedia invalidada (REV-C8) &gt; un recurso aprobado o descartado tiene que volver a revisión" time="0.0002155">
+        </testcase>
+        <testcase classname="src/features/review/model/mediaView.test.ts" name="multimedia invalidada (REV-C8) &gt; no se ofrece con una solicitud en curso" time="0.0002403">
+        </testcase>
+        <testcase classname="src/features/review/model/mediaView.test.ts" name="multimedia invalidada (REV-C8) &gt; si se generó, toma el recurso nuevo y quita el aviso" time="0.001114">
+        </testcase>
+        <testcase classname="src/features/review/model/mediaView.test.ts" name="multimedia invalidada (REV-C8) &gt; si el servicio no pudo generarlo, el aviso sigue y se informa" time="0.0004034">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/model/regenerationPolling.test.ts" timestamp="2026-12-10T02:37:00.927Z" hostname="DESKTOP-UARS5B2" tests="6" failures="0" errors="0" skipped="0" time="0.0159385">
+        <testcase classname="src/features/review/model/regenerationPolling.test.ts" name="esperar una regeneración en segundo plano (D10) &gt; consulta el estado mientras sigue en curso y devuelve el resultado al terminar" time="0.0072391">
+        </testcase>
+        <testcase classname="src/features/review/model/regenerationPolling.test.ts" name="esperar una regeneración en segundo plano (D10) &gt; un fallo termina la espera con su motivo" time="0.0009085">
+        </testcase>
+        <testcase classname="src/features/review/model/regenerationPolling.test.ts" name="esperar una regeneración en segundo plano (D10) &gt; si no termina dentro del máximo de intentos, deja de consultar" time="0.0009584">
+        </testcase>
+        <testcase classname="src/features/review/model/regenerationPolling.test.ts" name="esperar una regeneración en segundo plano (D10) &gt; se puede detener, por ejemplo al salir de la revisión" time="0.0008">
+        </testcase>
+        <testcase classname="src/features/review/model/regenerationPolling.test.ts" name="avisos de la regeneración en segundo plano &gt; mientras sigue en curso" time="0.000385">
+        </testcase>
+        <testcase classname="src/features/review/model/regenerationPolling.test.ts" name="avisos de la regeneración en segundo plano &gt; si falla, con el motivo de Generación (REV-C13)" time="0.0003356">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/model/regenerationView.test.ts" timestamp="2026-12-10T02:37:00.929Z" hostname="DESKTOP-UARS5B2" tests="8" failures="0" errors="0" skipped="0" time="0.054594">
+        <testcase classname="src/features/review/model/regenerationView.test.ts" name="cuándo se ofrece regenerar (REV-C12) &gt; en un recurso pendiente o aprobado, sin cambios sin guardar" time="0.0052501">
+        </testcase>
+        <testcase classname="src/features/review/model/regenerationView.test.ts" name="cuándo se ofrece regenerar (REV-C12) &gt; con cambios sin guardar no se ofrece, porque se regenera desde lo guardado" time="0.0007451">
+        </testcase>
+        <testcase classname="src/features/review/model/regenerationView.test.ts" name="cuándo se ofrece regenerar (REV-C12) &gt; no en uno descartado, ni con una solicitud en curso o un conflicto de versión" time="0.0018936">
+        </testcase>
+        <testcase classname="src/features/review/model/regenerationView.test.ts" name="resultado de regenerar &gt; si el anterior seguía en la misma versión, pasó a Descartados" time="0.0108838">
+        </testcase>
+        <testcase classname="src/features/review/model/regenerationView.test.ts" name="resultado de regenerar &gt; si el anterior cambió mientras tanto, quedan los dos en Revisión" time="0.0025052">
+        </testcase>
+        <testcase classname="src/features/review/model/regenerationView.test.ts" name="resultado de regenerar &gt; si la misma regeneración sigue en curso, lo dice" time="0.0035523">
+        </testcase>
+        <testcase classname="src/features/review/model/regenerationView.test.ts" name="si la regeneración falla (REV-C13) &gt; muestra el motivo de Generación y conserva el recurso como estaba" time="0.0152342">
+        </testcase>
+        <testcase classname="src/features/review/model/regenerationView.test.ts" name="si la regeneración falla (REV-C13) &gt; un conflicto de versión pide recargar" time="0.0019743">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/model/resource.test.ts" timestamp="2026-12-10T02:37:00.931Z" hostname="DESKTOP-UARS5B2" tests="12" failures="0" errors="0" skipped="0" time="0.0139722">
+        <testcase classname="src/features/review/model/resource.test.ts" name="estado de revisión &gt; muestra en español el estado de revisión del recurso" time="0.0041027">
+        </testcase>
+        <testcase classname="src/features/review/model/resource.test.ts" name="estado de verificación &gt; muestra en español los tres estados técnicos del contrato" time="0.0011061">
+        </testcase>
+        <testcase classname="src/features/review/model/resource.test.ts" name="estado de verificación &gt; un recurso todavía sin verificar se muestra como pendiente de comprobar" time="0.000295">
+        </testcase>
+        <testcase classname="src/features/review/model/resource.test.ts" name="estado de verificación &gt; ofrece reintentar solo si la comprobación está pendiente y la copia está completa (REV-C3)" time="0.0002242">
+        </testcase>
+        <testcase classname="src/features/review/model/resource.test.ts" name="estado de verificación &gt; sin copia completa no ofrece reintentar: indica regenerar el recurso (REV-C3, REV-C11)" time="0.0002474">
+        </testcase>
+        <testcase classname="src/features/review/model/resource.test.ts" name="estado de verificación &gt; un respaldo insuficiente se corrige editando el texto o regenerando, no reintentando" time="0.0002126">
+        </testcase>
+        <testcase classname="src/features/review/model/resource.test.ts" name="estado de verificación &gt; una verificación vigente o ausente no pide ninguna acción" time="0.0003633">
+        </testcase>
+        <testcase classname="src/features/review/model/resource.test.ts" name="motivos para descartar un recurso &gt; ofrece solo los motivos que aplican a un recurso, sin «regenerado»" time="0.0003721">
+        </testcase>
+        <testcase classname="src/features/review/model/resource.test.ts" name="motivos para descartar un recurso &gt; nombra el motivo guardado, incluido el que pone el servidor al regenerar" time="0.0004354">
+        </testcase>
+        <testcase classname="src/features/review/model/resource.test.ts" name="etiquetas y fecha de aprobación &gt; traduce etapas y tipos de recurso y respeta desconocidos" time="0.0004588">
+        </testcase>
+        <testcase classname="src/features/review/model/resource.test.ts" name="etiquetas y fecha de aprobación &gt; resuelve el nombre desde el catálogo, luego desde el mapa fijo y como último recurso humaniza el identificador" time="0.0012635">
+        </testcase>
+        <testcase classname="src/features/review/model/resource.test.ts" name="etiquetas y fecha de aprobación &gt; formatea decidedAt cuando es una fecha válida y devuelve null si falta o es inválida" time="0.0007756">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/model/reviewEditor.test.ts" timestamp="2026-12-10T02:37:00.935Z" hostname="DESKTOP-UARS5B2" tests="44" failures="0" errors="0" skipped="0" time="0.0398134">
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="edición de un recurso &gt; editar el texto marca el borrador como editado sin tocar lo guardado" time="0.0024735">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="edición de un recurso &gt; cambiar el texto de una alternativa la marca como editada; cambiar solo la decisión no" time="0.0012858">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="edición de un recurso &gt; aprobar o descartar cambia el estado del borrador" time="0.0004781">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="cuándo se ofrece aprobar &gt; 1 aceptado y 2 por decidir: no se ofrece aprobar" time="0.0004455">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="cuándo se ofrece aprobar &gt; 1 aceptado y 2 descartados: no se ofrece aprobar" time="0.0003811">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="cuándo se ofrece aprobar &gt; 2 aceptados: se ofrece aprobar" time="0.0004766">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="cuándo se ofrece aprobar &gt; el aviso junto al botón cambia a medida que el docente decide" time="0.0004143">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="cuándo se ofrece aprobar &gt; sin cambios, además hace falta que el servidor no informe bloqueos" time="0.0001803">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="cuándo se ofrece aprobar &gt; con cambios sin guardar se puede intentar: el servidor verifica la versión editada antes de aprobar" time="0.0003168">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="cuándo se ofrece aprobar &gt; un recurso sin alternativas no tiene regla de distractores" time="0.0004672">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="cuándo se ofrece aprobar &gt; un recurso aprobado sin cambios no se puede volver a aprobar" time="0.0003017">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="cuándo se ofrece aprobar &gt; durante un conflicto de versión no se aprueba" time="0.0003686">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="resultado de aprobar &gt; confirma la aprobación cuando el servidor devuelve el recurso aprobado" time="0.0005291">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="resultado de aprobar &gt; conserva el aviso de vuelta a revisión si el servidor devuelve el recurso pendiente" time="0.0002426">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="resultado de guardar &gt; al guardar se toma la versión nueva del servidor" time="0.0003886">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="resultado de guardar &gt; avisa si un recurso aprobado volvió a revisión por cambiar su contenido (REV-C1)" time="0.0001598">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="resultado de guardar &gt; un conflicto de versión conserva lo escrito y pide recargar (REV-C14)" time="0.000444">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="resultado de guardar &gt; una aprobación bloqueada muestra el motivo del servidor y conserva lo escrito" time="0.0031472">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="resultado de guardar &gt; otro error muestra un mensaje y conserva lo escrito" time="0.0005767">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="resultado de guardar &gt; recargar después del conflicto toma la versión vigente y descarta el borrador" time="0.0004326">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="mientras una solicitud está en curso &gt; no se edita ni se vuelve a guardar o aprobar hasta que responda el servidor" time="0.0004261">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="mientras una solicitud está en curso &gt; lo que se intente escribir durante la solicitud no cambia el borrador" time="0.0002287">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="mientras una solicitud está en curso &gt; al responder, bien o mal, se vuelve a poder editar" time="0.000304">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="texto con formato (bodyHtml) &gt; al cambiar el cuerpo no se envía el HTML viejo, para que el servidor use el cuerpo nuevo" time="0.0004911">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="texto con formato (bodyHtml) &gt; un cambio de texto sin bodyHtml deja draft.bodyHtml === null" time="0.0001732">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="texto con formato (bodyHtml) &gt; si no cambia el cuerpo, se conserva el formato" time="0.0001877">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="texto con formato (bodyHtml) &gt; si el docente vuelve al texto original, recupera el formato guardado" time="0.0001654">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="texto con formato (bodyHtml) &gt; REV-P1: si el texto plano no cambia pero se envía nuevo bodyHtml, conserva el body guardado y actualiza bodyHtml" time="0.0004802">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="texto con formato (bodyHtml) &gt; REV-P1: si cambia el texto plano junto con nuevo bodyHtml, actualiza ambos" time="0.0002727">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="texto con formato (bodyHtml) &gt; F3: conserva el body guardado aunque difiera en espacios colapsados o espacios finales" time="0.0002095">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="«Reintentar comprobación» con cambios sin guardar &gt; sin cambios se ofrece el reintento, sin aviso" time="0.0003211">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="«Reintentar comprobación» con cambios sin guardar &gt; con cambios queda desactivado y avisa que hay que guardar" time="0.0002447">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="«Reintentar comprobación» con cambios sin guardar &gt; mientras hay una solicitud en curso no se reintenta" time="0.0001293">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="«Reintentar comprobación» con cambios sin guardar &gt; si el reintento termina mientras hay cambios, el borrador no se reemplaza" time="0.0003584">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="«Reintentar comprobación» con cambios sin guardar &gt; sin cambios, el reintento toma el recurso del servidor como al guardar" time="0.0002408">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="descartar con motivo &gt; descartar guarda el estado y el motivo elegido" time="0.0117635">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="descartar con motivo &gt; se ofrece en un recurso pendiente o aprobado, no en uno ya descartado" time="0.0003532">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="descartar con motivo &gt; no se ofrece con una solicitud en curso ni durante un conflicto de versión" time="0.0002339">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="descartar con motivo &gt; un recurso descartado puede volver a revisión, sin motivo" time="0.000323">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="T014 y F3: validación de modelos y errores de regeneración &gt; parsePlanWarning acepta los cuatro tipos de aviso y rechaza uno desconocido" time="0.001479">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="T014 y F3: validación de modelos y errores de regeneración &gt; parseStaleDocuments valida documentos y fragmentos faltantes" time="0.0017145">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="T014 y F3: validación de modelos y errores de regeneración &gt; afterSaveFailure con PLAN_EVIDENCE_STALE guarda mensaje y documentos desactualizados" time="0.0009024">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="T014 y F3: validación de modelos y errores de regeneración &gt; afterSaveFailure con PLAN_EVIDENCE_STALE y details inválido deja staleDocuments en null" time="0.0003075">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewEditor.test.ts" name="T014 y F3: validación de modelos y errores de regeneración &gt; afterSaveFailure con otro error de API conserva el mensaje original y staleDocuments null" time="0.0002081">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/model/reviewList.test.ts" timestamp="2026-12-10T02:37:00.950Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.018765">
+        <testcase classname="src/features/review/model/reviewList.test.ts" name="lista de recursos en revisión &gt; muestra carga, vacío y error con mensajes para el docente" time="0.0078244">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewList.test.ts" name="lista de recursos en revisión &gt; una sesión vencida se distingue para devolver al docente al acceso" time="0.0015893">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewList.test.ts" name="lista de recursos en revisión &gt; un error de red muestra el mensaje general" time="0.0005754">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewList.test.ts" name="lista de recursos en revisión &gt; reemplaza un recurso guardado sin cambiar el orden de la lista" time="0.000974">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewList.test.ts" name="lista de recursos en revisión &gt; encuentra la versión vigente de un recurso al recargarlo después de un conflicto" time="0.0026687">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/model/reviewSections.test.ts" timestamp="2026-12-10T02:37:00.955Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.0163">
+        <testcase classname="src/features/review/model/reviewSections.test.ts" name="reviewSections &gt; define las tres secciones en orden con su apertura inicial correcta" time="0.0094476">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewSections.test.ts" name="reviewSections &gt; agrupa por estado y ordena por etapa y luego por fecha de creación" time="0.0013136">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewSections.test.ts" name="reviewSections &gt; abre por defecto solo las tarjetas pendientes" time="0.0006927">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewSections.test.ts" name="reviewSections &gt; elige el siguiente recurso pendiente tras aprobar o descartar" time="0.0006957">
+        </testcase>
+        <testcase classname="src/features/review/model/reviewSections.test.ts" name="reviewSections &gt; closeSectionCards no pliega tarjetas con cambios sin guardar" time="0.0005888">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/model/structureEditor.test.ts" timestamp="2026-12-10T02:37:00.956Z" hostname="DESKTOP-UARS5B2" tests="15" failures="0" errors="0" skipped="0" time="0.023133">
+        <testcase classname="src/features/review/model/structureEditor.test.ts" name="qué se edita en cada tipo &gt; los recursos de texto y las preguntas no tienen estructura" time="0.0033587">
+        </testcase>
+        <testcase classname="src/features/review/model/structureEditor.test.ts" name="qué se edita en cada tipo &gt; el mapa conceptual tiene la idea central y al menos 3 conceptos" time="0.0045223">
+        </testcase>
+        <testcase classname="src/features/review/model/structureEditor.test.ts" name="qué se edita en cada tipo &gt; la imagen se edita por su descripción y el audio por su guion" time="0.0008668">
+        </testcase>
+        <testcase classname="src/features/review/model/structureEditor.test.ts" name="editar la estructura &gt; cambiar un campo marca el borrador como editado sin tocar lo guardado" time="0.0015148">
+        </testcase>
+        <testcase classname="src/features/review/model/structureEditor.test.ts" name="editar la estructura &gt; cambiar un elemento conserva los fragmentos que lo respaldan" time="0.0011843">
+        </testcase>
+        <testcase classname="src/features/review/model/structureEditor.test.ts" name="editar la estructura &gt; en ordenar pasos cada elemento es un texto" time="0.0005397">
+        </testcase>
+        <testcase classname="src/features/review/model/structureEditor.test.ts" name="editar la estructura &gt; agrega un elemento vacío y quita el elegido" time="0.0012655">
+        </testcase>
+        <testcase classname="src/features/review/model/structureEditor.test.ts" name="editar la estructura &gt; un verdadero o falso nuevo empieza como falso" time="0.000649">
+        </testcase>
+        <testcase classname="src/features/review/model/structureEditor.test.ts" name="editar la estructura &gt; no se edita con una solicitud en curso" time="0.0006854">
+        </testcase>
+        <testcase classname="src/features/review/model/structureEditor.test.ts" name="estructura incompleta (la misma regla del servidor) &gt; pide el mínimo de elementos completos" time="0.0010584">
+        </testcase>
+        <testcase classname="src/features/review/model/structureEditor.test.ts" name="estructura incompleta (la misma regla del servidor) &gt; completar espacios pide 2 oraciones con su respuesta" time="0.0006738">
+        </testcase>
+        <testcase classname="src/features/review/model/structureEditor.test.ts" name="estructura incompleta (la misma regla del servidor) &gt; verdadero o falso necesita enunciados de los dos tipos" time="0.000483">
+        </testcase>
+        <testcase classname="src/features/review/model/structureEditor.test.ts" name="estructura incompleta (la misma regla del servidor) &gt; el mapa y el caso necesitan sus campos principales" time="0.0004857">
+        </testcase>
+        <testcase classname="src/features/review/model/structureEditor.test.ts" name="estructura incompleta (la misma regla del servidor) &gt; el guion necesita al menos 15 palabras y la imagen su descripción" time="0.0005989">
+        </testcase>
+        <testcase classname="src/features/review/model/structureEditor.test.ts" name="estructura incompleta (la misma regla del servidor) &gt; con la estructura incompleta no se guarda ni se aprueba; un recurso de texto no tiene esta regla" time="0.0008788">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/model/verificationView.test.ts" timestamp="2026-12-10T02:37:00.960Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.0156423">
+        <testcase classname="src/features/review/model/verificationView.test.ts" name="qué muestra la insignia de verificación &gt; vigente: solo el estado, sin motivo ni acción" time="0.0049777">
+        </testcase>
+        <testcase classname="src/features/review/model/verificationView.test.ts" name="qué muestra la insignia de verificación &gt; pendiente con copia completa: motivo y «Reintentar comprobación» (REV-C3)" time="0.0008564">
+        </testcase>
+        <testcase classname="src/features/review/model/verificationView.test.ts" name="qué muestra la insignia de verificación &gt; pendiente sin copia completa: no ofrece reintentar e indica regenerar (REV-C3, REV-C11)" time="0.0008624">
+        </testcase>
+        <testcase classname="src/features/review/model/verificationView.test.ts" name="qué muestra la insignia de verificación &gt; insuficiente: motivo y sugerencia de corregir el texto o regenerar" time="0.0014942">
+        </testcase>
+        <testcase classname="src/features/review/model/verificationView.test.ts" name="qué muestra la insignia de verificación &gt; sin verificación todavía: se comprobará al guardar" time="0.0026027">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/features/review/pages/ReviewPage.test.tsx" timestamp="2026-12-10T02:37:00.961Z" hostname="DESKTOP-UARS5B2" tests="10" failures="0" errors="0" skipped="0" time="0.0608933">
+        <testcase classname="src/features/review/pages/ReviewPage.test.tsx" name="pestaña de revisión &gt; mientras carga muestra el aviso de carga" time="0.0146943">
+        </testcase>
+        <testcase classname="src/features/review/pages/ReviewPage.test.tsx" name="pestaña de revisión &gt; no muestra textos de proveedores ni del modelo 5E" time="0.0010763">
+        </testcase>
+        <testcase classname="src/features/review/pages/ReviewPage.test.tsx" name="pestaña de revisión &gt; muestra el banner de duplicados cuando el reporte incluye pares señalados" time="0.007148">
+        </testcase>
+        <testcase classname="src/features/review/pages/ReviewPage.test.tsx" name="pestaña de revisión &gt; muestra el bloque entre unidades cuando hay pares con crossUnit=true (REV-P4)" time="0.0053281">
+        </testcase>
+        <testcase classname="src/features/review/pages/ReviewPage.test.tsx" name="pestaña de revisión &gt; muestra ambos bloques si hay duplicados internos y entre unidades a la vez" time="0.0040229">
+        </testcase>
+        <testcase classname="src/features/review/pages/ReviewPage.test.tsx" name="pestaña de revisión &gt; si falla la comprobación de duplicados muestra aviso discreto sin bloquear los recursos" time="0.0042254">
+        </testcase>
+        <testcase classname="src/features/review/pages/ReviewPage.test.tsx" name="pestaña de revisión &gt; después de regenerar, getDuplicationReport se vuelve a llamar" time="0.0081839">
+        </testcase>
+        <testcase classname="src/features/review/pages/ReviewPage.test.tsx" name="pestaña de revisión &gt; agrupa en tres secciones con contadores, abre solo Pendientes por defecto y ordena por etapa" time="0.0044496">
+        </testcase>
+        <testcase classname="src/features/review/pages/ReviewPage.test.tsx" name="pestaña de revisión &gt; muestra el aviso «Todo revisado» con enlace a Exportación cuando no quedan pendientes y hay aprobados" time="0.0023871">
+        </testcase>
+        <testcase classname="src/features/review/pages/ReviewPage.test.tsx" name="pestaña de revisión &gt; muestra el nombre del catálogo en tipos nuevos y usa el respaldo legible cuando el catálogo aún no está disponible" time="0.0041752">
+        </testcase>
+    </testsuite>
+</testsuites>

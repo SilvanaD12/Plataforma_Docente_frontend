@@ -1,0 +1,26 @@
+
+Running 21 tests using 2 workers
+
+  ok  2 [chromium] › e2e\accessibility.spec.ts:180:1 › QA-09: navega con teclado y foco visible hasta descargar Moodle XML (14.0s)
+  ok  3 [chromium] › e2e\course-removals.spec.ts:7:1 › envía la unidad retirada y omite los resultados retirados al guardar (2.3s)
+  ok  4 [chromium] › e2e\course-removals.spec.ts:27:1 › muestra los vínculos y deshace los retiros sin perder lo editado (2.6s)
+  ok  5 [chromium] › e2e\course-uniqueness.spec.ts:36:3 › CUR-A marca el titulo repetido de una unidad nueva (1.8s)
+  ok  6 [chromium] › e2e\course-uniqueness.spec.ts:36:3 › CUR-A marca el cuadro del resultado nuevo cuando su codigo se repite (3.4s)
+  ok  7 [chromium] › e2e\course-uniqueness.spec.ts:36:3 › CUR-A marca el texto duplicado de un resultado guardado (2.8s)
+  ok  8 [chromium] › e2e\course-uniqueness.spec.ts:36:3 › CUR-A marca el cuadro de un resultado nuevo con texto duplicado (2.9s)
+  ok  9 [chromium] › e2e\demo.spec.ts:16:1 › un inicio de sesión con datos incorrectos muestra el error y no entra (1.7s)
+  ok  1 [chromium] › e2e\accessibility.spec.ts:71:1 › QA-09: evalúa la accesibilidad de las pantallas del sprint (33.5s)
+  ok 10 [chromium] › e2e\demo.spec.ts:26:1 › inicia sesión, entra a la unidad y recorre Material, Generación, Revisión y Exportación (3.9s)
+  ok 11 [chromium] › e2e\demo.spec.ts:55:1 › el selector de modalidad muestra solo los tipos compatibles (3.2s)
+  ok 12 [chromium] › e2e\demo.spec.ts:76:1 › en Exportación, sin recursos aprobados se ve el aviso de NO_APPROVED_RESOURCES con su motivo (2.2s)
+  ok 13 [chromium] › e2e\generation-plan.spec.ts:100:1 › del chat al plan aprobado: se genera solo desde el plan, nunca con el cuerpo sin plan (7.6s)
+  ok 15 [chromium] › e2e\review.spec.ts:258:1 › REV-01: carga el catálogo una sola vez en Revisión y muestra el nombre del tipo o respaldo legible si falla (3.4s)
+  ok 14 [chromium] › e2e\review.spec.ts:64:1 › REV-P5: agrupa por estado, gestiona tarjetas plegables, citas, cambios sin guardar, foco y accesibilidad (10.4s)
+  ok 16 [chromium] › e2e\unit-overview.spec.ts:16:3 › Resumen sugiere «Añadir material» según el progreso (1.9s)
+  ok 17 [chromium] › e2e\unit-overview.spec.ts:16:3 › Resumen sugiere «Procesar material» según el progreso (2.8s)
+  ok 18 [chromium] › e2e\unit-overview.spec.ts:16:3 › Resumen sugiere «Ir a Generación» según el progreso (2.2s)
+  ok 19 [chromium] › e2e\unit-overview.spec.ts:16:3 › Resumen sugiere «Revisar recursos pendientes» según el progreso (2.9s)
+  ok 20 [chromium] › e2e\unit-overview.spec.ts:16:3 › Resumen sugiere «Ver opciones de exportación» según el progreso (3.0s)
+  ok 21 [chromium] › e2e\unit-overview.spec.ts:35:1 › Resumen permite reintentar si falla la consulta (1.9s)
+
+  21 passed (1.2m)

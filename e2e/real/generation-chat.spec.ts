@@ -73,6 +73,8 @@ test('T072: interpreta, edita, planifica y genera un solo pedido en la unidad ac
 
   await input.fill('Para TCP/IP, quiero dos glosarios');
   await interpret.click();
+  // El selector agrupa los tipos por etapa: el glosario está en el grupo «Explicar», plegado por defecto.
+  await page.locator('summary').filter({ hasText: 'Explicar (1)' }).click();
   await expect(page.getByRole('radio', { name: 'Glosario', exact: true })).toBeChecked();
 
   const quantity = page.locator('select[name="quantity"]');

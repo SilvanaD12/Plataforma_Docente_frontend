@@ -1,0 +1,10 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="28.031474000000003">
+<testsuite name="real\generation-chat.spec.ts" timestamp="2026-12-11T14:03:11.137Z" hostname="real-backend" tests="1" failures="0" skipped="0" time="15.109" errors="0">
+<testcase name="T072: interpreta, edita, planifica y genera un solo pedido en la unidad activa" classname="real\generation-chat.spec.ts" time="15.109">
+</testcase>
+</testsuite>
+<testsuite name="real\moodle-export.spec.ts" timestamp="2026-12-11T14:03:11.137Z" hostname="real-backend" tests="1" failures="0" skipped="0" time="19.857" errors="0">
+<testcase name="de la cuenta nueva a la descarga del Moodle XML, validado con el validador del backend" classname="real\moodle-export.spec.ts" time="19.857">
+</testcase>
+</testsuite>
+</testsuites>

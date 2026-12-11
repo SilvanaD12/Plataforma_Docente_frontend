@@ -97,7 +97,16 @@ test('de la cuenta nueva a la descarga del Moodle XML, validado con el validador
     await decision.selectOption({ label: 'Aceptar' });
   }
   await page.getByRole('button', { name: 'Aprobar' }).click();
-  await expect(page.getByText('Aprobado', { exact: true })).toBeVisible();
+  // REV-P5: el recurso aprobado pasa a la sección «Aprobados», plegada por defecto.
+  await expect(page.getByLabel('Resumen de recursos por estado'))
+    .toHaveText('Pendientes (0) · Aprobados (1) · Descartados (0)');
+  const approved = page.getByRole('region', { name: /Aprobados/ });
+  const approvedToggle = approved.getByRole('button', { name: /Aprobados/ });
+  await expect(approvedToggle).toHaveAttribute('aria-expanded', 'false');
+  await approvedToggle.click();
+  await expect(approvedToggle).toHaveAttribute('aria-expanded', 'true');
+  await approved.getByRole('button', { name: 'Abrir todo' }).click();
+  await expect(approved.getByRole('status').filter({ hasText: /^Aprobado/ })).toBeVisible();
 
   // Exportación: descargar el Moodle XML desde la interfaz.
   await tabs.getByRole('link', { name: 'Exportación' }).click();

@@ -7,6 +7,7 @@ El atributo y el responsable salen de la tabla consolidada del informe final de 
 | Tipo de prueba | Carpetas | Atributo ISO/IEC 25010 | Responsable |
 | --- | --- | --- | --- |
 | Usabilidad y accesibilidad | [QA-09](usabilidad-y-accesibilidad/QA-09/), [QA-10](usabilidad-y-accesibilidad/QA-10/), [QA-14](usabilidad-y-accesibilidad/QA-14/) | Usabilidad / Accesibilidad (QA-09); Eficiencia de desempeño y Seguridad (QA-10); Usabilidad / Eficiencia de desempeño (QA-14) | Silvana (QA-09, QA-10 y QA-14) |
+| Pruebas funcionales de Revisión y Exportación | [revision-exportacion](revision-exportacion/) | Adecuación funcional (casos CP-REV; la tabla está en el backend) | Juan |
 
 ## Rutas dentro de logs y resultados
 

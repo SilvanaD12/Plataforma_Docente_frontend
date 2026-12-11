@@ -1,0 +1,464 @@
+
+ RUN  v4.1.12 <repo-frontend>
+
+ ✓ src/features/generation/model/generationForm.test.ts > Formulario de generación > agrupa el catálogo por etapa y omite las etapas vacías 4ms
+ ✓ src/features/generation/model/generationForm.test.ts > Formulario de generación > en modo individual reemplaza el tipo elegido y al cambiar de modo conserva solo el primero 1ms
+ ✓ src/features/generation/model/generationForm.test.ts > Formulario de generación > en secuencia agrega y quita tipos sin pasar de 8 1ms
+ ✓ src/features/generation/model/generationForm.test.ts > Formulario de generación > arma el cuerpo del pedido en el orden de las etapas, sin repetidos y con el resultado opcional 2ms
+ ✓ src/features/generation/model/generationForm.test.ts > Formulario de generación > envía audiencia y competencia junto al resultado de aprendizaje 1ms
+ ✓ src/features/generation/model/generationForm.test.ts > Formulario de generación > retains compatible types and sends the selected modality 1ms
+ ✓ src/features/generation/model/generationForm.test.ts > Formulario de generación > explica qué falta antes de enviar 1ms
+ ✓ src/features/generation/model/generationForm.test.ts > Borrador del chat de Generación > conserva los campos omitidos 1ms
+ ✓ src/features/generation/model/generationForm.test.ts > Borrador del chat de Generación > limpia el resultado cuando outcomeId es null 1ms
+ ✓ src/features/generation/model/generationForm.test.ts > Borrador del chat de Generación > conserva los tipos seleccionados cuando el borrador no identifica ninguno 1ms
+ ✓ src/features/generation/model/generationForm.test.ts > Borrador del chat de Generación > avisa qué tipo queda fuera y bloquea la vista previa de un pedido parcial 1ms
+ ✓ src/features/generation/model/generationForm.test.ts > Borrador del chat de Generación > muestra la incompatibilidad de una imagen sola y la resuelve al elegir Multimedia 1ms
+ ✓ src/features/courses/api/coursesApi.test.ts > API de cursos > elimina el curso con el token y acepta una respuesta 204 vacía 44ms
+ ✓ src/features/courses/api/coursesApi.test.ts > API de cursos > carga los cursos y sus unidades con el token de la sesión 12ms
+ ✓ src/features/courses/api/coursesApi.test.ts > API de cursos > distingue una sesión vencida para devolver al docente al acceso 2ms
+ ✓ src/features/courses/api/coursesApi.test.ts > API de cursos > envía el curso con sus unidades y devuelve los identificadores del servidor 2ms
+ ✓ src/features/courses/api/coursesApi.test.ts > API de cursos > conserva el mensaje de conflicto si el código ya existe 1ms
+ ✓ src/features/courses/api/coursesApi.test.ts > API de cursos > actualiza el curso existente con sus identificadores mediante PUT 1ms
+ ✓ src/features/generation/api/generationPlansApi.test.ts > API de planes de generación > POST /generation-plans envía la clave y el cuerpo, y marca el plan como nuevo con 201 45ms
+ ✓ src/features/generation/api/generationPlansApi.test.ts > API de planes de generación > con la misma clave y el mismo cuerpo devuelve el plan existente (200) 1ms
+ ✓ src/features/generation/api/generationPlansApi.test.ts > API de planes de generación > INSUFFICIENT_EVIDENCE conserva el código y el mensaje del servidor 3ms
+ ✓ src/features/generation/api/generationPlansApi.test.ts > API de planes de generación > GET /generation-plans lista los planes de la unidad, con filtros opcionales 2ms
+ ✓ src/features/generation/api/generationPlansApi.test.ts > API de planes de generación > GET /generation-plans/{id} consulta un plan con el id codificado 1ms
+ ✓ src/features/generation/api/generationPlansApi.test.ts > API de planes de generación > PUT /generation-plans/{id} envía expectedVersion y los ítems 1ms
+ ✓ src/features/generation/api/generationPlansApi.test.ts > API de planes de generación > PUT con otra versión conserva PLAN_VERSION_CONFLICT 0ms
+ ✓ src/features/generation/api/generationPlansApi.test.ts > API de planes de generación > POST /generation-plans/{id}/approve envía la versión revisada 1ms
+ ✓ src/features/generation/api/generationPlansApi.test.ts > API de planes de generación > approve con PLAN_INVALID trae los problemas en details 1ms
+ ✓ src/features/generation/api/generationPlansApi.test.ts > API de planes de generación > POST /generation-requests con {planId, planVersion} y la clave de idempotencia 1ms
+ ✓ src/features/generation/api/generationPlansApi.test.ts > API de planes de generación > PLAN_EVIDENCE_STALE al generar trae los documentos afectados 1ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Mover conceptos entre ítems > pasa el concepto al final del destino y lo quita del origen 3ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Mover conceptos entre ítems > si el destino ya tiene el concepto (sin importar mayúsculas), solo lo quita del origen 1ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Mover conceptos entre ítems > no cambia nada con el mismo ítem, un ítem inexistente o un concepto ajeno 0ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Edición del borrador > agrega conceptos normalizados sin repetirlos y los quita 1ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Edición del borrador > cambia propósito, cantidad y fragmentos solo del ítem indicado 1ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Edición del borrador > agrega un ítem al final de su etapa y lo quita 1ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Edición del borrador > agrupa por etapa con el nombre de la etapa disponible para la pantalla 3ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Cuerpo del PUT > lleva expectedVersion y los ítems en orden de etapa, sin stage ni doesNotCover 1ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Cuerpo del PUT > sin cambios, el borrador es igual al plan guardado 1ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Problemas > bloquea guardar lo que el servidor rechazaría por esquema y lo marca en su ítem 1ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Problemas > une los problemas del servidor a su ítem guardado aunque se quite otro ítem 0ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Acciones según el estado > borrador válido: se aprueba, pero no se genera 0ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Acciones según el estado > borrador inválido o con cambios sin guardar: no se aprueba 0ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Acciones según el estado > aprobado: «Generar» se habilita; con cambios sin guardar, no 0ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Acciones según el estado > usado: nada se edita ni se genera 0ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Crear y recuperar el plan > pide el plan con los mismos datos que el cuerpo de generación del formulario 0ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Crear y recuperar el plan > vuelve a planificar con las entradas guardadas del plan 0ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Crear y recuperar el plan > recupera el plan más reciente si sigue en borrador o aprobado 7ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Propósito que menciona conceptos ajenos > señala un concepto citado que se movió a otro ítem 1ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Propósito que menciona conceptos ajenos > señala un concepto citado que se quitó del ítem 0ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Propósito que menciona conceptos ajenos > no señala conceptos propios ni citas que no son conceptos del plan 0ms
+ ✓ src/features/generation/model/generationPlan.test.ts > Propósito que menciona conceptos ajenos > compara sin distinguir mayúsculas ni espacios y no repite el aviso 0ms
+ ✓ src/features/generation/model/generationPlan.test.ts > previousUnitConcepts > devuelve las unidades anteriores del plan 0ms
+ ✓ src/features/generation/model/generationPlan.test.ts > previousUnitConcepts > sin el campo o con una forma inválida devuelve [] 0ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Pantalla del plan (PLAN-C12) > muestra los ítems agrupados por etapa con su nombre, tipo, cantidad y propósito 157ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Pantalla del plan (PLAN-C12) > los conceptos propios se editan y los de otros ítems son de solo lectura 7ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Pantalla del plan (PLAN-C12) > muestra los fragmentos de cada ítem con su texto y la evidencia completa 8ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Pantalla del plan (PLAN-C12) > muestra los referentes, las tipologías anteriores y el aviso de tipología repetida 4ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Pantalla del plan (PLAN-C12) > muestra los conceptos de unidades anteriores, una línea por unidad, con su texto de ayuda 4ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Pantalla del plan (PLAN-C12) > con la lista de unidades anteriores vacía no muestra esa sección 3ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Pantalla del plan (PLAN-C12) > un plan antiguo sin previousUnitConcepts, o con una forma inválida, se muestra sin esa sección 11ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Pantalla del plan (PLAN-C12) > sin referentes, tipologías ni avisos no muestra esas secciones 3ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Pantalla del plan (PLAN-C12) > avisa cuando el plan lo armó el planificador por reglas, con el motivo y los intentos 9ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Propósito que menciona conceptos de otro ítem > avisa debajo del propósito, sin cambiarlo, cuando cita un concepto que es de otro ítem 4ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Propósito que menciona conceptos de otro ítem > no avisa si el propósito solo cita conceptos propios 3ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Problemas junto a cada ítem > muestra cada problema de validación en su ítem y los del plan arriba 5ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Problemas junto a cada ítem > con PLAN_INVALID al aprobar, muestra los problemas del error junto a sus ítems 4ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Aprobar y generar (PLAN-C13) > borrador válido: se aprueba, «Generar» deshabilitado 3ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Aprobar y generar (PLAN-C13) > borrador inválido: no se aprueba ni se genera 3ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Aprobar y generar (PLAN-C13) > aprobado: «Generar» habilitado 7ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Aprobar y generar (PLAN-C13) > mientras se envía el pedido o se guarda, nada se habilita 6ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Aprobar y generar (PLAN-C13) > un plan usado no se edita ni se genera 3ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Conflictos y material que cambió > PLAN_VERSION_CONFLICT ofrece recargar el plan 4ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Conflictos y material que cambió > PLAN_EVIDENCE_STALE al generar explica qué documentos cambiaron y ofrece planificar de nuevo 4ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Conflictos y material que cambió > PLAN_VERSION_CONFLICT al generar también ofrece recargar el plan 1ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Conflictos y material que cambió > PLAN_REQUIRED pide planificar primero, con un botón para hacerlo con los mismos datos 0ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Recargar la pantalla (PLAN-C14) > el plan recuperado de la lista se muestra con sus cambios guardados 3ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > «Planificar» como acción principal del formulario > el botón principal es «Planificar» y el formulario no ofrece «Generar» 4ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > «Planificar» como acción principal del formulario > mientras se arma el plan, el formulario queda bloqueado 1ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > «Planificar» como acción principal del formulario > el formulario no tiene ninguna salida para enviar un pedido sin plan 1ms
+ ✓ src/features/generation/components/generationPlan.test.tsx > Ningún texto menciona la metodología (PLAN-R8) > los textos de la pantalla de Generación no dicen «5E» 64ms
+ ✓ src/features/generation/hooks/useProcessedMaterial.test.ts > Disponibilidad de material en Generación > consulta solo el estado de la unidad solicitada (false) 77ms
+ ✓ src/features/generation/hooks/useProcessedMaterial.test.ts > Disponibilidad de material en Generación > consulta solo el estado de la unidad solicitada (false) 1ms
+ ✓ src/features/generation/hooks/useProcessedMaterial.test.ts > Disponibilidad de material en Generación > consulta solo el estado de la unidad solicitada (false) 1ms
+ ✓ src/features/generation/hooks/useProcessedMaterial.test.ts > Disponibilidad de material en Generación > consulta solo el estado de la unidad solicitada (true) 1ms
+ ✓ src/features/generation/hooks/useProcessedMaterial.test.ts > Disponibilidad de material en Generación > distingue una consulta fallida de una unidad sin material 2ms
+ ✓ src/features/auth/api/authApi.test.ts > API de autenticación > inicia sesión sin enviar un token anterior 72ms
+ ✓ src/features/auth/api/authApi.test.ts > API de autenticación > crea una cuenta y devuelve su sesión 2ms
+ ✓ src/features/auth/api/authApi.test.ts > API de autenticación > consulta el perfil con el token de la sesión 4ms
+ ✓ src/features/auth/api/authApi.test.ts > API de autenticación > cierra la sesión con el token y acepta la respuesta sin cuerpo 2ms
+ ✓ src/features/auth/api/authApi.test.ts > API de autenticación > conserva el estado y el mensaje de error del backend 3ms
+ ✓ src/features/generation/components/components.test.tsx > Formulario de generación > ofrece los tipos del catálogo por etapa, con casillas en modo secuencia 34ms
+ ✓ src/features/generation/components/components.test.tsx > Formulario de generación > usa un solo tipo en modo individual y bloquea el resto al llegar a 8 en secuencia 24ms
+ ✓ src/features/generation/components/components.test.tsx > Formulario de generación > filters the modality catalog and disables submission without a compatible selection 6ms
+ ✓ src/features/generation/components/components.test.tsx > Formulario de generación > keeps the multiple-choice selection when switching to Gamificado 6ms
+ ✓ src/features/generation/components/components.test.tsx > Formulario de generación > avisa si el catálogo no cargó y no permite enviar 6ms
+ ✓ src/features/generation/components/components.test.tsx > Progreso de la generación > muestra los pasos en el orden de las etapas con su estado, recursos verificados y rechazos 8ms
+ ✓ src/features/generation/components/components.test.tsx > Progreso de la generación > muestra la verificación insuficiente y la omite si solo se conocen los ids 3ms
+ ✓ src/features/generation/components/components.test.tsx > Errores al iniciar la generación > enlaza con Material solo cuando falta material procesado 7ms
+ ✓ src/features/generation/components/components.test.tsx > Errores al iniciar la generación > ofrece un pedido nuevo con una clave reutilizada y reintentar ante un fallo de red 6ms
+ ✓ src/features/generation/components/components.test.tsx > Errores al iniciar la generación > muestra el motivo del fallo del pedido 2ms
+ ✓ src/features/generation/components/components.test.tsx > Errores al iniciar la generación > ofrece crear un pedido nuevo cuando el pedido se interrumpió 33ms
+ ✓ src/features/generation/components/components.test.tsx > Avisos de respaldo > no muestra nada sin respaldo o con retrievalMode nulo 3ms
+ ✓ src/features/generation/components/components.test.tsx > Avisos de respaldo > distingue el respaldo de búsqueda del respaldo de redacción 2ms
+ ✓ src/features/generation/components/components.test.tsx > Vista previa del pedido (HU-040) > muestra una fila por paso en el orden de las etapas, el contexto elegido y el total 12ms
+ ✓ src/features/generation/components/components.test.tsx > Vista previa del pedido (HU-040) > tiene un encabezado enfocable y los dos botones reales 1ms
+ ✓ src/features/generation/components/components.test.tsx > Vista previa del pedido (HU-040) > bloquea ambos botones mientras se arma el plan 1ms
+ ✓ src/features/generation/components/components.test.tsx > Vista previa del pedido (HU-040) > el formulario muestra «Planificar» y no abre la vista previa al renderizarse 2ms
+ ✓ src/shared/api/httpClient.test.ts > Cliente HTTP compartido > envía las cabeceras adicionales junto con Authorization y Content-Type 160ms
+ ✓ src/shared/api/httpClient.test.ts > Cliente HTTP compartido > no deja que una cabecera adicional reemplace la sesión 1ms
+ ✓ src/shared/api/httpClient.test.ts > Cliente HTTP compartido > requestWithStatus distingue un pedido nuevo (202) de uno existente (200) y devuelve su cuerpo 11ms
+ ✓ src/shared/api/httpClient.test.ts > Cliente HTTP compartido > requestWithStatus comparte el manejo de 204 y de errores 3ms
+ ✓ src/shared/api/httpClient.test.ts > Cliente HTTP compartido > request sin cabeceras adicionales sigue igual: solo la sesión y sin Content-Type si no hay cuerpo 2ms
+ ✓ src/shared/api/httpClient.test.ts > Cliente HTTP compartido > request devuelve undefined ante un 204 vacío 10ms
+ ✓ src/shared/api/httpClient.test.ts > Cliente HTTP compartido > request lanza ApiError con el message del servidor o uno genérico si no lo hay 6ms
+ ✓ src/shared/api/httpClient.test.ts > cliente HTTP compartido > guarda el código y los detalles del error de la API 3ms
+ ✓ src/shared/api/httpClient.test.ts > cliente HTTP compartido > sin código ni detalles en la respuesta, quedan sin definir 2ms
+ ✓ src/shared/api/httpClient.test.ts > cliente HTTP compartido > se sigue pudiendo crear con estado y mensaje, como hasta ahora 7ms
+ ✓ src/shared/api/httpClient.test.ts > descarga de archivos > devuelve el archivo y el nombre que manda el servidor 4ms
+ ✓ src/shared/api/httpClient.test.ts > descarga de archivos > sin Content-Disposition el nombre queda sin definir 1ms
+ ✓ src/shared/api/httpClient.test.ts > descarga de archivos > un error trae el código y los detalles, como en las demás solicitudes 1ms
+ ✓ src/features/review/api/reviewApi.test.ts > API de revisión > lista los recursos de la unidad con el token de la sesión 87ms
+ ✓ src/features/review/api/reviewApi.test.ts > API de revisión > guarda enviando la versión de la que parte la edición (REV-R12) 2ms
+ ✓ src/features/review/api/reviewApi.test.ts > API de revisión > envía solo lo editable de la revisión, sin los datos que calcula el servidor 66ms
+ ✓ src/features/review/api/reviewApi.test.ts > API de revisión > expone el aviso de que un recurso aprobado volvió a revisión (REV-C1) 3ms
+ ✓ src/features/review/api/reviewApi.test.ts > API de revisión > reconoce el conflicto de versión para pedir recargar el recurso (REV-C14) 8ms
+ ✓ src/features/review/api/reviewApi.test.ts > API de revisión > una aprobación bloqueada también es 409, pero no es un conflicto de versión 3ms
+ ✓ src/features/review/api/reviewApi.test.ts > API de revisión > recarga un recurso desde la lista de su unidad 2ms
+ ✓ src/features/review/api/reviewApi.test.ts > API de revisión > reintenta la comprobación con la versión leída (REV-C3) 13ms
+ ✓ src/features/review/api/reviewApi.test.ts > API de revisión > genera de nuevo la imagen o el audio con lo guardado (REV-C8) 2ms
+ ✓ src/features/review/api/reviewApi.test.ts > API de revisión > regenera el recurso enviando la versión leída (REV-C12) 3ms
+ ✓ src/features/review/api/reviewApi.test.ts > API de revisión > consulta el estado de la última regeneración del recurso (D10) 5ms
+ ✓ src/features/review/api/reviewApi.test.ts > API de revisión > un rechazo de Generación trae su código y su motivo (REV-C13) 2ms
+ ✓ src/features/review/api/reviewApi.test.ts > API de revisión > consulta el reporte de duplicidad incluyendo otras unidades del curso por defecto (REV-P4) 1ms
+ ✓ src/features/review/components/StructureEditor.test.tsx > editor de la estructura > muestra los campos y cada elemento de la lista para editar 16ms
+ ✓ src/features/review/components/StructureEditor.test.tsx > editor de la estructura > en verdadero o falso se elige si cada enunciado es verdadero 2ms
+ ✓ src/features/review/components/StructureEditor.test.tsx > editor de la estructura > con una solicitud en curso los campos quedan desactivados 5ms
+ ✓ src/features/export/pages/ExportPage.test.tsx > pestaña de exportación > ofrece un botón por formato y carga el historial 15ms
+ ✓ src/features/export/pages/ExportPage.test.tsx > pestaña de exportación > explica qué recursos entran en el archivo 1ms
+ ✓ src/features/export/pages/ExportPage.test.tsx > pestaña de exportación > no muestra textos de proveedores ni del modelo 5E 1ms
+ ✓ src/features/export/pages/ExportPage.test.tsx > pestaña de exportación > renderiza la vista previa SCORM con sandbox="allow-scripts" y recursos excluidos formateados 2ms
+ ✓ src/features/export/pages/ExportPage.test.tsx > pestaña de exportación > no muestra el modal de vista previa cuando initialPreview es null 1ms
+ ✓ src/features/review/pages/ReviewPage.test.tsx > pestaña de revisión > mientras carga muestra el aviso de carga 15ms
+ ✓ src/features/review/pages/ReviewPage.test.tsx > pestaña de revisión > no muestra textos de proveedores ni del modelo 5E 1ms
+ ✓ src/features/review/pages/ReviewPage.test.tsx > pestaña de revisión > muestra el banner de duplicados cuando el reporte incluye pares señalados 7ms
+ ✓ src/features/review/pages/ReviewPage.test.tsx > pestaña de revisión > muestra el bloque entre unidades cuando hay pares con crossUnit=true (REV-P4) 5ms
+ ✓ src/features/review/pages/ReviewPage.test.tsx > pestaña de revisión > muestra ambos bloques si hay duplicados internos y entre unidades a la vez 4ms
+ ✓ src/features/review/pages/ReviewPage.test.tsx > pestaña de revisión > si falla la comprobación de duplicados muestra aviso discreto sin bloquear los recursos 4ms
+ ✓ src/features/review/pages/ReviewPage.test.tsx > pestaña de revisión > después de regenerar, getDuplicationReport se vuelve a llamar 8ms
+ ✓ src/features/review/pages/ReviewPage.test.tsx > pestaña de revisión > agrupa en tres secciones con contadores, abre solo Pendientes por defecto y ordena por etapa 4ms
+ ✓ src/features/review/pages/ReviewPage.test.tsx > pestaña de revisión > muestra el aviso «Todo revisado» con enlace a Exportación cuando no quedan pendientes y hay aprobados 2ms
+ ✓ src/features/review/pages/ReviewPage.test.tsx > pestaña de revisión > muestra el nombre del catálogo en tipos nuevos y usa el respaldo legible cuando el catálogo aún no está disponible 4ms
+ ✓ src/features/export/api/exportApi.test.ts > API de exportación > pide el archivo del formato elegido con todos los recursos que cumplen (REV-C7) 54ms
+ ✓ src/features/export/api/exportApi.test.ts > API de exportación > si el servidor no manda el nombre, usa uno con la extensión del formato 2ms
+ ✓ src/features/export/api/exportApi.test.ts > API de exportación > el 422 NO_APPROVED_RESOURCES expone los motivos de details (REV-C7) 3ms
+ ✓ src/features/export/api/exportApi.test.ts > API de exportación > lee el historial del docente y muestra «Curso eliminado» cuando courseName es null (REV-C9) 3ms
+ ✓ src/features/generation/api/generationApi.test.ts > API de pedidos de generación > crea el pedido con la clave de idempotencia y la sesión, y lo marca como nuevo con 202 46ms
+ ✓ src/features/generation/api/generationApi.test.ts > API de pedidos de generación > devuelve el pedido existente sin marcarlo como nuevo con 200 1ms
+ ✓ src/features/generation/api/generationApi.test.ts > API de pedidos de generación > conserva el status y el message de una clave reutilizada con otros datos 3ms
+ ✓ src/features/generation/api/generationApi.test.ts > API de pedidos de generación > consulta un pedido por su identificador 2ms
+ ✓ src/features/generation/api/generationApi.test.ts > API de pedidos de generación > lista los pedidos activos de la unidad 1ms
+ ✓ src/features/materials/api/materialsApi.test.ts > API de materiales (MAT-01) > lista los documentos enviando el token de autenticación 69ms
+ ✓ src/features/materials/api/materialsApi.test.ts > API de materiales (MAT-01) > procesa el material mediante POST a /process 2ms
+ ✓ src/features/materials/api/materialsApi.test.ts > API de materiales (MAT-01) > elimina un documento con método DELETE 7ms
+ ✓ src/features/materials/api/materialsApi.test.ts > API de materiales (MAT-01) > obtiene los fragmentos asociados a un documento 2ms
+ ✓ src/features/materials/api/materialsApi.test.ts > API de materiales (MAT-01) > importa material desde una URL pública mediante POST a /documents/from-url 3ms
+ ✓ src/features/materials/api/materialsApi.test.ts > API de materiales (MAT-01) > ejecuta búsqueda de evidencia por unidad 2ms
+ ✓ src/features/generation/api/resourceTypesApi.test.ts > API de tipos de recurso > carga el catálogo público sin enviar la sesión 94ms
+ ✓ src/features/generation/api/resourceTypesApi.test.ts > API de tipos de recurso > conserva el mensaje del servidor si el catálogo no está disponible 6ms
+ ✓ src/features/generation/hooks/useStartGeneration.test.ts > Clave de idempotencia > reutiliza la clave solo para el mismo cuerpo sin respuesta confirmada 4ms
+ ✓ src/features/generation/hooks/useStartGeneration.test.ts > Clave de idempotencia > crea claves que cumplen el formato del contrato 9ms
+ ✓ src/features/generation/hooks/useStartGeneration.test.ts > Envío del pedido > guarda la clave y el cuerpo antes de enviar y el requestId al confirmar 7ms
+ ✓ src/features/generation/hooks/useStartGeneration.test.ts > Envío del pedido > reintenta con la misma clave si falla la red 1ms
+ ✓ src/features/generation/hooks/useStartGeneration.test.ts > Envío del pedido > tras agotar los reintentos conserva la clave para reenviarla sin duplicar 3ms
+ ✓ src/features/generation/hooks/useStartGeneration.test.ts > Envío del pedido > no reintenta los errores del servidor 2ms
+ ✓ src/features/generation/hooks/useStartGeneration.test.ts > Envío del pedido > con fresh usa otra clave aunque el cuerpo sea el mismo (tras un 409) 1ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > editor de un recurso > muestra el título, el enunciado y las alternativas para editar 19ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > editor de un recurso > sin una solicitud en curso, los campos se pueden editar 4ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > editor de un recurso > muestra el estado de revisión del recurso 5ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > editor de un recurso > muestra los bloqueos que informa el servidor y no ofrece aprobar sin cambios 6ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > editor de un recurso > mientras haya distractores por decidir, lo indica junto al botón de aprobar 3ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > editor de un recurso > muestra el aviso de fiabilidad de un distractor (REV-C4) 2ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > editor de un recurso > incluye la insignia de verificación del recurso 2ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > editor de un recurso > no muestra textos de proveedores ni del modelo 5E 9ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > descartar un recurso > un recurso en revisión ofrece descartar eligiendo el motivo 3ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > descartar un recurso > un recurso descartado muestra su motivo y ofrece volver a revisión 2ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > estructura del recurso > una actividad muestra sus elementos para editar; una pregunta no 11ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > multimedia invalidada > muestra el aviso y «Generar de nuevo» en un recurso pendiente (REV-C8) 4ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > regenerar el recurso > un recurso en revisión ofrece «Regenerar» (REV-C12) 12ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > regenerar el recurso > un recurso descartado no lo ofrece 1ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > aviso pedagógico del plan (planWarning) > con aviso "overlap" muestra el texto formateado y el motivo pedagógico 2ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > aviso pedagógico del plan (planWarning) > con aviso "missing_concepts" muestra el texto formateado y el motivo 3ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > aviso pedagógico del plan (planWarning) > con aviso "outcome_misaligned" muestra su mensaje y el motivo 3ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > aviso pedagógico del plan (planWarning) > con aviso "previous_unit" muestra los conceptos de unidades anteriores 1ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > aviso pedagógico del plan (planWarning) > con planWarning null o indefinido no muestra aviso 4ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > aviso pedagógico del plan (planWarning) > con una forma inválida en planWarning no rompe la pantalla y no muestra aviso 2ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > aviso pedagógico del plan (planWarning) > el aviso planWarning no bloquea el botón Aprobar 2ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > rechazo de regeneración por evidencia desactualizada (T014) > con 409 PLAN_EVIDENCE_STALE y dos documentos muestra mensaje y lista con fragmentos faltantes 2ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > rechazo de regeneración por evidencia desactualizada (T014) > con PLAN_EVIDENCE_STALE y details inválido/vacío muestra solo el mensaje sin lista 1ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > rechazo de regeneración por evidencia desactualizada (T014) > otros errores de regeneración siguen mostrándose como antes 1ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > recurso ya aprobado (REV-P5) > si está aprobado y sin cambios oculta el botón Aprobar y muestra «Aprobado el {fecha}» 1ms
+ ✓ src/features/review/components/ResourceEditor.test.tsx > recurso ya aprobado (REV-P5) > si un recurso aprobado tiene cambios sin guardar vuelve a mostrar el botón Aprobar 1ms
+ ✓ src/features/generation/hooks/useGenerationRequest.test.ts > Consulta periódica > espera 2 s y crece hasta 10 s 6ms
+ ✓ src/features/generation/hooks/useGenerationRequest.test.ts > Consulta periódica > se detiene al llegar a un estado final 3ms
+ ✓ src/features/generation/hooks/useGenerationRequest.test.ts > Consulta periódica > con el estado del POST espera antes de la primera consulta, y no consulta si ya terminó 1ms
+ ✓ src/features/generation/hooks/useGenerationRequest.test.ts > Consulta periódica > se detiene al desmontar, aunque una consulta esté en curso 1ms
+ ✓ src/features/generation/hooks/useGenerationRequest.test.ts > Consulta periódica > la espera termina en cuanto se aborta la señal 2ms
+ ✓ src/features/generation/hooks/useGenerationRequest.test.ts > Consulta periódica > sigue consultando ante fallos de red y se detiene con 404 o 401 4ms
+ ✓ src/features/generation/hooks/useGenerationRequest.test.ts > Recuperación al recargar > usa el requestId guardado sin reenviar ni consultar la lista 1ms
+ ✓ src/features/generation/hooks/useGenerationRequest.test.ts > Recuperación al recargar > un envío sin respuesta recupera su propio pedido con la clave original aunque haya otro activo 6ms
+ ✓ src/features/generation/hooks/useGenerationRequest.test.ts > Recuperación al recargar > si el reenvío crea el pedido (202), también lo vincula a la clave original 1ms
+ ✓ src/features/generation/hooks/useGenerationRequest.test.ts > Recuperación al recargar > con 409 IDEMPOTENCY_KEY_REUSED limpia lo guardado, propaga el mensaje y no vincula otro pedido 2ms
+ ✓ src/features/generation/hooks/useGenerationRequest.test.ts > Recuperación al recargar > con 400 NO_PROCESSED_MATERIAL limpia lo guardado y propaga el mensaje del servidor 1ms
+ ✓ src/features/generation/hooks/useGenerationRequest.test.ts > Recuperación al recargar > limpia lo guardado ante otros rechazos definitivos (404, 422) 1ms
+ ✓ src/features/generation/hooks/useGenerationRequest.test.ts > Recuperación al recargar > conserva la clave ante un fallo de red, un 5xx, un 429 o una sesión vencida 1ms
+ ✓ src/features/generation/hooks/useGenerationRequest.test.ts > Recuperación al recargar > sin nada guardado usa el pedido activo más reciente, o ninguno 1ms
+ ✓ src/features/materials/components/MaterialUploadForm.test.tsx > MaterialUploadForm > renderiza los campos de selección de archivo, tipo de documento y autorización sin mencionar 5E 14ms
+ ✓ src/features/materials/components/MaterialUploadForm.test.tsx > MaterialUploadForm > renderiza el selector de resultados de aprendizaje cuando la unidad los tiene configurados 2ms
+ ✓ src/features/materials/components/MaterialUploadForm.test.tsx > MaterialUploadForm > muestra estado deshabilitado/ocupado mientras se realiza la carga 1ms
+ ✓ src/features/materials/components/EvidenceSearchPanel.test.tsx > EvidenceSearchPanel > renderiza el formulario de consulta de evidencias 16ms
+ ✓ src/features/review/components/CitationList.test.tsx > CitationList > inicia cerrado por defecto con botón accesible aria-expanded="false" 12ms
+ ✓ src/features/review/components/CitationList.test.tsx > CitationList > muestra la etiqueta F1, extracto hasta 300 caracteres, ubicación y enlace «Ver fuente» 2ms
+ ✓ src/features/review/components/CitationList.test.tsx > CitationList > oculta «Wikipedia» en documentName mostrando el dominio o «Fuente web» 2ms
+ ✓ src/features/review/components/CitationList.test.tsx > CitationList > muestra aviso cuando el recurso no cita fragmentos del material 3ms
+ ✓ src/features/generation/model/generationRequest.test.ts > Pedido de generación > reconoce los estados finales para dejar de consultar 2ms
+ ✓ src/features/generation/model/generationRequest.test.ts > Pedido de generación > nombra en español cada estado del pedido y de los pasos 1ms
+ ✓ src/features/generation/model/generationRequest.test.ts > Pedido de generación > nombra la verificación con los mismos textos que Revisión 0ms
+ ✓ src/features/generation/model/generationRequest.test.ts > Pedido de generación > ordena los pasos por posición y cuenta los que ya terminaron 0ms
+ ✓ src/features/generation/model/generationRequest.test.ts > Pedido de generación > identifica solo los pasos redactados por el generador por reglas 0ms
+ ✓ src/features/generation/model/generationRequest.test.ts > Pedido de generación > enlaza cada recurso con la pestaña Revisión de la misma unidad 0ms
+ ✓ src/features/generation/hooks/useGenerationPlan.test.ts > Recuperar el plan al recargar (PLAN-C14) > pide la lista de planes de la unidad y restaura el último borrador con sus cambios guardados 49ms
+ ✓ src/features/generation/hooks/useGenerationPlan.test.ts > Recuperar el plan al recargar (PLAN-C14) > no restaura un plan ya usado ni nada si la unidad no tiene planes 1ms
+ ✓ src/features/generation/hooks/useGenerationPlan.test.ts > Clave de idempotencia del plan > reutiliza la clave solo para reenviar el mismo cuerpo tras un fallo de red 1ms
+ ✓ src/features/auth/api/sessionStore.test.ts > almacenamiento de sesión > persiste el token fuera de la pestaña que inició sesión 3ms
+ ✓ src/features/auth/api/sessionStore.test.ts > almacenamiento de sesión > migra el token de una pestaña abierta antes de la actualización 3ms
+ ✓ src/features/auth/api/sessionStore.test.ts > almacenamiento de sesión > usa el almacenamiento de la pestaña si el persistente está bloqueado 1ms
+ ✓ src/features/auth/api/sessionStore.test.ts > almacenamiento de sesión > prioriza la sesión persistente y retira una copia antigua de la pestaña 0ms
+ ✓ src/features/auth/api/sessionStore.test.ts > almacenamiento de sesión > conserva un token más reciente al limpiar el de una sesión anterior 0ms
+ ✓ src/features/materials/components/DocumentCard.test.tsx > DocumentCard > renderiza la información del documento en estado registrado 26ms
+ ✓ src/features/materials/components/DocumentCard.test.tsx > DocumentCard > muestra el botón para ver fragmentos cuando el estado es procesado 1ms
+ ✓ src/features/materials/components/DocumentCard.test.tsx > DocumentCard > muestra el mensaje de alerta si el documento está en estado de error 1ms
+ ✓ src/features/materials/components/DocumentCard.test.tsx > DocumentCard > no muestra el conteo de páginas cuando el material es de origen web 1ms
+ ✓ src/features/materials/components/DocumentCard.test.tsx > DocumentCard > muestra el aviso no bloqueante de relevancia con opciones Conservar y Eliminar 2ms
+ ✓ src/features/materials/components/DocumentCard.test.tsx > DocumentCard > muestra el aviso no bloqueante de duplicado entre unidades 1ms
+ ✓ src/features/materials/components/ChunkListModal.test.tsx > ChunkListModal > no renderiza nada si isOpen es false 14ms
+ ✓ src/features/materials/components/ChunkListModal.test.tsx > ChunkListModal > renderiza la lista de fragmentos indexados cuando está abierto 2ms
+ ✓ src/features/materials/components/ChunkListModal.test.tsx > ChunkListModal > muestra aviso cuando no hay fragmentos disponibles 1ms
+ ✓ src/features/materials/components/ChunkListModal.test.tsx > ChunkListModal > muestra el mensaje de error dentro del diálogo si la carga falla 3ms
+ ✓ src/features/review/model/mediaView.test.ts > multimedia invalidada (REV-C8) > sin multimedia invalidada no hay aviso 3ms
+ ✓ src/features/review/model/mediaView.test.ts > multimedia invalidada (REV-C8) > avisa que el archivo ya no se usa y ofrece generarlo de nuevo 4ms
+ ✓ src/features/review/model/mediaView.test.ts > multimedia invalidada (REV-C8) > con cambios sin guardar pide guardar primero, porque se genera con lo guardado 1ms
+ ✓ src/features/review/model/mediaView.test.ts > multimedia invalidada (REV-C8) > un recurso aprobado o descartado tiene que volver a revisión 0ms
+ ✓ src/features/review/model/mediaView.test.ts > multimedia invalidada (REV-C8) > no se ofrece con una solicitud en curso 0ms
+ ✓ src/features/review/model/mediaView.test.ts > multimedia invalidada (REV-C8) > si se generó, toma el recurso nuevo y quita el aviso 1ms
+ ✓ src/features/review/model/mediaView.test.ts > multimedia invalidada (REV-C8) > si el servicio no pudo generarlo, el aviso sigue y se informa 0ms
+ ✓ src/features/materials/components/TopicSearchModal.test.tsx > TopicSearchModal > no muestra el diálogo abierto si isOpen es false 16ms
+ ✓ src/features/materials/components/TopicSearchModal.test.tsx > TopicSearchModal > renderiza el formulario de búsqueda de fuente abierta cuando está abierto 2ms
+ ✓ src/features/review/model/structureEditor.test.ts > qué se edita en cada tipo > los recursos de texto y las preguntas no tienen estructura 3ms
+ ✓ src/features/review/model/structureEditor.test.ts > qué se edita en cada tipo > el mapa conceptual tiene la idea central y al menos 3 conceptos 5ms
+ ✓ src/features/review/model/structureEditor.test.ts > qué se edita en cada tipo > la imagen se edita por su descripción y el audio por su guion 1ms
+ ✓ src/features/review/model/structureEditor.test.ts > editar la estructura > cambiar un campo marca el borrador como editado sin tocar lo guardado 2ms
+ ✓ src/features/review/model/structureEditor.test.ts > editar la estructura > cambiar un elemento conserva los fragmentos que lo respaldan 1ms
+ ✓ src/features/review/model/structureEditor.test.ts > editar la estructura > en ordenar pasos cada elemento es un texto 1ms
+ ✓ src/features/review/model/structureEditor.test.ts > editar la estructura > agrega un elemento vacío y quita el elegido 1ms
+ ✓ src/features/review/model/structureEditor.test.ts > editar la estructura > un verdadero o falso nuevo empieza como falso 1ms
+ ✓ src/features/review/model/structureEditor.test.ts > editar la estructura > no se edita con una solicitud en curso 1ms
+ ✓ src/features/review/model/structureEditor.test.ts > estructura incompleta (la misma regla del servidor) > pide el mínimo de elementos completos 1ms
+ ✓ src/features/review/model/structureEditor.test.ts > estructura incompleta (la misma regla del servidor) > completar espacios pide 2 oraciones con su respuesta 1ms
+ ✓ src/features/review/model/structureEditor.test.ts > estructura incompleta (la misma regla del servidor) > verdadero o falso necesita enunciados de los dos tipos 0ms
+ ✓ src/features/review/model/structureEditor.test.ts > estructura incompleta (la misma regla del servidor) > el mapa y el caso necesitan sus campos principales 0ms
+ ✓ src/features/review/model/structureEditor.test.ts > estructura incompleta (la misma regla del servidor) > el guion necesita al menos 15 palabras y la imagen su descripción 1ms
+ ✓ src/features/review/model/structureEditor.test.ts > estructura incompleta (la misma regla del servidor) > con la estructura incompleta no se guarda ni se aprueba; un recurso de texto no tiene esta regla 1ms
+ ✓ src/features/generation/model/generationErrors.test.ts > Errores de generación > distingue los errores por el code de la API 4ms
+ ✓ src/features/generation/model/generationErrors.test.ts > Errores de generación > con code, el status no decide: un code desconocido es un error general 1ms
+ ✓ src/features/generation/model/generationErrors.test.ts > Errores de generación > sin code, usa el status solo cuando es inequívoco 1ms
+ ✓ src/features/generation/model/generationErrors.test.ts > Errores de generación > muestra el message del servidor o el mensaje de conexión 2ms
+ ✓ src/features/generation/model/generationErrors.test.ts > Errores de generación > reconoce la sesión vencida 1ms
+ ✓ src/features/generation/model/generationErrors.test.ts > Errores de generación > distingue los errores del plan por su code 1ms
+ ✓ src/features/generation/model/generationErrors.test.ts > Errores de generación > lee los problemas de PLAN_INVALID y los documentos de PLAN_EVIDENCE_STALE, e ignora detalles con otra forma 2ms
+ ✓ src/features/export/pages/DownloadsPage.test.tsx > página «Mis descargas» > carga el historial del docente sin depender de un curso ni de una unidad (REV-C9) 12ms
+ ✓ src/features/export/pages/DownloadsPage.test.tsx > página «Mis descargas» > explica que las descargas se conservan aunque se borre el curso 2ms
+ ✓ src/features/export/pages/DownloadsPage.test.tsx > página «Mis descargas» > no muestra textos de proveedores ni del modelo 5E 5ms
+ ✓ src/features/review/model/reviewSections.test.ts > reviewSections > define las tres secciones en orden con su apertura inicial correcta 9ms
+ ✓ src/features/review/model/reviewSections.test.ts > reviewSections > agrupa por estado y ordena por etapa y luego por fecha de creación 1ms
+ ✓ src/features/review/model/reviewSections.test.ts > reviewSections > abre por defecto solo las tarjetas pendientes 1ms
+ ✓ src/features/review/model/reviewSections.test.ts > reviewSections > elige el siguiente recurso pendiente tras aprobar o descartar 1ms
+ ✓ src/features/review/model/reviewSections.test.ts > reviewSections > closeSectionCards no pliega tarjetas con cambios sin guardar 1ms
+stderr | src/app/TeacherWorkspace.test.tsx > menú del docente > ofrece «Mis descargas» junto a «Mis cursos», aunque no haya cursos (revisión de Silvana, PR #7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10678:5)
+    at NavLinkWithRef (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10757:21)
+    at nav
+    at aside
+    at div
+    at TeacherWorkspace (<repo-frontend>/src/app/TeacherWorkspace.tsx:7:29)
+    at Router (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7183:13)
+    at MemoryRouter (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10678:5)
+    at NavLinkWithRef (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10757:21)
+    at nav
+    at aside
+    at div
+    at TeacherWorkspace (<repo-frontend>/src/app/TeacherWorkspace.tsx:7:29)
+    at Router (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7183:13)
+    at MemoryRouter (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
+
+ ✓ src/app/TeacherWorkspace.test.tsx > menú del docente > ofrece «Mis descargas» junto a «Mis cursos», aunque no haya cursos (revisión de Silvana, PR #7) 30ms
+ ✓ src/features/review/components/ResourceCard.test.tsx > ResourceCard > cerrada muestra solo la cabecera compacta sin montar el editor 22ms
+ ✓ src/features/review/components/ResourceCard.test.tsx > ResourceCard > abierta muestra el editor y la sección Fuentes citadas 14ms
+ ✓ src/features/review/components/ResourceCard.test.tsx > ResourceCard > en descartados muestra el motivo en la cabecera y con cambios sin guardar muestra el aviso 3ms
+ ✓ src/features/review/components/ResourceCard.test.tsx > ResourceCard > muestra el nombre del catálogo para tipos nuevos y el respaldo legible sin guiones bajos si falta 2ms
+ ✓ src/features/review/components/RichTextEditor.test.tsx > escapeHtml > escapa caracteres especiales HTML 5ms
+ ✓ src/features/review/components/RichTextEditor.test.tsx > initialContent > devuelve párrafo vacío si no hay valores 1ms
+ ✓ src/features/review/components/RichTextEditor.test.tsx > initialContent > prioriza valueHtml cuando está presente 0ms
+ ✓ src/features/review/components/RichTextEditor.test.tsx > initialContent > escapa valueText y no pierde caracteres como < o > 1ms
+ ✓ src/features/review/components/RichTextEditor.test.tsx > initialContent > convierte saltos de párrafo y escapa etiquetas potencialmente maliciosas 1ms
+ ✓ src/features/review/components/RichTextEditor.test.tsx > RichTextEditor en fallback SSR (!editor) > renderiza con role="textbox", aria-multiline y aria-busy="true" 16ms
+ ✓ src/features/review/components/RichTextEditor.test.tsx > RichTextEditor en fallback SSR (!editor) > muestra el texto completo sin evaluar etiquetas ni perder a<b y b>c 1ms
+ ✓ src/features/review/components/RichTextEditor.test.tsx > RichTextEditor en fallback SSR (!editor) > no crea elementos HTML ejecutables ante inyecciones de script o img 1ms
+ ✓ src/features/review/components/RichTextEditor.test.tsx > RichTextEditor con editor activo > muestra la barra de herramientas con botones de formato 12ms
+ ✓ src/features/review/components/RichTextEditor.test.tsx > RichTextEditor con editor activo > marca botón activo según estado del editor 3ms
+ ✓ src/features/review/components/RichTextEditor.test.tsx > RichTextEditor con editor activo > deshabilita controles cuando disabled=true 2ms
+ ✓ src/features/review/model/reviewEditor.test.ts > edición de un recurso > editar el texto marca el borrador como editado sin tocar lo guardado 2ms
+ ✓ src/features/review/model/reviewEditor.test.ts > edición de un recurso > cambiar el texto de una alternativa la marca como editada; cambiar solo la decisión no 1ms
+ ✓ src/features/review/model/reviewEditor.test.ts > edición de un recurso > aprobar o descartar cambia el estado del borrador 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > cuándo se ofrece aprobar > 1 aceptado y 2 por decidir: no se ofrece aprobar 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > cuándo se ofrece aprobar > 1 aceptado y 2 descartados: no se ofrece aprobar 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > cuándo se ofrece aprobar > 2 aceptados: se ofrece aprobar 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > cuándo se ofrece aprobar > el aviso junto al botón cambia a medida que el docente decide 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > cuándo se ofrece aprobar > sin cambios, además hace falta que el servidor no informe bloqueos 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > cuándo se ofrece aprobar > con cambios sin guardar se puede intentar: el servidor verifica la versión editada antes de aprobar 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > cuándo se ofrece aprobar > un recurso sin alternativas no tiene regla de distractores 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > cuándo se ofrece aprobar > un recurso aprobado sin cambios no se puede volver a aprobar 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > cuándo se ofrece aprobar > durante un conflicto de versión no se aprueba 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > resultado de aprobar > confirma la aprobación cuando el servidor devuelve el recurso aprobado 1ms
+ ✓ src/features/review/model/reviewEditor.test.ts > resultado de aprobar > conserva el aviso de vuelta a revisión si el servidor devuelve el recurso pendiente 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > resultado de guardar > al guardar se toma la versión nueva del servidor 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > resultado de guardar > avisa si un recurso aprobado volvió a revisión por cambiar su contenido (REV-C1) 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > resultado de guardar > un conflicto de versión conserva lo escrito y pide recargar (REV-C14) 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > resultado de guardar > una aprobación bloqueada muestra el motivo del servidor y conserva lo escrito 3ms
+ ✓ src/features/review/model/reviewEditor.test.ts > resultado de guardar > otro error muestra un mensaje y conserva lo escrito 1ms
+ ✓ src/features/review/model/reviewEditor.test.ts > resultado de guardar > recargar después del conflicto toma la versión vigente y descarta el borrador 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > mientras una solicitud está en curso > no se edita ni se vuelve a guardar o aprobar hasta que responda el servidor 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > mientras una solicitud está en curso > lo que se intente escribir durante la solicitud no cambia el borrador 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > mientras una solicitud está en curso > al responder, bien o mal, se vuelve a poder editar 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > texto con formato (bodyHtml) > al cambiar el cuerpo no se envía el HTML viejo, para que el servidor use el cuerpo nuevo 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > texto con formato (bodyHtml) > un cambio de texto sin bodyHtml deja draft.bodyHtml === null 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > texto con formato (bodyHtml) > si no cambia el cuerpo, se conserva el formato 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > texto con formato (bodyHtml) > si el docente vuelve al texto original, recupera el formato guardado 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > texto con formato (bodyHtml) > REV-P1: si el texto plano no cambia pero se envía nuevo bodyHtml, conserva el body guardado y actualiza bodyHtml 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > texto con formato (bodyHtml) > REV-P1: si cambia el texto plano junto con nuevo bodyHtml, actualiza ambos 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > texto con formato (bodyHtml) > F3: conserva el body guardado aunque difiera en espacios colapsados o espacios finales 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > «Reintentar comprobación» con cambios sin guardar > sin cambios se ofrece el reintento, sin aviso 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > «Reintentar comprobación» con cambios sin guardar > con cambios queda desactivado y avisa que hay que guardar 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > «Reintentar comprobación» con cambios sin guardar > mientras hay una solicitud en curso no se reintenta 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > «Reintentar comprobación» con cambios sin guardar > si el reintento termina mientras hay cambios, el borrador no se reemplaza 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > «Reintentar comprobación» con cambios sin guardar > sin cambios, el reintento toma el recurso del servidor como al guardar 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > descartar con motivo > descartar guarda el estado y el motivo elegido 12ms
+ ✓ src/features/review/model/reviewEditor.test.ts > descartar con motivo > se ofrece en un recurso pendiente o aprobado, no en uno ya descartado 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > descartar con motivo > no se ofrece con una solicitud en curso ni durante un conflicto de versión 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > descartar con motivo > un recurso descartado puede volver a revisión, sin motivo 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > T014 y F3: validación de modelos y errores de regeneración > parsePlanWarning acepta los cuatro tipos de aviso y rechaza uno desconocido 1ms
+ ✓ src/features/review/model/reviewEditor.test.ts > T014 y F3: validación de modelos y errores de regeneración > parseStaleDocuments valida documentos y fragmentos faltantes 2ms
+ ✓ src/features/review/model/reviewEditor.test.ts > T014 y F3: validación de modelos y errores de regeneración > afterSaveFailure con PLAN_EVIDENCE_STALE guarda mensaje y documentos desactualizados 1ms
+ ✓ src/features/review/model/reviewEditor.test.ts > T014 y F3: validación de modelos y errores de regeneración > afterSaveFailure con PLAN_EVIDENCE_STALE y details inválido deja staleDocuments en null 0ms
+ ✓ src/features/review/model/reviewEditor.test.ts > T014 y F3: validación de modelos y errores de regeneración > afterSaveFailure con otro error de API conserva el mensaje original y staleDocuments null 0ms
+ ✓ src/features/materials/pages/MaterialPage.test.tsx > pestaña de material y evidencia > renderiza el título y el estado de carga inicial 85ms
+ ✓ src/features/materials/pages/MaterialPage.test.tsx > pestaña de material y evidencia > incluye las secciones principales del módulo 10ms
+ ✓ src/features/materials/components/UrlImportModal.test.tsx > UrlImportModal > no muestra el diálogo abierto si isOpen es false 16ms
+ ✓ src/features/materials/components/UrlImportModal.test.tsx > UrlImportModal > renderiza el formulario de importación desde URL cuando está abierto 1ms
+ ✓ src/features/review/model/resource.test.ts > estado de revisión > muestra en español el estado de revisión del recurso 4ms
+ ✓ src/features/review/model/resource.test.ts > estado de verificación > muestra en español los tres estados técnicos del contrato 1ms
+ ✓ src/features/review/model/resource.test.ts > estado de verificación > un recurso todavía sin verificar se muestra como pendiente de comprobar 0ms
+ ✓ src/features/review/model/resource.test.ts > estado de verificación > ofrece reintentar solo si la comprobación está pendiente y la copia está completa (REV-C3) 0ms
+ ✓ src/features/review/model/resource.test.ts > estado de verificación > sin copia completa no ofrece reintentar: indica regenerar el recurso (REV-C3, REV-C11) 0ms
+ ✓ src/features/review/model/resource.test.ts > estado de verificación > un respaldo insuficiente se corrige editando el texto o regenerando, no reintentando 0ms
+ ✓ src/features/review/model/resource.test.ts > estado de verificación > una verificación vigente o ausente no pide ninguna acción 0ms
+ ✓ src/features/review/model/resource.test.ts > motivos para descartar un recurso > ofrece solo los motivos que aplican a un recurso, sin «regenerado» 0ms
+ ✓ src/features/review/model/resource.test.ts > motivos para descartar un recurso > nombra el motivo guardado, incluido el que pone el servidor al regenerar 0ms
+ ✓ src/features/review/model/resource.test.ts > etiquetas y fecha de aprobación > traduce etapas y tipos de recurso y respeta desconocidos 0ms
+ ✓ src/features/review/model/resource.test.ts > etiquetas y fecha de aprobación > resuelve el nombre desde el catálogo, luego desde el mapa fijo y como último recurso humaniza el identificador 1ms
+ ✓ src/features/review/model/resource.test.ts > etiquetas y fecha de aprobación > formatea decidedAt cuando es una fecha válida y devuelve null si falta o es inválida 1ms
+ ✓ src/features/materials/model/materialValidation.test.ts > materialValidation model > rechaza archivos nulos 2ms
+ ✓ src/features/materials/model/materialValidation.test.ts > materialValidation model > rechaza extensiones no soportadas como .docx o .exe 1ms
+ ✓ src/features/materials/model/materialValidation.test.ts > materialValidation model > rechaza archivos que superen los 25 MB 0ms
+ ✓ src/features/materials/model/materialValidation.test.ts > materialValidation model > acepta archivos PDF, PPTX y TXT dentro del límite 0ms
+ ✓ src/features/materials/model/materialValidation.test.ts > materialValidation model > valida URLs públicas para importación web 1ms
+ ✓ src/features/materials/model/materialValidation.test.ts > materialValidation model > formatea correctamente los tamaños en bytes, KB y MB 2ms
+ ✓ src/features/review/model/regenerationView.test.ts > cuándo se ofrece regenerar (REV-C12) > en un recurso pendiente o aprobado, sin cambios sin guardar 5ms
+ ✓ src/features/review/model/regenerationView.test.ts > cuándo se ofrece regenerar (REV-C12) > con cambios sin guardar no se ofrece, porque se regenera desde lo guardado 1ms
+ ✓ src/features/review/model/regenerationView.test.ts > cuándo se ofrece regenerar (REV-C12) > no en uno descartado, ni con una solicitud en curso o un conflicto de versión 2ms
+ ✓ src/features/review/model/regenerationView.test.ts > resultado de regenerar > si el anterior seguía en la misma versión, pasó a Descartados 11ms
+ ✓ src/features/review/model/regenerationView.test.ts > resultado de regenerar > si el anterior cambió mientras tanto, quedan los dos en Revisión 3ms
+ ✓ src/features/review/model/regenerationView.test.ts > resultado de regenerar > si la misma regeneración sigue en curso, lo dice 4ms
+ ✓ src/features/review/model/regenerationView.test.ts > si la regeneración falla (REV-C13) > muestra el motivo de Generación y conserva el recurso como estaba 15ms
+ ✓ src/features/review/model/regenerationView.test.ts > si la regeneración falla (REV-C13) > un conflicto de versión pide recargar 2ms
+ ✓ src/features/materials/model/materialList.test.ts > materialList model > inicializa en estado ready con los documentos dados 4ms
+ ✓ src/features/materials/model/materialList.test.ts > materialList model > detecta expiración de sesión por código 401 0ms
+ ✓ src/features/materials/model/materialList.test.ts > materialList model > reemplaza un documento existente si ya estaba en la lista 0ms
+ ✓ src/features/materials/model/materialList.test.ts > materialList model > elimina un documento por su id 1ms
+ ✓ src/features/materials/model/materialList.test.ts > materialList model > devuelve el mensaje adecuado según el estado 0ms
+ ✓ src/features/review/model/regenerationPolling.test.ts > esperar una regeneración en segundo plano (D10) > consulta el estado mientras sigue en curso y devuelve el resultado al terminar 7ms
+ ✓ src/features/review/model/regenerationPolling.test.ts > esperar una regeneración en segundo plano (D10) > un fallo termina la espera con su motivo 1ms
+ ✓ src/features/review/model/regenerationPolling.test.ts > esperar una regeneración en segundo plano (D10) > si no termina dentro del máximo de intentos, deja de consultar 1ms
+ ✓ src/features/review/model/regenerationPolling.test.ts > esperar una regeneración en segundo plano (D10) > se puede detener, por ejemplo al salir de la revisión 1ms
+ ✓ src/features/review/model/regenerationPolling.test.ts > avisos de la regeneración en segundo plano > mientras sigue en curso 0ms
+ ✓ src/features/review/model/regenerationPolling.test.ts > avisos de la regeneración en segundo plano > si falla, con el motivo de Generación (REV-C13) 0ms
+ ✓ src/features/generation/model/generationPreview.test.ts > Vista previa del pedido (HU-040) > muestra los pasos en el mismo orden que el cuerpo del pedido para una selección desordenada 5ms
+ ✓ src/features/generation/model/generationPreview.test.ts > Vista previa del pedido (HU-040) > ordena una secuencia que recorre las 5 etapas como el cuerpo del pedido 1ms
+ ✓ src/features/generation/model/generationPreview.test.ts > Vista previa del pedido (HU-040) > ordena también un cuerpo armado fuera del formulario, sin cambiarlo 2ms
+ ✓ src/features/generation/model/generationPreview.test.ts > Vista previa del pedido (HU-040) > calcula el total como tipos por cantidad 1ms
+ ✓ src/features/generation/model/generationPreview.test.ts > Vista previa del pedido (HU-040) > muestra la unidad, el modo y la modalidad 2ms
+ ✓ src/features/generation/model/generationPreview.test.ts > Vista previa del pedido (HU-040) > incluye el contexto opcional solo cuando tiene valor 1ms
+ ✓ src/features/generation/model/generationPreview.test.ts > Confirmación desde la vista previa > el cuerpo confirmado es idéntico al que se armaba sin vista previa 2ms
+ ✓ src/features/generation/model/generationPreview.test.ts > Confirmación desde la vista previa > no abre la vista previa si el pedido tiene un problema 0ms
+ ✓ src/features/export/model/exportView.test.ts > formatos de exportación > ofrece SCORM, Moodle y el documento de la unidad 7ms
+ ✓ src/features/export/model/exportView.test.ts > motivo cuando no se puede exportar > formatea motivos de exclusión en singular y plural 9ms
+ ✓ src/features/export/model/exportView.test.ts > motivo cuando no se puede exportar > sin details muestra el message de la API (acordado con Silvana) 10ms
+ ✓ src/features/export/model/exportView.test.ts > motivo cuando no se puede exportar > con details mal formados también usa solo el message 4ms
+ ✓ src/features/export/model/exportView.test.ts > motivo cuando no se puede exportar > nombra cada motivo del filtro común 1ms
+ ✓ src/features/export/model/exportView.test.ts > motivo cuando no se puede exportar > una sesión vencida devuelve al acceso 1ms
+ ✓ src/features/export/model/exportView.test.ts > motivo cuando no se puede exportar > un fallo de conexión muestra el mensaje general 1ms
+ ✓ src/features/export/model/exportView.test.ts > historial de descargas > cada fila tiene fecha, formato, archivo, curso y unidad (REV-C9) 11ms
+ ✓ src/features/export/model/exportView.test.ts > historial de descargas > un curso borrado conserva su nombre en los registros nuevos 3ms
+ ✓ src/features/export/model/exportView.test.ts > historial de descargas > sin datos del curso (registros antiguos de un curso borrado) dice «Curso eliminado» 1ms
+ ✓ src/features/export/model/exportView.test.ts > historial de descargas > avisa mientras carga, si falla y si está vacío 1ms
+ ✓ src/features/review/components/VerificationBadge.test.tsx > insignia de verificación > muestra el estado vigente sin botones 22ms
+ ✓ src/features/review/components/VerificationBadge.test.tsx > insignia de verificación > muestra el motivo y el botón para reintentar una comprobación pendiente 3ms
+ ✓ src/features/review/components/VerificationBadge.test.tsx > insignia de verificación > con cambios sin guardar, el reintento queda desactivado con su aviso 1ms
+ ✓ src/features/review/components/VerificationBadge.test.tsx > insignia de verificación > sin copia completa muestra el aviso de regenerar en lugar del botón 3ms
+ ✓ src/features/review/components/VerificationBadge.test.tsx > insignia de verificación > un respaldo insuficiente se anuncia como alerta con su motivo 2ms
+ ✓ src/features/review/components/VerificationBadge.test.tsx > insignia de verificación > no muestra textos de proveedores ni del modelo 5E 1ms
+ ✓ src/features/review/components/VerificationBadge.test.tsx > insignia de verificación > en modo compacto muestra solo la etiqueta en un span sin botones anidados 3ms
+ ✓ src/features/review/model/reviewList.test.ts > lista de recursos en revisión > muestra carga, vacío y error con mensajes para el docente 8ms
+ ✓ src/features/review/model/reviewList.test.ts > lista de recursos en revisión > una sesión vencida se distingue para devolver al docente al acceso 2ms
+ ✓ src/features/review/model/reviewList.test.ts > lista de recursos en revisión > un error de red muestra el mensaje general 1ms
+ ✓ src/features/review/model/reviewList.test.ts > lista de recursos en revisión > reemplaza un recurso guardado sin cambiar el orden de la lista 1ms
+ ✓ src/features/review/model/reviewList.test.ts > lista de recursos en revisión > encuentra la versión vigente de un recurso al recargarlo después de un conflicto 3ms
+ ✓ src/features/courses/model/courseForm.test.ts > Formulario de cursos > normaliza los datos y deja que el servidor numere los resultados sin código 5ms
+ ✓ src/features/courses/model/courseForm.test.ts > Formulario de cursos > exige un curso con al menos una unidad y un título por unidad 1ms
+ ✓ src/features/courses/model/courseForm.test.ts > Formulario de cursos > conserva los identificadores guardados y omite los de las unidades y resultados nuevos 1ms
+ ✓ src/features/review/model/verificationView.test.ts > qué muestra la insignia de verificación > vigente: solo el estado, sin motivo ni acción 5ms
+ ✓ src/features/review/model/verificationView.test.ts > qué muestra la insignia de verificación > pendiente con copia completa: motivo y «Reintentar comprobación» (REV-C3) 1ms
+ ✓ src/features/review/model/verificationView.test.ts > qué muestra la insignia de verificación > pendiente sin copia completa: no ofrece reintentar e indica regenerar (REV-C3, REV-C11) 1ms
+ ✓ src/features/review/model/verificationView.test.ts > qué muestra la insignia de verificación > insuficiente: motivo y sugerencia de corregir el texto o regenerar 1ms
+ ✓ src/features/review/model/verificationView.test.ts > qué muestra la insignia de verificación > sin verificación todavía: se comprobará al guardar 3ms
+ ✓ src/features/generation/hooks/generationStorage.test.ts > Pedido guardado por unidad > guarda, lee y limpia el pedido bajo generation:{unitId} 4ms
+ ✓ src/features/generation/hooks/generationStorage.test.ts > Pedido guardado por unidad > ignora valores dañados o con otra forma 1ms
+ ✓ src/features/generation/hooks/generationStorage.test.ts > Pedido guardado por unidad > no falla si el navegador bloquea el almacenamiento 2ms
+ ✓ src/features/review/model/citations.test.ts > extractCitedFragments > asigna etiquetas F1, F2… según el orden de citas y recorta extractos a 300 caracteres 4ms
+ ✓ src/features/review/model/citations.test.ts > extractCitedFragments > oculta documentName cuando contiene Wikipedia y usa el dominio o «Fuente web» 1ms
+ ✓ src/features/review/model/citations.test.ts > extractCitedFragments > ignora URLs no http/https 0ms
+
+ Test Files  53 passed (53)
+      Tests  432 passed (432)
+   Start at  21:36:16
+   Duration  44.18s (transform 4.23s, setup 0ms, import 29.95s, tests 2.89s, environment 25ms)
+
+JUNIT report written to <repo-frontend>/docs/evidence/revision-exportacion/frontend-vitest-20261209-dc30a66.xml

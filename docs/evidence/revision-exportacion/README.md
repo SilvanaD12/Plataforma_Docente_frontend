@@ -81,7 +81,7 @@ $BackendDir = "C:\ruta\a\Plataforma_Docente_backend"
 # Base SQLite temporal: un archivo nuevo fuera de los repositorios (aquí, en la carpeta temporal de Windows):
 $TempDb = "$env:TEMP\rev-real-backend.db"
 cd "$BackendDir\backend"
-$env:DATABASE_URL = "sqlite:///" + ($TempDb -replace '\', '/')
+$env:DATABASE_URL = "sqlite:///" + $TempDb.Replace('\', '/')
 $env:LLM_PROVIDER = "rules"
 $env:TOPIC_SEARCH_ENABLED = "false"
 $env:CORS_ALLOWED_ORIGINS = "http://localhost:5199"

@@ -1,5 +1,5 @@
 
- RUN  v4.1.12 E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend
+ RUN  v4.1.12 <repo-frontend>
 
  ✓ src/features/generation/model/generationForm.test.ts > Formulario de generación > agrupa el catálogo por etapa y omite las etapas vacías 4ms
  ✓ src/features/generation/model/generationForm.test.ts > Formulario de generación > en modo individual reemplaza el tipo elegido y al cambiar de modo conserva solo el primero 1ms
@@ -289,25 +289,25 @@
  ✓ src/features/review/model/reviewSections.test.ts > reviewSections > closeSectionCards no pliega tarjetas con cambios sin guardar 1ms
 stderr | src/app/TeacherWorkspace.test.tsx > menú del docente > ofrece «Mis descargas» junto a «Mis cursos», aunque no haya cursos (revisión de Silvana, PR #7)
 Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
-    at MemoryRouter (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
+    at MemoryRouter (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
 Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
-    at LinkWithRef (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10678:5)
-    at NavLinkWithRef (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10757:21)
+    at LinkWithRef (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10678:5)
+    at NavLinkWithRef (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10757:21)
     at nav
     at aside
     at div
-    at TeacherWorkspace (E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/src/app/TeacherWorkspace.tsx:7:29)
-    at Router (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7183:13)
-    at MemoryRouter (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
+    at TeacherWorkspace (<repo-frontend>/src/app/TeacherWorkspace.tsx:7:29)
+    at Router (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7183:13)
+    at MemoryRouter (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
 Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
-    at LinkWithRef (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10678:5)
-    at NavLinkWithRef (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10757:21)
+    at LinkWithRef (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10678:5)
+    at NavLinkWithRef (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10757:21)
     at nav
     at aside
     at div
-    at TeacherWorkspace (E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/src/app/TeacherWorkspace.tsx:7:29)
-    at Router (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7183:13)
-    at MemoryRouter (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
+    at TeacherWorkspace (<repo-frontend>/src/app/TeacherWorkspace.tsx:7:29)
+    at Router (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7183:13)
+    at MemoryRouter (file:///<repo-frontend>/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
 
  ✓ src/app/TeacherWorkspace.test.tsx > menú del docente > ofrece «Mis descargas» junto a «Mis cursos», aunque no haya cursos (revisión de Silvana, PR #7) 30ms
  ✓ src/features/review/components/ResourceCard.test.tsx > ResourceCard > cerrada muestra solo la cabecera compacta sin montar el editor 22ms
@@ -461,4 +461,4 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
    Start at  21:36:16
    Duration  44.18s (transform 4.23s, setup 0ms, import 29.95s, tests 2.89s, environment 25ms)
 
-JUNIT report written to E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/docs/evidence/revision-exportacion/frontend-vitest-20261209-dc30a66.xml
+JUNIT report written to <repo-frontend>/docs/evidence/revision-exportacion/frontend-vitest-20261209-dc30a66.xml

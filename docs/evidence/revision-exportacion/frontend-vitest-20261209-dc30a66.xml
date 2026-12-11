@@ -1,33 +1,33 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <testsuites name="vitest tests" tests="432" failures="0" errors="0" time="2.8854356">
-    <testsuite name="src/app/TeacherWorkspace.test.tsx" timestamp="2026-12-10T02:37:00.812Z" hostname="DESKTOP-UARS5B2" tests="1" failures="0" errors="0" skipped="0" time="0.0333081">
+    <testsuite name="src/app/TeacherWorkspace.test.tsx" timestamp="2026-12-10T02:37:00.812Z" hostname="&lt;equipo&gt;" tests="1" failures="0" errors="0" skipped="0" time="0.0333081">
         <testcase classname="src/app/TeacherWorkspace.test.tsx" name="menú del docente &gt; ofrece «Mis descargas» junto a «Mis cursos», aunque no haya cursos (revisión de Silvana, PR #7)" time="0.0303225">
             <system-err>
 Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer&apos;s output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
-    at MemoryRouter (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
+    at MemoryRouter (file:///&lt;repo-frontend&gt;/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
 Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer&apos;s output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
-    at LinkWithRef (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10678:5)
-    at NavLinkWithRef (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10757:21)
+    at LinkWithRef (file:///&lt;repo-frontend&gt;/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10678:5)
+    at NavLinkWithRef (file:///&lt;repo-frontend&gt;/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10757:21)
     at nav
     at aside
     at div
-    at TeacherWorkspace (E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/src/app/TeacherWorkspace.tsx:7:29)
-    at Router (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7183:13)
-    at MemoryRouter (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
+    at TeacherWorkspace (&lt;repo-frontend&gt;/src/app/TeacherWorkspace.tsx:7:29)
+    at Router (file:///&lt;repo-frontend&gt;/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7183:13)
+    at MemoryRouter (file:///&lt;repo-frontend&gt;/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
 Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer&apos;s output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
-    at LinkWithRef (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10678:5)
-    at NavLinkWithRef (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10757:21)
+    at LinkWithRef (file:///&lt;repo-frontend&gt;/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10678:5)
+    at NavLinkWithRef (file:///&lt;repo-frontend&gt;/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:10757:21)
     at nav
     at aside
     at div
-    at TeacherWorkspace (E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/src/app/TeacherWorkspace.tsx:7:29)
-    at Router (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7183:13)
-    at MemoryRouter (file:///E:/Juan_Ciclo_2026/tallerintegrador/Plataforma_Docente_frontend/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
+    at TeacherWorkspace (&lt;repo-frontend&gt;/src/app/TeacherWorkspace.tsx:7:29)
+    at Router (file:///&lt;repo-frontend&gt;/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7183:13)
+    at MemoryRouter (file:///&lt;repo-frontend&gt;/node_modules/react-router/dist/development/chunk-Z7SQORRT.mjs:7093:3)
 
             </system-err>
         </testcase>
     </testsuite>
-    <testsuite name="src/shared/api/httpClient.test.ts" timestamp="2026-12-10T02:37:00.818Z" hostname="DESKTOP-UARS5B2" tests="13" failures="0" errors="0" skipped="0" time="0.2475206">
+    <testsuite name="src/shared/api/httpClient.test.ts" timestamp="2026-12-10T02:37:00.818Z" hostname="&lt;equipo&gt;" tests="13" failures="0" errors="0" skipped="0" time="0.2475206">
         <testcase classname="src/shared/api/httpClient.test.ts" name="Cliente HTTP compartido &gt; envía las cabeceras adicionales junto con Authorization y Content-Type" time="0.1595498">
         </testcase>
         <testcase classname="src/shared/api/httpClient.test.ts" name="Cliente HTTP compartido &gt; no deja que una cabecera adicional reemplace la sesión" time="0.0014019">
@@ -55,7 +55,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/shared/api/httpClient.test.ts" name="descarga de archivos &gt; un error trae el código y los detalles, como en las demás solicitudes" time="0.0008749">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/auth/api/authApi.test.ts" timestamp="2026-12-10T02:37:00.823Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.0933746">
+    <testsuite name="src/features/auth/api/authApi.test.ts" timestamp="2026-12-10T02:37:00.823Z" hostname="&lt;equipo&gt;" tests="5" failures="0" errors="0" skipped="0" time="0.0933746">
         <testcase classname="src/features/auth/api/authApi.test.ts" name="API de autenticación &gt; inicia sesión sin enviar un token anterior" time="0.0723169">
         </testcase>
         <testcase classname="src/features/auth/api/authApi.test.ts" name="API de autenticación &gt; crea una cuenta y devuelve su sesión" time="0.0021083">
@@ -67,7 +67,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/auth/api/authApi.test.ts" name="API de autenticación &gt; conserva el estado y el mensaje de error del backend" time="0.0028181">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/auth/api/sessionStore.test.ts" timestamp="2026-12-10T02:37:00.825Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.0093291">
+    <testsuite name="src/features/auth/api/sessionStore.test.ts" timestamp="2026-12-10T02:37:00.825Z" hostname="&lt;equipo&gt;" tests="5" failures="0" errors="0" skipped="0" time="0.0093291">
         <testcase classname="src/features/auth/api/sessionStore.test.ts" name="almacenamiento de sesión &gt; persiste el token fuera de la pestaña que inició sesión" time="0.002698">
         </testcase>
         <testcase classname="src/features/auth/api/sessionStore.test.ts" name="almacenamiento de sesión &gt; migra el token de una pestaña abierta antes de la actualización" time="0.0026924">
@@ -79,7 +79,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/auth/api/sessionStore.test.ts" name="almacenamiento de sesión &gt; conserva un token más reciente al limpiar el de una sesión anterior" time="0.0004779">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/courses/api/coursesApi.test.ts" timestamp="2026-12-10T02:37:00.826Z" hostname="DESKTOP-UARS5B2" tests="6" failures="0" errors="0" skipped="0" time="0.0672274">
+    <testsuite name="src/features/courses/api/coursesApi.test.ts" timestamp="2026-12-10T02:37:00.826Z" hostname="&lt;equipo&gt;" tests="6" failures="0" errors="0" skipped="0" time="0.0672274">
         <testcase classname="src/features/courses/api/coursesApi.test.ts" name="API de cursos &gt; elimina el curso con el token y acepta una respuesta 204 vacía" time="0.0436815">
         </testcase>
         <testcase classname="src/features/courses/api/coursesApi.test.ts" name="API de cursos &gt; carga los cursos y sus unidades con el token de la sesión" time="0.0123682">
@@ -93,7 +93,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/courses/api/coursesApi.test.ts" name="API de cursos &gt; actualiza el curso existente con sus identificadores mediante PUT" time="0.0014608">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/courses/model/courseForm.test.ts" timestamp="2026-12-10T02:37:00.828Z" hostname="DESKTOP-UARS5B2" tests="3" failures="0" errors="0" skipped="0" time="0.012679">
+    <testsuite name="src/features/courses/model/courseForm.test.ts" timestamp="2026-12-10T02:37:00.828Z" hostname="&lt;equipo&gt;" tests="3" failures="0" errors="0" skipped="0" time="0.012679">
         <testcase classname="src/features/courses/model/courseForm.test.ts" name="Formulario de cursos &gt; normaliza los datos y deja que el servidor numere los resultados sin código" time="0.0051322">
         </testcase>
         <testcase classname="src/features/courses/model/courseForm.test.ts" name="Formulario de cursos &gt; exige un curso con al menos una unidad y un título por unidad" time="0.0009568">
@@ -101,7 +101,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/courses/model/courseForm.test.ts" name="Formulario de cursos &gt; conserva los identificadores guardados y omite los de las unidades y resultados nuevos" time="0.0010159">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/export/api/exportApi.test.ts" timestamp="2026-12-10T02:37:00.829Z" hostname="DESKTOP-UARS5B2" tests="4" failures="0" errors="0" skipped="0" time="0.0644873">
+    <testsuite name="src/features/export/api/exportApi.test.ts" timestamp="2026-12-10T02:37:00.829Z" hostname="&lt;equipo&gt;" tests="4" failures="0" errors="0" skipped="0" time="0.0644873">
         <testcase classname="src/features/export/api/exportApi.test.ts" name="API de exportación &gt; pide el archivo del formato elegido con todos los recursos que cumplen (REV-C7)" time="0.0543844">
         </testcase>
         <testcase classname="src/features/export/api/exportApi.test.ts" name="API de exportación &gt; si el servidor no manda el nombre, usa uno con la extensión del formato" time="0.0019227">
@@ -111,7 +111,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/export/api/exportApi.test.ts" name="API de exportación &gt; lee el historial del docente y muestra «Curso eliminado» cuando courseName es null (REV-C9)" time="0.0027771">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/export/model/exportView.test.ts" timestamp="2026-12-10T02:37:00.831Z" hostname="DESKTOP-UARS5B2" tests="11" failures="0" errors="0" skipped="0" time="0.1432433">
+    <testsuite name="src/features/export/model/exportView.test.ts" timestamp="2026-12-10T02:37:00.831Z" hostname="&lt;equipo&gt;" tests="11" failures="0" errors="0" skipped="0" time="0.1432433">
         <testcase classname="src/features/export/model/exportView.test.ts" name="formatos de exportación &gt; ofrece SCORM, Moodle y el documento de la unidad" time="0.0065662">
         </testcase>
         <testcase classname="src/features/export/model/exportView.test.ts" name="motivo cuando no se puede exportar &gt; formatea motivos de exclusión en singular y plural" time="0.0085567">
@@ -135,7 +135,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/export/model/exportView.test.ts" name="historial de descargas &gt; avisa mientras carga, si falla y si está vacío" time="0.0008808">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/export/pages/DownloadsPage.test.tsx" timestamp="2026-12-10T02:37:00.834Z" hostname="DESKTOP-UARS5B2" tests="3" failures="0" errors="0" skipped="0" time="0.0235237">
+    <testsuite name="src/features/export/pages/DownloadsPage.test.tsx" timestamp="2026-12-10T02:37:00.834Z" hostname="&lt;equipo&gt;" tests="3" failures="0" errors="0" skipped="0" time="0.0235237">
         <testcase classname="src/features/export/pages/DownloadsPage.test.tsx" name="página «Mis descargas» &gt; carga el historial del docente sin depender de un curso ni de una unidad (REV-C9)" time="0.0124601">
         </testcase>
         <testcase classname="src/features/export/pages/DownloadsPage.test.tsx" name="página «Mis descargas» &gt; explica que las descargas se conservan aunque se borre el curso" time="0.0018451">
@@ -143,7 +143,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/export/pages/DownloadsPage.test.tsx" name="página «Mis descargas» &gt; no muestra textos de proveedores ni del modelo 5E" time="0.0052323">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/export/pages/ExportPage.test.tsx" timestamp="2026-12-10T02:37:00.837Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.0250869">
+    <testsuite name="src/features/export/pages/ExportPage.test.tsx" timestamp="2026-12-10T02:37:00.837Z" hostname="&lt;equipo&gt;" tests="5" failures="0" errors="0" skipped="0" time="0.0250869">
         <testcase classname="src/features/export/pages/ExportPage.test.tsx" name="pestaña de exportación &gt; ofrece un botón por formato y carga el historial" time="0.0146401">
         </testcase>
         <testcase classname="src/features/export/pages/ExportPage.test.tsx" name="pestaña de exportación &gt; explica qué recursos entran en el archivo" time="0.0011582">
@@ -155,7 +155,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/export/pages/ExportPage.test.tsx" name="pestaña de exportación &gt; no muestra el modal de vista previa cuando initialPreview es null" time="0.0014224">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/generation/api/generationApi.test.ts" timestamp="2026-12-10T02:37:00.838Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.0562319">
+    <testsuite name="src/features/generation/api/generationApi.test.ts" timestamp="2026-12-10T02:37:00.838Z" hostname="&lt;equipo&gt;" tests="5" failures="0" errors="0" skipped="0" time="0.0562319">
         <testcase classname="src/features/generation/api/generationApi.test.ts" name="API de pedidos de generación &gt; crea el pedido con la clave de idempotencia y la sesión, y lo marca como nuevo con 202" time="0.0461089">
         </testcase>
         <testcase classname="src/features/generation/api/generationApi.test.ts" name="API de pedidos de generación &gt; devuelve el pedido existente sin marcarlo como nuevo con 200" time="0.001111">
@@ -167,7 +167,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/generation/api/generationApi.test.ts" name="API de pedidos de generación &gt; lista los pedidos activos de la unidad" time="0.0011228">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/generation/api/generationPlansApi.test.ts" timestamp="2026-12-10T02:37:00.842Z" hostname="DESKTOP-UARS5B2" tests="11" failures="0" errors="0" skipped="0" time="0.0581519">
+    <testsuite name="src/features/generation/api/generationPlansApi.test.ts" timestamp="2026-12-10T02:37:00.842Z" hostname="&lt;equipo&gt;" tests="11" failures="0" errors="0" skipped="0" time="0.0581519">
         <testcase classname="src/features/generation/api/generationPlansApi.test.ts" name="API de planes de generación &gt; POST /generation-plans envía la clave y el cuerpo, y marca el plan como nuevo con 201" time="0.0446743">
         </testcase>
         <testcase classname="src/features/generation/api/generationPlansApi.test.ts" name="API de planes de generación &gt; con la misma clave y el mismo cuerpo devuelve el plan existente (200)" time="0.0008511">
@@ -191,13 +191,13 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/generation/api/generationPlansApi.test.ts" name="API de planes de generación &gt; PLAN_EVIDENCE_STALE al generar trae los documentos afectados" time="0.0005656">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/generation/api/resourceTypesApi.test.ts" timestamp="2026-12-10T02:37:00.845Z" hostname="DESKTOP-UARS5B2" tests="2" failures="0" errors="0" skipped="0" time="0.1030238">
+    <testsuite name="src/features/generation/api/resourceTypesApi.test.ts" timestamp="2026-12-10T02:37:00.845Z" hostname="&lt;equipo&gt;" tests="2" failures="0" errors="0" skipped="0" time="0.1030238">
         <testcase classname="src/features/generation/api/resourceTypesApi.test.ts" name="API de tipos de recurso &gt; carga el catálogo público sin enviar la sesión" time="0.0939933">
         </testcase>
         <testcase classname="src/features/generation/api/resourceTypesApi.test.ts" name="API de tipos de recurso &gt; conserva el mensaje del servidor si el catálogo no está disponible" time="0.006286">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/generation/components/components.test.tsx" timestamp="2026-12-10T02:37:00.846Z" hostname="DESKTOP-UARS5B2" tests="17" failures="0" errors="0" skipped="0" time="0.1731048">
+    <testsuite name="src/features/generation/components/components.test.tsx" timestamp="2026-12-10T02:37:00.846Z" hostname="&lt;equipo&gt;" tests="17" failures="0" errors="0" skipped="0" time="0.1731048">
         <testcase classname="src/features/generation/components/components.test.tsx" name="Formulario de generación &gt; ofrece los tipos del catálogo por etapa, con casillas en modo secuencia" time="0.0338037">
         </testcase>
         <testcase classname="src/features/generation/components/components.test.tsx" name="Formulario de generación &gt; usa un solo tipo en modo individual y bloquea el resto al llegar a 8 en secuencia" time="0.0235351">
@@ -233,7 +233,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/generation/components/components.test.tsx" name="Vista previa del pedido (HU-040) &gt; el formulario muestra «Planificar» y no abre la vista previa al renderizarse" time="0.0016137">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/generation/components/generationPlan.test.tsx" timestamp="2026-12-10T02:37:00.850Z" hostname="DESKTOP-UARS5B2" tests="27" failures="0" errors="0" skipped="0" time="0.3308669">
+    <testsuite name="src/features/generation/components/generationPlan.test.tsx" timestamp="2026-12-10T02:37:00.850Z" hostname="&lt;equipo&gt;" tests="27" failures="0" errors="0" skipped="0" time="0.3308669">
         <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Pantalla del plan (PLAN-C12) &gt; muestra los ítems agrupados por etapa con su nombre, tipo, cantidad y propósito" time="0.1568179">
         </testcase>
         <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Pantalla del plan (PLAN-C12) &gt; los conceptos propios se editan y los de otros ítems son de solo lectura" time="0.0069981">
@@ -289,7 +289,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/generation/components/generationPlan.test.tsx" name="Ningún texto menciona la metodología (PLAN-R8) &gt; los textos de la pantalla de Generación no dicen «5E»" time="0.0641367">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/generation/hooks/generationStorage.test.ts" timestamp="2026-12-10T02:37:00.858Z" hostname="DESKTOP-UARS5B2" tests="3" failures="0" errors="0" skipped="0" time="0.0092402">
+    <testsuite name="src/features/generation/hooks/generationStorage.test.ts" timestamp="2026-12-10T02:37:00.858Z" hostname="&lt;equipo&gt;" tests="3" failures="0" errors="0" skipped="0" time="0.0092402">
         <testcase classname="src/features/generation/hooks/generationStorage.test.ts" name="Pedido guardado por unidad &gt; guarda, lee y limpia el pedido bajo generation:{unitId}" time="0.0041677">
         </testcase>
         <testcase classname="src/features/generation/hooks/generationStorage.test.ts" name="Pedido guardado por unidad &gt; ignora valores dañados o con otra forma" time="0.00098">
@@ -297,7 +297,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/generation/hooks/generationStorage.test.ts" name="Pedido guardado por unidad &gt; no falla si el navegador bloquea el almacenamiento" time="0.0015457">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/generation/hooks/useGenerationPlan.test.ts" timestamp="2026-12-10T02:37:00.859Z" hostname="DESKTOP-UARS5B2" tests="3" failures="0" errors="0" skipped="0" time="0.0535827">
+    <testsuite name="src/features/generation/hooks/useGenerationPlan.test.ts" timestamp="2026-12-10T02:37:00.859Z" hostname="&lt;equipo&gt;" tests="3" failures="0" errors="0" skipped="0" time="0.0535827">
         <testcase classname="src/features/generation/hooks/useGenerationPlan.test.ts" name="Recuperar el plan al recargar (PLAN-C14) &gt; pide la lista de planes de la unidad y restaura el último borrador con sus cambios guardados" time="0.0493413">
         </testcase>
         <testcase classname="src/features/generation/hooks/useGenerationPlan.test.ts" name="Recuperar el plan al recargar (PLAN-C14) &gt; no restaura un plan ya usado ni nada si la unidad no tiene planes" time="0.00144">
@@ -305,7 +305,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/generation/hooks/useGenerationPlan.test.ts" name="Clave de idempotencia del plan &gt; reutiliza la clave solo para reenviar el mismo cuerpo tras un fallo de red" time="0.0007354">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/generation/hooks/useGenerationRequest.test.ts" timestamp="2026-12-10T02:37:00.860Z" hostname="DESKTOP-UARS5B2" tests="14" failures="0" errors="0" skipped="0" time="0.036069">
+    <testsuite name="src/features/generation/hooks/useGenerationRequest.test.ts" timestamp="2026-12-10T02:37:00.860Z" hostname="&lt;equipo&gt;" tests="14" failures="0" errors="0" skipped="0" time="0.036069">
         <testcase classname="src/features/generation/hooks/useGenerationRequest.test.ts" name="Consulta periódica &gt; espera 2 s y crece hasta 10 s" time="0.0057039">
         </testcase>
         <testcase classname="src/features/generation/hooks/useGenerationRequest.test.ts" name="Consulta periódica &gt; se detiene al llegar a un estado final" time="0.00288">
@@ -335,7 +335,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/generation/hooks/useGenerationRequest.test.ts" name="Recuperación al recargar &gt; sin nada guardado usa el pedido activo más reciente, o ninguno" time="0.0007116">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/generation/hooks/useProcessedMaterial.test.ts" timestamp="2026-12-10T02:37:00.863Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.0846407">
+    <testsuite name="src/features/generation/hooks/useProcessedMaterial.test.ts" timestamp="2026-12-10T02:37:00.863Z" hostname="&lt;equipo&gt;" tests="5" failures="0" errors="0" skipped="0" time="0.0846407">
         <testcase classname="src/features/generation/hooks/useProcessedMaterial.test.ts" name="Disponibilidad de material en Generación &gt; consulta solo el estado de la unidad solicitada (false)" time="0.076864">
         </testcase>
         <testcase classname="src/features/generation/hooks/useProcessedMaterial.test.ts" name="Disponibilidad de material en Generación &gt; consulta solo el estado de la unidad solicitada (false)" time="0.0011621">
@@ -347,7 +347,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/generation/hooks/useProcessedMaterial.test.ts" name="Disponibilidad de material en Generación &gt; distingue una consulta fallida de una unidad sin material" time="0.0017459">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/generation/hooks/useStartGeneration.test.ts" timestamp="2026-12-10T02:37:00.865Z" hostname="DESKTOP-UARS5B2" tests="7" failures="0" errors="0" skipped="0" time="0.0300385">
+    <testsuite name="src/features/generation/hooks/useStartGeneration.test.ts" timestamp="2026-12-10T02:37:00.865Z" hostname="&lt;equipo&gt;" tests="7" failures="0" errors="0" skipped="0" time="0.0300385">
         <testcase classname="src/features/generation/hooks/useStartGeneration.test.ts" name="Clave de idempotencia &gt; reutiliza la clave solo para el mismo cuerpo sin respuesta confirmada" time="0.0038839">
         </testcase>
         <testcase classname="src/features/generation/hooks/useStartGeneration.test.ts" name="Clave de idempotencia &gt; crea claves que cumplen el formato del contrato" time="0.0089788">
@@ -363,7 +363,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/generation/hooks/useStartGeneration.test.ts" name="Envío del pedido &gt; con fresh usa otra clave aunque el cuerpo sea el mismo (tras un 409)" time="0.0006708">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/generation/model/generationErrors.test.ts" timestamp="2026-12-10T02:37:00.866Z" hostname="DESKTOP-UARS5B2" tests="7" failures="0" errors="0" skipped="0" time="0.0144575">
+    <testsuite name="src/features/generation/model/generationErrors.test.ts" timestamp="2026-12-10T02:37:00.866Z" hostname="&lt;equipo&gt;" tests="7" failures="0" errors="0" skipped="0" time="0.0144575">
         <testcase classname="src/features/generation/model/generationErrors.test.ts" name="Errores de generación &gt; distingue los errores por el code de la API" time="0.0037059">
         </testcase>
         <testcase classname="src/features/generation/model/generationErrors.test.ts" name="Errores de generación &gt; con code, el status no decide: un code desconocido es un error general" time="0.0006225">
@@ -379,7 +379,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/generation/model/generationErrors.test.ts" name="Errores de generación &gt; lee los problemas de PLAN_INVALID y los documentos de PLAN_EVIDENCE_STALE, e ignora detalles con otra forma" time="0.0020252">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/generation/model/generationForm.test.ts" timestamp="2026-12-10T02:37:00.873Z" hostname="DESKTOP-UARS5B2" tests="12" failures="0" errors="0" skipped="0" time="0.0190773">
+    <testsuite name="src/features/generation/model/generationForm.test.ts" timestamp="2026-12-10T02:37:00.873Z" hostname="&lt;equipo&gt;" tests="12" failures="0" errors="0" skipped="0" time="0.0190773">
         <testcase classname="src/features/generation/model/generationForm.test.ts" name="Formulario de generación &gt; agrupa el catálogo por etapa y omite las etapas vacías" time="0.0038832">
         </testcase>
         <testcase classname="src/features/generation/model/generationForm.test.ts" name="Formulario de generación &gt; en modo individual reemplaza el tipo elegido y al cambiar de modo conserva solo el primero" time="0.000598">
@@ -405,7 +405,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/generation/model/generationForm.test.ts" name="Borrador del chat de Generación &gt; muestra la incompatibilidad de una imagen sola y la resuelve al elegir Multimedia" time="0.0006138">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/generation/model/generationPlan.test.ts" timestamp="2026-12-10T02:37:00.875Z" hostname="DESKTOP-UARS5B2" tests="24" failures="0" errors="0" skipped="0" time="0.0250297">
+    <testsuite name="src/features/generation/model/generationPlan.test.ts" timestamp="2026-12-10T02:37:00.875Z" hostname="&lt;equipo&gt;" tests="24" failures="0" errors="0" skipped="0" time="0.0250297">
         <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Mover conceptos entre ítems &gt; pasa el concepto al final del destino y lo quita del origen" time="0.0030315">
         </testcase>
         <testcase classname="src/features/generation/model/generationPlan.test.ts" name="Mover conceptos entre ítems &gt; si el destino ya tiene el concepto (sin importar mayúsculas), solo lo quita del origen" time="0.0005159">
@@ -455,7 +455,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/generation/model/generationPlan.test.ts" name="previousUnitConcepts &gt; sin el campo o con una forma inválida devuelve []" time="0.000385">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/generation/model/generationPreview.test.ts" timestamp="2026-12-10T02:37:00.880Z" hostname="DESKTOP-UARS5B2" tests="8" failures="0" errors="0" skipped="0" time="0.0195956">
+    <testsuite name="src/features/generation/model/generationPreview.test.ts" timestamp="2026-12-10T02:37:00.880Z" hostname="&lt;equipo&gt;" tests="8" failures="0" errors="0" skipped="0" time="0.0195956">
         <testcase classname="src/features/generation/model/generationPreview.test.ts" name="Vista previa del pedido (HU-040) &gt; muestra los pasos en el mismo orden que el cuerpo del pedido para una selección desordenada" time="0.0046566">
         </testcase>
         <testcase classname="src/features/generation/model/generationPreview.test.ts" name="Vista previa del pedido (HU-040) &gt; ordena una secuencia que recorre las 5 etapas como el cuerpo del pedido" time="0.0008564">
@@ -473,7 +473,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/generation/model/generationPreview.test.ts" name="Confirmación desde la vista previa &gt; no abre la vista previa si el pedido tiene un problema" time="0.0004839">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/generation/model/generationRequest.test.ts" timestamp="2026-12-10T02:37:00.882Z" hostname="DESKTOP-UARS5B2" tests="6" failures="0" errors="0" skipped="0" time="0.0056507">
+    <testsuite name="src/features/generation/model/generationRequest.test.ts" timestamp="2026-12-10T02:37:00.882Z" hostname="&lt;equipo&gt;" tests="6" failures="0" errors="0" skipped="0" time="0.0056507">
         <testcase classname="src/features/generation/model/generationRequest.test.ts" name="Pedido de generación &gt; reconoce los estados finales para dejar de consultar" time="0.001846">
         </testcase>
         <testcase classname="src/features/generation/model/generationRequest.test.ts" name="Pedido de generación &gt; nombra en español cada estado del pedido y de los pasos" time="0.0008821">
@@ -487,7 +487,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/generation/model/generationRequest.test.ts" name="Pedido de generación &gt; enlaza cada recurso con la pestaña Revisión de la misma unidad" time="0.0001884">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/materials/api/materialsApi.test.ts" timestamp="2026-12-10T02:37:00.885Z" hostname="DESKTOP-UARS5B2" tests="6" failures="0" errors="0" skipped="0" time="0.0931765">
+    <testsuite name="src/features/materials/api/materialsApi.test.ts" timestamp="2026-12-10T02:37:00.885Z" hostname="&lt;equipo&gt;" tests="6" failures="0" errors="0" skipped="0" time="0.0931765">
         <testcase classname="src/features/materials/api/materialsApi.test.ts" name="API de materiales (MAT-01) &gt; lista los documentos enviando el token de autenticación" time="0.068709">
         </testcase>
         <testcase classname="src/features/materials/api/materialsApi.test.ts" name="API de materiales (MAT-01) &gt; procesa el material mediante POST a /process" time="0.0019754">
@@ -501,7 +501,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/materials/api/materialsApi.test.ts" name="API de materiales (MAT-01) &gt; ejecuta búsqueda de evidencia por unidad" time="0.002332">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/materials/components/ChunkListModal.test.tsx" timestamp="2026-12-10T02:37:00.887Z" hostname="DESKTOP-UARS5B2" tests="4" failures="0" errors="0" skipped="0" time="0.0257663">
+    <testsuite name="src/features/materials/components/ChunkListModal.test.tsx" timestamp="2026-12-10T02:37:00.887Z" hostname="&lt;equipo&gt;" tests="4" failures="0" errors="0" skipped="0" time="0.0257663">
         <testcase classname="src/features/materials/components/ChunkListModal.test.tsx" name="ChunkListModal &gt; no renderiza nada si isOpen es false" time="0.0142133">
         </testcase>
         <testcase classname="src/features/materials/components/ChunkListModal.test.tsx" name="ChunkListModal &gt; renderiza la lista de fragmentos indexados cuando está abierto" time="0.0023443">
@@ -511,7 +511,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/materials/components/ChunkListModal.test.tsx" name="ChunkListModal &gt; muestra el mensaje de error dentro del diálogo si la carga falla" time="0.0034823">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/materials/components/DocumentCard.test.tsx" timestamp="2026-12-10T02:37:00.888Z" hostname="DESKTOP-UARS5B2" tests="6" failures="0" errors="0" skipped="0" time="0.0347077">
+    <testsuite name="src/features/materials/components/DocumentCard.test.tsx" timestamp="2026-12-10T02:37:00.888Z" hostname="&lt;equipo&gt;" tests="6" failures="0" errors="0" skipped="0" time="0.0347077">
         <testcase classname="src/features/materials/components/DocumentCard.test.tsx" name="DocumentCard &gt; renderiza la información del documento en estado registrado" time="0.0259885">
         </testcase>
         <testcase classname="src/features/materials/components/DocumentCard.test.tsx" name="DocumentCard &gt; muestra el botón para ver fragmentos cuando el estado es procesado" time="0.0009771">
@@ -525,11 +525,11 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/materials/components/DocumentCard.test.tsx" name="DocumentCard &gt; muestra el aviso no bloqueante de duplicado entre unidades" time="0.0010988">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/materials/components/EvidenceSearchPanel.test.tsx" timestamp="2026-12-10T02:37:00.890Z" hostname="DESKTOP-UARS5B2" tests="1" failures="0" errors="0" skipped="0" time="0.0193566">
+    <testsuite name="src/features/materials/components/EvidenceSearchPanel.test.tsx" timestamp="2026-12-10T02:37:00.890Z" hostname="&lt;equipo&gt;" tests="1" failures="0" errors="0" skipped="0" time="0.0193566">
         <testcase classname="src/features/materials/components/EvidenceSearchPanel.test.tsx" name="EvidenceSearchPanel &gt; renderiza el formulario de consulta de evidencias" time="0.0163512">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/materials/components/MaterialUploadForm.test.tsx" timestamp="2026-12-10T02:37:00.892Z" hostname="DESKTOP-UARS5B2" tests="3" failures="0" errors="0" skipped="0" time="0.0201424">
+    <testsuite name="src/features/materials/components/MaterialUploadForm.test.tsx" timestamp="2026-12-10T02:37:00.892Z" hostname="&lt;equipo&gt;" tests="3" failures="0" errors="0" skipped="0" time="0.0201424">
         <testcase classname="src/features/materials/components/MaterialUploadForm.test.tsx" name="MaterialUploadForm &gt; renderiza los campos de selección de archivo, tipo de documento y autorización sin mencionar 5E" time="0.0138707">
         </testcase>
         <testcase classname="src/features/materials/components/MaterialUploadForm.test.tsx" name="MaterialUploadForm &gt; renderiza el selector de resultados de aprendizaje cuando la unidad los tiene configurados" time="0.0021461">
@@ -537,19 +537,19 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/materials/components/MaterialUploadForm.test.tsx" name="MaterialUploadForm &gt; muestra estado deshabilitado/ocupado mientras se realiza la carga" time="0.0010935">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/materials/components/TopicSearchModal.test.tsx" timestamp="2026-12-10T02:37:00.895Z" hostname="DESKTOP-UARS5B2" tests="2" failures="0" errors="0" skipped="0" time="0.021308">
+    <testsuite name="src/features/materials/components/TopicSearchModal.test.tsx" timestamp="2026-12-10T02:37:00.895Z" hostname="&lt;equipo&gt;" tests="2" failures="0" errors="0" skipped="0" time="0.021308">
         <testcase classname="src/features/materials/components/TopicSearchModal.test.tsx" name="TopicSearchModal &gt; no muestra el diálogo abierto si isOpen es false" time="0.0162911">
         </testcase>
         <testcase classname="src/features/materials/components/TopicSearchModal.test.tsx" name="TopicSearchModal &gt; renderiza el formulario de búsqueda de fuente abierta cuando está abierto" time="0.0015893">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/materials/components/UrlImportModal.test.tsx" timestamp="2026-12-10T02:37:00.896Z" hostname="DESKTOP-UARS5B2" tests="2" failures="0" errors="0" skipped="0" time="0.0198247">
+    <testsuite name="src/features/materials/components/UrlImportModal.test.tsx" timestamp="2026-12-10T02:37:00.896Z" hostname="&lt;equipo&gt;" tests="2" failures="0" errors="0" skipped="0" time="0.0198247">
         <testcase classname="src/features/materials/components/UrlImportModal.test.tsx" name="UrlImportModal &gt; no muestra el diálogo abierto si isOpen es false" time="0.0156346">
         </testcase>
         <testcase classname="src/features/materials/components/UrlImportModal.test.tsx" name="UrlImportModal &gt; renderiza el formulario de importación desde URL cuando está abierto" time="0.0012543">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/materials/model/materialList.test.ts" timestamp="2026-12-10T02:37:00.897Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.0126161">
+    <testsuite name="src/features/materials/model/materialList.test.ts" timestamp="2026-12-10T02:37:00.897Z" hostname="&lt;equipo&gt;" tests="5" failures="0" errors="0" skipped="0" time="0.0126161">
         <testcase classname="src/features/materials/model/materialList.test.ts" name="materialList model &gt; inicializa en estado ready con los documentos dados" time="0.0039611">
         </testcase>
         <testcase classname="src/features/materials/model/materialList.test.ts" name="materialList model &gt; detecta expiración de sesión por código 401" time="0.000497">
@@ -561,7 +561,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/materials/model/materialList.test.ts" name="materialList model &gt; devuelve el mensaje adecuado según el estado" time="0.0004953">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/materials/model/materialValidation.test.ts" timestamp="2026-12-10T02:37:00.898Z" hostname="DESKTOP-UARS5B2" tests="6" failures="0" errors="0" skipped="0" time="0.0100276">
+    <testsuite name="src/features/materials/model/materialValidation.test.ts" timestamp="2026-12-10T02:37:00.898Z" hostname="&lt;equipo&gt;" tests="6" failures="0" errors="0" skipped="0" time="0.0100276">
         <testcase classname="src/features/materials/model/materialValidation.test.ts" name="materialValidation model &gt; rechaza archivos nulos" time="0.00219">
         </testcase>
         <testcase classname="src/features/materials/model/materialValidation.test.ts" name="materialValidation model &gt; rechaza extensiones no soportadas como .docx o .exe" time="0.0007972">
@@ -575,13 +575,13 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/materials/model/materialValidation.test.ts" name="materialValidation model &gt; formatea correctamente los tamaños en bytes, KB y MB" time="0.002264">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/materials/pages/MaterialPage.test.tsx" timestamp="2026-12-10T02:37:00.900Z" hostname="DESKTOP-UARS5B2" tests="2" failures="0" errors="0" skipped="0" time="0.1121166">
+    <testsuite name="src/features/materials/pages/MaterialPage.test.tsx" timestamp="2026-12-10T02:37:00.900Z" hostname="&lt;equipo&gt;" tests="2" failures="0" errors="0" skipped="0" time="0.1121166">
         <testcase classname="src/features/materials/pages/MaterialPage.test.tsx" name="pestaña de material y evidencia &gt; renderiza el título y el estado de carga inicial" time="0.0852891">
         </testcase>
         <testcase classname="src/features/materials/pages/MaterialPage.test.tsx" name="pestaña de material y evidencia &gt; incluye las secciones principales del módulo" time="0.0100759">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/api/reviewApi.test.ts" timestamp="2026-12-10T02:37:00.902Z" hostname="DESKTOP-UARS5B2" tests="13" failures="0" errors="0" skipped="0" time="0.2032367">
+    <testsuite name="src/features/review/api/reviewApi.test.ts" timestamp="2026-12-10T02:37:00.902Z" hostname="&lt;equipo&gt;" tests="13" failures="0" errors="0" skipped="0" time="0.2032367">
         <testcase classname="src/features/review/api/reviewApi.test.ts" name="API de revisión &gt; lista los recursos de la unidad con el token de la sesión" time="0.0867786">
         </testcase>
         <testcase classname="src/features/review/api/reviewApi.test.ts" name="API de revisión &gt; guarda enviando la versión de la que parte la edición (REV-R12)" time="0.0020988">
@@ -609,7 +609,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/review/api/reviewApi.test.ts" name="API de revisión &gt; consulta el reporte de duplicidad incluyendo otras unidades del curso por defecto (REV-P4)" time="0.0013294">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/components/CitationList.test.tsx" timestamp="2026-12-10T02:37:00.907Z" hostname="DESKTOP-UARS5B2" tests="4" failures="0" errors="0" skipped="0" time="0.0230297">
+    <testsuite name="src/features/review/components/CitationList.test.tsx" timestamp="2026-12-10T02:37:00.907Z" hostname="&lt;equipo&gt;" tests="4" failures="0" errors="0" skipped="0" time="0.0230297">
         <testcase classname="src/features/review/components/CitationList.test.tsx" name="CitationList &gt; inicia cerrado por defecto con botón accesible aria-expanded=&quot;false&quot;" time="0.0115288">
         </testcase>
         <testcase classname="src/features/review/components/CitationList.test.tsx" name="CitationList &gt; muestra la etiqueta F1, extracto hasta 300 caracteres, ubicación y enlace «Ver fuente»" time="0.0020397">
@@ -619,7 +619,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/review/components/CitationList.test.tsx" name="CitationList &gt; muestra aviso cuando el recurso no cita fragmentos del material" time="0.0027619">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/components/ResourceCard.test.tsx" timestamp="2026-12-10T02:37:00.908Z" hostname="DESKTOP-UARS5B2" tests="4" failures="0" errors="0" skipped="0" time="0.0443779">
+    <testsuite name="src/features/review/components/ResourceCard.test.tsx" timestamp="2026-12-10T02:37:00.908Z" hostname="&lt;equipo&gt;" tests="4" failures="0" errors="0" skipped="0" time="0.0443779">
         <testcase classname="src/features/review/components/ResourceCard.test.tsx" name="ResourceCard &gt; cerrada muestra solo la cabecera compacta sin montar el editor" time="0.0217934">
         </testcase>
         <testcase classname="src/features/review/components/ResourceCard.test.tsx" name="ResourceCard &gt; abierta muestra el editor y la sección Fuentes citadas" time="0.0143976">
@@ -629,7 +629,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/review/components/ResourceCard.test.tsx" name="ResourceCard &gt; muestra el nombre del catálogo para tipos nuevos y el respaldo legible sin guiones bajos si falta" time="0.0017977">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/components/ResourceEditor.test.tsx" timestamp="2026-12-10T02:37:00.909Z" hostname="DESKTOP-UARS5B2" tests="26" failures="0" errors="0" skipped="0" time="0.1131095">
+    <testsuite name="src/features/review/components/ResourceEditor.test.tsx" timestamp="2026-12-10T02:37:00.909Z" hostname="&lt;equipo&gt;" tests="26" failures="0" errors="0" skipped="0" time="0.1131095">
         <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="editor de un recurso &gt; muestra el título, el enunciado y las alternativas para editar" time="0.0187897">
         </testcase>
         <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="editor de un recurso &gt; sin una solicitud en curso, los campos se pueden editar" time="0.0037861">
@@ -683,7 +683,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/review/components/ResourceEditor.test.tsx" name="recurso ya aprobado (REV-P5) &gt; si un recurso aprobado tiene cambios sin guardar vuelve a mostrar el botón Aprobar" time="0.0013158">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/components/RichTextEditor.test.tsx" timestamp="2026-12-10T02:37:00.914Z" hostname="DESKTOP-UARS5B2" tests="11" failures="0" errors="0" skipped="0" time="0.0469431">
+    <testsuite name="src/features/review/components/RichTextEditor.test.tsx" timestamp="2026-12-10T02:37:00.914Z" hostname="&lt;equipo&gt;" tests="11" failures="0" errors="0" skipped="0" time="0.0469431">
         <testcase classname="src/features/review/components/RichTextEditor.test.tsx" name="escapeHtml &gt; escapa caracteres especiales HTML" time="0.0053217">
         </testcase>
         <testcase classname="src/features/review/components/RichTextEditor.test.tsx" name="initialContent &gt; devuelve párrafo vacío si no hay valores" time="0.0005996">
@@ -707,7 +707,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/review/components/RichTextEditor.test.tsx" name="RichTextEditor con editor activo &gt; deshabilita controles cuando disabled=true" time="0.0021117">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/components/StructureEditor.test.tsx" timestamp="2026-12-10T02:37:00.918Z" hostname="DESKTOP-UARS5B2" tests="3" failures="0" errors="0" skipped="0" time="0.0268893">
+    <testsuite name="src/features/review/components/StructureEditor.test.tsx" timestamp="2026-12-10T02:37:00.918Z" hostname="&lt;equipo&gt;" tests="3" failures="0" errors="0" skipped="0" time="0.0268893">
         <testcase classname="src/features/review/components/StructureEditor.test.tsx" name="editor de la estructura &gt; muestra los campos y cada elemento de la lista para editar" time="0.0164811">
         </testcase>
         <testcase classname="src/features/review/components/StructureEditor.test.tsx" name="editor de la estructura &gt; en verdadero o falso se elige si cada enunciado es verdadero" time="0.0023426">
@@ -715,7 +715,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/review/components/StructureEditor.test.tsx" name="editor de la estructura &gt; con una solicitud en curso los campos quedan desactivados" time="0.005115">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/components/VerificationBadge.test.tsx" timestamp="2026-12-10T02:37:00.921Z" hostname="DESKTOP-UARS5B2" tests="7" failures="0" errors="0" skipped="0" time="0.0411225">
+    <testsuite name="src/features/review/components/VerificationBadge.test.tsx" timestamp="2026-12-10T02:37:00.921Z" hostname="&lt;equipo&gt;" tests="7" failures="0" errors="0" skipped="0" time="0.0411225">
         <testcase classname="src/features/review/components/VerificationBadge.test.tsx" name="insignia de verificación &gt; muestra el estado vigente sin botones" time="0.0216061">
         </testcase>
         <testcase classname="src/features/review/components/VerificationBadge.test.tsx" name="insignia de verificación &gt; muestra el motivo y el botón para reintentar una comprobación pendiente" time="0.0032447">
@@ -731,7 +731,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/review/components/VerificationBadge.test.tsx" name="insignia de verificación &gt; en modo compacto muestra solo la etiqueta en un span sin botones anidados" time="0.0031442">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/model/citations.test.ts" timestamp="2026-12-10T02:37:00.923Z" hostname="DESKTOP-UARS5B2" tests="3" failures="0" errors="0" skipped="0" time="0.0079232">
+    <testsuite name="src/features/review/model/citations.test.ts" timestamp="2026-12-10T02:37:00.923Z" hostname="&lt;equipo&gt;" tests="3" failures="0" errors="0" skipped="0" time="0.0079232">
         <testcase classname="src/features/review/model/citations.test.ts" name="extractCitedFragments &gt; asigna etiquetas F1, F2… según el orden de citas y recorta extractos a 300 caracteres" time="0.0039692">
         </testcase>
         <testcase classname="src/features/review/model/citations.test.ts" name="extractCitedFragments &gt; oculta documentName cuando contiene Wikipedia y usa el dominio o «Fuente web»" time="0.0006016">
@@ -739,7 +739,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/review/model/citations.test.ts" name="extractCitedFragments &gt; ignora URLs no http/https" time="0.0002377">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/model/mediaView.test.ts" timestamp="2026-12-10T02:37:00.926Z" hostname="DESKTOP-UARS5B2" tests="7" failures="0" errors="0" skipped="0" time="0.0121683">
+    <testsuite name="src/features/review/model/mediaView.test.ts" timestamp="2026-12-10T02:37:00.926Z" hostname="&lt;equipo&gt;" tests="7" failures="0" errors="0" skipped="0" time="0.0121683">
         <testcase classname="src/features/review/model/mediaView.test.ts" name="multimedia invalidada (REV-C8) &gt; sin multimedia invalidada no hay aviso" time="0.0033006">
         </testcase>
         <testcase classname="src/features/review/model/mediaView.test.ts" name="multimedia invalidada (REV-C8) &gt; avisa que el archivo ya no se usa y ofrece generarlo de nuevo" time="0.0035344">
@@ -755,7 +755,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/review/model/mediaView.test.ts" name="multimedia invalidada (REV-C8) &gt; si el servicio no pudo generarlo, el aviso sigue y se informa" time="0.0004034">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/model/regenerationPolling.test.ts" timestamp="2026-12-10T02:37:00.927Z" hostname="DESKTOP-UARS5B2" tests="6" failures="0" errors="0" skipped="0" time="0.0159385">
+    <testsuite name="src/features/review/model/regenerationPolling.test.ts" timestamp="2026-12-10T02:37:00.927Z" hostname="&lt;equipo&gt;" tests="6" failures="0" errors="0" skipped="0" time="0.0159385">
         <testcase classname="src/features/review/model/regenerationPolling.test.ts" name="esperar una regeneración en segundo plano (D10) &gt; consulta el estado mientras sigue en curso y devuelve el resultado al terminar" time="0.0072391">
         </testcase>
         <testcase classname="src/features/review/model/regenerationPolling.test.ts" name="esperar una regeneración en segundo plano (D10) &gt; un fallo termina la espera con su motivo" time="0.0009085">
@@ -769,7 +769,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/review/model/regenerationPolling.test.ts" name="avisos de la regeneración en segundo plano &gt; si falla, con el motivo de Generación (REV-C13)" time="0.0003356">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/model/regenerationView.test.ts" timestamp="2026-12-10T02:37:00.929Z" hostname="DESKTOP-UARS5B2" tests="8" failures="0" errors="0" skipped="0" time="0.054594">
+    <testsuite name="src/features/review/model/regenerationView.test.ts" timestamp="2026-12-10T02:37:00.929Z" hostname="&lt;equipo&gt;" tests="8" failures="0" errors="0" skipped="0" time="0.054594">
         <testcase classname="src/features/review/model/regenerationView.test.ts" name="cuándo se ofrece regenerar (REV-C12) &gt; en un recurso pendiente o aprobado, sin cambios sin guardar" time="0.0052501">
         </testcase>
         <testcase classname="src/features/review/model/regenerationView.test.ts" name="cuándo se ofrece regenerar (REV-C12) &gt; con cambios sin guardar no se ofrece, porque se regenera desde lo guardado" time="0.0007451">
@@ -787,7 +787,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/review/model/regenerationView.test.ts" name="si la regeneración falla (REV-C13) &gt; un conflicto de versión pide recargar" time="0.0019743">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/model/resource.test.ts" timestamp="2026-12-10T02:37:00.931Z" hostname="DESKTOP-UARS5B2" tests="12" failures="0" errors="0" skipped="0" time="0.0139722">
+    <testsuite name="src/features/review/model/resource.test.ts" timestamp="2026-12-10T02:37:00.931Z" hostname="&lt;equipo&gt;" tests="12" failures="0" errors="0" skipped="0" time="0.0139722">
         <testcase classname="src/features/review/model/resource.test.ts" name="estado de revisión &gt; muestra en español el estado de revisión del recurso" time="0.0041027">
         </testcase>
         <testcase classname="src/features/review/model/resource.test.ts" name="estado de verificación &gt; muestra en español los tres estados técnicos del contrato" time="0.0011061">
@@ -813,7 +813,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/review/model/resource.test.ts" name="etiquetas y fecha de aprobación &gt; formatea decidedAt cuando es una fecha válida y devuelve null si falta o es inválida" time="0.0007756">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/model/reviewEditor.test.ts" timestamp="2026-12-10T02:37:00.935Z" hostname="DESKTOP-UARS5B2" tests="44" failures="0" errors="0" skipped="0" time="0.0398134">
+    <testsuite name="src/features/review/model/reviewEditor.test.ts" timestamp="2026-12-10T02:37:00.935Z" hostname="&lt;equipo&gt;" tests="44" failures="0" errors="0" skipped="0" time="0.0398134">
         <testcase classname="src/features/review/model/reviewEditor.test.ts" name="edición de un recurso &gt; editar el texto marca el borrador como editado sin tocar lo guardado" time="0.0024735">
         </testcase>
         <testcase classname="src/features/review/model/reviewEditor.test.ts" name="edición de un recurso &gt; cambiar el texto de una alternativa la marca como editada; cambiar solo la decisión no" time="0.0012858">
@@ -903,7 +903,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/review/model/reviewEditor.test.ts" name="T014 y F3: validación de modelos y errores de regeneración &gt; afterSaveFailure con otro error de API conserva el mensaje original y staleDocuments null" time="0.0002081">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/model/reviewList.test.ts" timestamp="2026-12-10T02:37:00.950Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.018765">
+    <testsuite name="src/features/review/model/reviewList.test.ts" timestamp="2026-12-10T02:37:00.950Z" hostname="&lt;equipo&gt;" tests="5" failures="0" errors="0" skipped="0" time="0.018765">
         <testcase classname="src/features/review/model/reviewList.test.ts" name="lista de recursos en revisión &gt; muestra carga, vacío y error con mensajes para el docente" time="0.0078244">
         </testcase>
         <testcase classname="src/features/review/model/reviewList.test.ts" name="lista de recursos en revisión &gt; una sesión vencida se distingue para devolver al docente al acceso" time="0.0015893">
@@ -915,7 +915,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/review/model/reviewList.test.ts" name="lista de recursos en revisión &gt; encuentra la versión vigente de un recurso al recargarlo después de un conflicto" time="0.0026687">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/model/reviewSections.test.ts" timestamp="2026-12-10T02:37:00.955Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.0163">
+    <testsuite name="src/features/review/model/reviewSections.test.ts" timestamp="2026-12-10T02:37:00.955Z" hostname="&lt;equipo&gt;" tests="5" failures="0" errors="0" skipped="0" time="0.0163">
         <testcase classname="src/features/review/model/reviewSections.test.ts" name="reviewSections &gt; define las tres secciones en orden con su apertura inicial correcta" time="0.0094476">
         </testcase>
         <testcase classname="src/features/review/model/reviewSections.test.ts" name="reviewSections &gt; agrupa por estado y ordena por etapa y luego por fecha de creación" time="0.0013136">
@@ -927,7 +927,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/review/model/reviewSections.test.ts" name="reviewSections &gt; closeSectionCards no pliega tarjetas con cambios sin guardar" time="0.0005888">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/model/structureEditor.test.ts" timestamp="2026-12-10T02:37:00.956Z" hostname="DESKTOP-UARS5B2" tests="15" failures="0" errors="0" skipped="0" time="0.023133">
+    <testsuite name="src/features/review/model/structureEditor.test.ts" timestamp="2026-12-10T02:37:00.956Z" hostname="&lt;equipo&gt;" tests="15" failures="0" errors="0" skipped="0" time="0.023133">
         <testcase classname="src/features/review/model/structureEditor.test.ts" name="qué se edita en cada tipo &gt; los recursos de texto y las preguntas no tienen estructura" time="0.0033587">
         </testcase>
         <testcase classname="src/features/review/model/structureEditor.test.ts" name="qué se edita en cada tipo &gt; el mapa conceptual tiene la idea central y al menos 3 conceptos" time="0.0045223">
@@ -959,7 +959,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/review/model/structureEditor.test.ts" name="estructura incompleta (la misma regla del servidor) &gt; con la estructura incompleta no se guarda ni se aprueba; un recurso de texto no tiene esta regla" time="0.0008788">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/model/verificationView.test.ts" timestamp="2026-12-10T02:37:00.960Z" hostname="DESKTOP-UARS5B2" tests="5" failures="0" errors="0" skipped="0" time="0.0156423">
+    <testsuite name="src/features/review/model/verificationView.test.ts" timestamp="2026-12-10T02:37:00.960Z" hostname="&lt;equipo&gt;" tests="5" failures="0" errors="0" skipped="0" time="0.0156423">
         <testcase classname="src/features/review/model/verificationView.test.ts" name="qué muestra la insignia de verificación &gt; vigente: solo el estado, sin motivo ni acción" time="0.0049777">
         </testcase>
         <testcase classname="src/features/review/model/verificationView.test.ts" name="qué muestra la insignia de verificación &gt; pendiente con copia completa: motivo y «Reintentar comprobación» (REV-C3)" time="0.0008564">
@@ -971,7 +971,7 @@ Warning: useLayoutEffect does nothing on the server, because its effect cannot b
         <testcase classname="src/features/review/model/verificationView.test.ts" name="qué muestra la insignia de verificación &gt; sin verificación todavía: se comprobará al guardar" time="0.0026027">
         </testcase>
     </testsuite>
-    <testsuite name="src/features/review/pages/ReviewPage.test.tsx" timestamp="2026-12-10T02:37:00.961Z" hostname="DESKTOP-UARS5B2" tests="10" failures="0" errors="0" skipped="0" time="0.0608933">
+    <testsuite name="src/features/review/pages/ReviewPage.test.tsx" timestamp="2026-12-10T02:37:00.961Z" hostname="&lt;equipo&gt;" tests="10" failures="0" errors="0" skipped="0" time="0.0608933">
         <testcase classname="src/features/review/pages/ReviewPage.test.tsx" name="pestaña de revisión &gt; mientras carga muestra el aviso de carga" time="0.0146943">
         </testcase>
         <testcase classname="src/features/review/pages/ReviewPage.test.tsx" name="pestaña de revisión &gt; no muestra textos de proveedores ni del modelo 5E" time="0.0010763">

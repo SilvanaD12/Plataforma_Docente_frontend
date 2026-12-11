@@ -32,7 +32,7 @@
       77 |
       78 |   const quantity = page.locator('select[name="quantity"]');
       79 |   await expect(quantity).toHaveValue('2');
-        at E:\Juan_Ciclo_2026\tallerintegrador\Plataforma_Docente_frontend\e2e\real\generation-chat.spec.ts:76:76
+        at <repo-frontend>\e2e\real\generation-chat.spec.ts:76:76
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     ..\test-results\generation-chat-T072-inter-c5ca2--pedido-en-la-unidad-activa-real-backend\test-failed-1.png
@@ -84,7 +84,7 @@
       101 |
       102 |   // Exportación: descargar el Moodle XML desde la interfaz.
       103 |   await tabs.getByRole('link', { name: 'Exportación' }).click();
-        at E:\Juan_Ciclo_2026\tallerintegrador\Plataforma_Docente_frontend\e2e\real\moodle-export.spec.ts:100:61
+        at <repo-frontend>\e2e\real\moodle-export.spec.ts:100:61
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     ..\test-results\moodle-export-de-la-cuenta-2436d-on-el-validador-del-backend-real-backend\test-failed-1.png

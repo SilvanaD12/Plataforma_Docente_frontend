@@ -37,7 +37,7 @@ The `/courses` captures show session verification in progress. Those scores desc
 
 ## Production audit — new .tech domain (December 12, 2026)
 
-Measured on `https://plataformadocente.tech` on December 12, 2026, between 07:26 and 07:34 Lima time. Chrome on Windows, Lighthouse 13.5.0, navigation mode, simulated throttling, desktop and mobile. The eight JSON reports supplied by the tester are the source of the figures below; some earlier screenshots correspond to separate runs. Requested and final URLs match for every report, with no runtime errors or run warnings. The protected pages were reached with an authenticated session; the original final screenshots were inspected to confirm the requested views. The public extracts do not establish that every dynamic component was rendered at the time of every measured metric.
+Measured on `https://plataformadocente.tech` on December 12, 2026, between 07:26:32 and 07:34:55 Lima time (UTC-5). Chrome on Windows, Lighthouse 13.5.0, navigation mode, simulated throttling, desktop and mobile. The eight JSON reports supplied by the tester are the source of the figures below; some earlier screenshots correspond to separate runs. Requested and final URLs match for every report, with no runtime errors or run warnings. The protected pages were reached with an authenticated session; the original final screenshots were inspected to confirm the requested views. The public extracts do not establish that every dynamic component was rendered at the time of every measured metric.
 
 Download the [eight public JSON extracts](production-tech-20261212-public.zip). They retain original category scores and numerical audit values and record the original file SHA-256. Embedded screenshots, audit detail payloads and DOM snippets are omitted to protect account information; course and unit identifiers are replaced with route parameters. These are not complete Lighthouse viewer reports. The original reports are retained privately.
 
@@ -54,15 +54,23 @@ Download the [eight public JSON extracts](production-tech-20261212-public.zip). 
 
 ### Comparison with the historical .dev audit
 
-| Page | Mode | Performance .dev | Performance .tech | Difference (points) | LCP .dev (ms) | LCP .tech (ms) |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| /login | Desktop | 99 | 99 | +0 | 808 | 698 |
-| /login | Mobile | 98 | 98 | +0 | 1677 | 1804 |
-| /courses | Desktop | 100 | 99 | -1 | 550 | 715 |
-| /courses | Mobile | 99 | 99 | +0 | 1651 | 1792 |
-| Course unit overview | Desktop | 100 | 99 | -1 | 550 | 693 |
-| Course unit overview | Mobile | 99 | 99 | +0 | 1653 | 1797 |
-| /downloads | Desktop | 97 | 98 | +1 | 1181 | 1092 |
-| /downloads | Mobile | 95 | 93 | -2 | 2762 | 3002 |
+| Page | Mode | Performance .dev | Performance .tech | Difference (points) | LCP .dev (ms) | LCP .tech (ms) | LCP difference (ms) |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| /login | Desktop | 99 | 99 | 0 | 808 | 698 | -110 |
+| /login | Mobile | 98 | 98 | 0 | 1677 | 1804 | +127 |
+| /courses | Desktop | 100 | 99 | -1 | 550 | 715 | +165 |
+| /courses | Mobile | 99 | 99 | 0 | 1651 | 1792 | +141 |
+| Course unit overview | Desktop | 100 | 99 | -1 | 550 | 693 | +143 |
+| Course unit overview | Mobile | 99 | 99 | 0 | 1653 | 1797 | +144 |
+| /downloads | Desktop | 97 | 98 | +1 | 1181 | 1092 | -89 |
+| /downloads | Mobile | 95 | 93 | -2 | 2762 | 3002 | +240 |
 
-All eight audited combinations meet the QA-14 thresholds: desktop performance ≥ 90, mobile performance ≥ 80, accessibility ≥ 95, best practices ≥ 90, SEO ≥ 90. Desktop performance is 98–99; mobile performance is 93–99; accessibility is 98–100; best practices is 100; SEO is 91. TBT is 0 ms for every run. Mobile downloads has the highest LCP (~3.0 s), a potential optimization opportunity. These are individual lab measurements, not a controlled experiment; score variations cannot be attributed solely to the domain change. Historical local and .dev evidence remains unchanged.
+Positive LCP differences indicate a longer rendering time. LCP increased in six of the eight audited combinations and decreased in login Desktop and downloads Desktop.
+
+All eight audited combinations meet the QA-14 thresholds: desktop performance ≥ 90, mobile performance ≥ 80, accessibility ≥ 95, best practices ≥ 90, and SEO ≥ 90.
+
+Desktop performance ranges from 98 to 99 and mobile performance from 93 to 99. Accessibility ranges from 98 to 100, while best practices scored 100 and SEO scored 91 in all eight audits.
+
+TBT is 0 ms in all eight runs, including both downloads audits, as verified against the original Lighthouse JSON files. Downloads Mobile has the highest LCP (3002 ms), representing a potential optimization opportunity.
+
+These are individual lab measurements, not a controlled experiment. Variations cannot be attributed solely to the domain change. Historical local and .dev evidence remains unchanged.

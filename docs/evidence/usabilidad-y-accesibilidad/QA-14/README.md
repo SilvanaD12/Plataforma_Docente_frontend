@@ -34,3 +34,35 @@ The `/courses` captures show session verification in progress. Those scores desc
 ## GitHub Actions verification
 
 [Frontend CI #87](https://github.com/SilvanaD12/Plataforma_Docente_frontend/actions/runs/45534288286) passed on `main` on November 24, 2026, Lima time. The [frontend job](https://github.com/SilvanaD12/Plataforma_Docente_frontend/actions/runs/45534288286/job/138936962578) ran Lighthouse three times in desktop mode for both `/login` and `/registro` against the Vite preview build and published the [lighthouse-reports artifact](https://github.com/SilvanaD12/Plataforma_Docente_frontend/actions/runs/45534288286/artifacts/14986606383).
+
+## Production audit — new .tech domain (December 12, 2026)
+
+Measured on `https://plataformadocente.tech` on December 12, 2026, between 07:26 and 07:34 Lima time. Chrome on Windows, Lighthouse 13.5.0, navigation mode, simulated throttling, desktop and mobile. The eight JSON reports supplied by the tester are the source of the figures below; some earlier screenshots correspond to separate runs. Requested and final URLs match for every report, with no runtime errors or run warnings. The protected pages were reached with an authenticated session; the original final screenshots were inspected to confirm the requested views. The public extracts do not establish that every dynamic component was rendered at the time of every measured metric.
+
+Download the [eight public JSON extracts](production-tech-20261212-public.zip). They retain original category scores and numerical audit values and record the original file SHA-256. Embedded screenshots, audit detail payloads and DOM snippets are omitted to protect account information; course and unit identifiers are replaced with route parameters. These are not complete Lighthouse viewer reports. The original reports are retained privately.
+
+| Page | Mode | Performance | Accessibility | Best practices | SEO | FCP (ms) | LCP (ms) | TBT (ms) | CLS | Speed Index (ms) | Pass |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| /login | Desktop | 99 | 100 | 100 | 91 | 698 | 698 | 0 | 0.0119 | 698 | Yes |
+| /login | Mobile | 98 | 100 | 100 | 91 | 1804 | 1804 | 0 | 0.0000 | 1804 | Yes |
+| /courses | Desktop | 99 | 100 | 100 | 91 | 715 | 715 | 0 | 0.0093 | 715 | Yes |
+| /courses | Mobile | 99 | 100 | 100 | 91 | 1792 | 1792 | 0 | 0.0000 | 1792 | Yes |
+| Course unit overview | Desktop | 99 | 100 | 100 | 91 | 693 | 693 | 0 | 0.0093 | 838 | Yes |
+| Course unit overview | Mobile | 99 | 100 | 100 | 91 | 1797 | 1797 | 0 | 0.0000 | 1797 | Yes |
+| /downloads | Desktop | 98 | 98 | 100 | 91 | 700 | 1092 | 0 | 0.0093 | 700 | Yes |
+| /downloads | Mobile | 93 | 98 | 100 | 91 | 1808 | 3002 | 0 | 0.0000 | 1808 | Yes |
+
+### Comparison with the historical .dev audit
+
+| Page | Mode | Performance .dev | Performance .tech | Difference (points) | LCP .dev (ms) | LCP .tech (ms) |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| /login | Desktop | 99 | 99 | +0 | 808 | 698 |
+| /login | Mobile | 98 | 98 | +0 | 1677 | 1804 |
+| /courses | Desktop | 100 | 99 | -1 | 550 | 715 |
+| /courses | Mobile | 99 | 99 | +0 | 1651 | 1792 |
+| Course unit overview | Desktop | 100 | 99 | -1 | 550 | 693 |
+| Course unit overview | Mobile | 99 | 99 | +0 | 1653 | 1797 |
+| /downloads | Desktop | 97 | 98 | +1 | 1181 | 1092 |
+| /downloads | Mobile | 95 | 93 | -2 | 2762 | 3002 |
+
+All eight audited combinations meet the QA-14 thresholds: desktop performance ≥ 90, mobile performance ≥ 80, accessibility ≥ 95, best practices ≥ 90, SEO ≥ 90. Desktop performance is 98–99; mobile performance is 93–99; accessibility is 98–100; best practices is 100; SEO is 91. TBT is 0 ms for every run. Mobile downloads has the highest LCP (~3.0 s), a potential optimization opportunity. These are individual lab measurements, not a controlled experiment; score variations cannot be attributed solely to the domain change. Historical local and .dev evidence remains unchanged.

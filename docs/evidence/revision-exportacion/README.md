@@ -38,16 +38,16 @@ Diagnóstico probable: las dos pruebas quedaron desfasadas respecto de la interf
 están el estado de la página (`error-context.md`) y la captura de cada fallo. Las trazas no se copiaron porque
 registran la contraseña generada para la cuenta de prueba.
 
-**La corrección de estas dos pruebas se trata en un PR aparte** (rama `test/fix-real-backend-e2e`). Este PR solo
+**La corrección de estas dos pruebas se trata en el PR #47** (rama `test/fix-real-backend-e2e`). Este PR solo
 guarda la ejecución del 9 de diciembre con sus dos fallos; en las salidas solo se anonimizaron rutas (ver abajo).
 
-Las dos pruebas se corrigieron en el PR #47: ver la [corrida del 11/12/2026](#corrida-del-11122026), con 2 de 2.
+Las dos pruebas se actualizaron a la interfaz actual en el PR #47; la nueva corrida da 2 de 2 (ver «Corrida del 11/12/2026»).
 
 ## Corrida del 11/12/2026
 
 Nueva ejecución de las dos pruebas de Playwright con backend real (`e2e/real/`), después de actualizarlas a la interfaz
-actual. Rama `test/fix-real-backend-e2e`, sobre `main` en `dc30a66`, con los cambios de las dos pruebas aplicados (después
-quedaron en el commit `8df8d44`). No se cambió código de la aplicación.
+actual. Rama `test/fix-real-backend-e2e`, sobre `main` en `dc30a66`, con los cambios de las dos pruebas todavía sin
+commit. No se cambió código de la aplicación.
 
 | Suite | Resultado | Salida |
 |---|---|---|

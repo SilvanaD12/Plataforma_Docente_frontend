@@ -101,10 +101,10 @@ describe('RichTextEditor con editor activo', () => {
     const html = renderToStaticMarkup(
       <RichTextEditor testEditor={mockEditor} valueText="Texto" onChange={() => {}} />,
     );
-    expect(html).toContain('aria-label="Negrita"');
-    expect(html).toContain('aria-label="Cursiva"');
-    expect(html).toContain('aria-label="Subrayado"');
-    expect(html).toContain('aria-label="Tachado"');
+    expect(html).toContain('aria-label="B - Negrita"');
+    expect(html).toContain('aria-label="I - Cursiva"');
+    expect(html).toContain('aria-label="U - Subrayado"');
+    expect(html).toContain('aria-label="S - Tachado"');
     expect(html).toContain('aria-label="H1, título 1"');
     expect(html).toContain('aria-label="H2, título 2"');
     expect(html).toContain('aria-label="H3, título 3"');

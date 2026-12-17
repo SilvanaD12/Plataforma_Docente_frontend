@@ -162,7 +162,7 @@ export function RichTextEditor({
         <button
           type="button"
           className={`rich-editor__btn ${editor.isActive('bold') ? 'is-active' : ''}`}
-          aria-label="Negrita"
+          aria-label="B - Negrita"
           aria-pressed={editor.isActive('bold')}
           disabled={disabled}
           onClick={() => editor.chain().focus().toggleBold().run()}
@@ -172,7 +172,7 @@ export function RichTextEditor({
         <button
           type="button"
           className={`rich-editor__btn ${editor.isActive('italic') ? 'is-active' : ''}`}
-          aria-label="Cursiva"
+          aria-label="I - Cursiva"
           aria-pressed={editor.isActive('italic')}
           disabled={disabled}
           onClick={() => editor.chain().focus().toggleItalic().run()}
@@ -182,7 +182,7 @@ export function RichTextEditor({
         <button
           type="button"
           className={`rich-editor__btn ${editor.isActive('underline') ? 'is-active' : ''}`}
-          aria-label="Subrayado"
+          aria-label="U - Subrayado"
           aria-pressed={editor.isActive('underline')}
           disabled={disabled}
           onClick={() => editor.chain().focus().toggleUnderline().run()}
@@ -192,7 +192,7 @@ export function RichTextEditor({
         <button
           type="button"
           className={`rich-editor__btn ${editor.isActive('strike') ? 'is-active' : ''}`}
-          aria-label="Tachado"
+          aria-label="S - Tachado"
           aria-pressed={editor.isActive('strike')}
           disabled={disabled}
           onClick={() => editor.chain().focus().toggleStrike().run()}

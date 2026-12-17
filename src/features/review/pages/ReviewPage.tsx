@@ -393,9 +393,9 @@ export function ReviewPageContent({
       )}
       {grouped && state.status === 'ready' && state.resources.length > 0 && (
         <div className="stack stack--loose">
-          <p className="review-summary-bar" aria-label="Resumen de recursos por estado">
+          <div className="review-summary-bar" role="group" aria-label="Resumen de recursos por estado">
             Pendientes ({grouped.pendiente.length}) · Aprobados ({grouped.aprobado.length}) · Descartados ({grouped.descartado.length})
-          </p>
+          </div>
 
           {grouped.pendiente.length === 0 && grouped.aprobado.length > 0 && (
             <div ref={allReviewedRef} tabIndex={-1} className="alert review-all-done" role="status">

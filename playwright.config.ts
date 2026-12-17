@@ -31,11 +31,17 @@ export default defineConfig({
   projects: [
     { name: 'chromium', testIgnore: /[\\/]real[\\/]/, use: { ...devices['Desktop Chrome'], launchOptions: { executablePath: chromiumExecutable } } },
     {
-      name: 'real-backend',
-      testDir: './e2e/real',
-      timeout: 240_000,
-      use: { ...devices['Desktop Chrome'] },
-    },
+     name: 'real-backend',
+     testDir: './e2e/real',
+     timeout: 240_000,
+     use: {
+        ...devices['Desktop Chrome'],
+        viewport: { width: 1440, height: 900 },
+        video: 'on',
+        trace: 'on',
+        launchOptions: { slowMo: 250 },
+  },
+},
   ],
   webServer: externalBaseUrl
     ? undefined

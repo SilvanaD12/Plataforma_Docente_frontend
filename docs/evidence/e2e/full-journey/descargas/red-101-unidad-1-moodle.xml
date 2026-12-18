@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category"><category><text>$course$/top/RED-101 · Unidad 1/Nivel 2 · Intermedio</text></category><info format="html"><text><![CDATA[<p>Cada pregunta vale 20 puntos.</p>]]></text></info><idnumber></idnumber></question>
+  <question type="multichoice">
+    <name><text>Concepto clave 1: Capa de transporte</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Según el material de la unidad, ¿qué término completa correctamente la siguiente afirmación?</p><p>«En el primer paso, el cliente envía un segmento con el indicador SYN activado y un número de secuencia ________.»</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Para repasar: En el primer paso, el cliente envía un segmento con el indicador SYN activado y un número de secuencia inicial aleatorio.</p>]]></text></generalfeedback>
+    <defaultgrade>20.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Respuesta correcta.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text><![CDATA[<p>Respuesta parcialmente correcta.</p>]]></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Respuesta incorrecta.</p>]]></text></incorrectfeedback>
+    <shownumcorrect/>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>inicial aleatorio</p>]]></text>
+      <feedback format="html"><text><![CDATA[<p>Correcto. El material lo afirma así: «En el primer paso, el cliente envía un segmento con el indicador SYN activado y un número de secuencia inicial aleatorio.»</p>]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>control de congestión</p>]]></text>
+      <feedback format="html"><text><![CDATA[<p>Incorrecto. «control de congestión» aparece en el material, pero con otro sentido. La afirmación original es: «En el primer paso, el cliente envía un segmento con el indicador SYN activado y un número de secuencia inicial aleatorio.»</p>]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>suma de verificación</p>]]></text>
+      <feedback format="html"><text><![CDATA[<p>Incorrecto. «suma de verificación» aparece en el material, pero con otro sentido. La afirmación original es: «En el primer paso, el cliente envía un segmento con el indicador SYN activado y un número de secuencia inicial aleatorio.»</p>]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>puerto de destino</p>]]></text>
+      <feedback format="html"><text><![CDATA[<p>Incorrecto. «puerto de destino» aparece en el material, pero con otro sentido. La afirmación original es: «En el primer paso, el cliente envía un segmento con el indicador SYN activado y un número de secuencia inicial aleatorio.»</p>]]></text></feedback>
+    </answer>
+  </question>
+</quiz>

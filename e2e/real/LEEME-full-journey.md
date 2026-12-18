@@ -1,190 +1,87 @@
-# Recorrido completo: cómo correrlo
+# Recorrido completo del docente (`full-journey.spec.ts`)
 
-Una corrida produce el video del end-to-end, las 31 capturas del documento de
-caja negra y un índice CSV con fecha y commit de cada captura.
-
-## 1. Qué es `playwright.config.ts` y qué hay que tocarle
-
-Es el archivo de configuración de Playwright. Está en la **raíz del repositorio
-del frontend**, al lado de `package.json`. Playwright lo lee solo cada vez que
-corres una prueba: ahí dentro está contra qué navegador corre, contra qué URL,
-y si graba video o no.
-
-Dentro tiene una lista llamada `projects`. Cada «proyecto» es una forma distinta
-de correr las mismas pruebas. **Tu repositorio ya tiene uno que se llama `real-backend`.** Lo comprobé en tu
-`playwright.config.ts`: existe, tiene `testDir: './e2e/real'` y un timeout de
-240 segundos. No hay que crearlo, solo añadirle cuatro líneas.
-
-Por eso el script va en `e2e/real/full-journey.spec.ts` y no en `e2e/`: el
-proyecto `chromium` ignora todo lo que esté bajo `real/`, y el proyecto
-`real-backend` solo mira esa carpeta.
-
-### Cómo encontrarlo
-
-```
-cd <carpeta del frontend>
-code playwright.config.ts
-```
-
-Si no se abre, búscalo con `dir playwright.config.*` en Windows. Puede llamarse
-`.ts` o `.js`; da igual, el cambio es el mismo.
-
-### Qué vas a ver
-
-Busca el bloque `projects: [` y dentro de él la entrada cuyo `name` sea
-`"real-backend"`. Se parecerá a esto:
-
-```ts
-projects: [
-  { name: "chromium", use: { ...devices["Desktop Chrome"] } },
-  {
-    name: "real-backend",
-    use: {
-      ...devices["Desktop Chrome"],
-      baseURL: "http://localhost:5173",
-    },
-  },
-],
-```
-
-### Qué le añades
-
-Dentro de `use:` de **ese** proyecto, pega estas cuatro líneas. No borres lo que
-ya está:
-
-```ts
-      viewport: { width: 1440, height: 900 },
-      video: "on",
-      trace: "on",
-      launchOptions: { slowMo: 250 },
-```
-
-Queda así:
-
-```ts
-  {
-    name: "real-backend",
-    use: {
-      ...devices["Desktop Chrome"],
-      baseURL: "http://localhost:5173",
-      viewport: { width: 1440, height: 900 },
-      video: "on",
-      trace: "on",
-      launchOptions: { slowMo: 250 },
-    },
-  },
-```
-
-Cuida las comas: cada línea termina en coma, y la última antes del `}` también
-puede llevarla. Si te equivocas, Playwright te lo dice al arrancar con un error
-de sintaxis en esa línea.
-
-### Para qué sirve cada una
-
-| Línea | Qué hace |
-| --- | --- |
-| `viewport` | Fija el tamaño de la ventana para que las 31 capturas salgan todas iguales |
-| `video: "on"` | **Graba la corrida.** De aquí sale el video del end-to-end que falta. No tienes que grabar la pantalla aparte |
-| `trace: "on"` | Guarda un registro que te deja ver paso a paso qué pasó si algo falla |
-| `slowMo: 250` | Hace que el navegador vaya un cuarto de segundo más lento por acción. Solo afecta al video: sin esto la corrida va tan rápido que no se ve nada |
-
-### Si no encuentras el proyecto `real-backend`
-
-Entonces añade la entrada entera dentro de `projects: [ ... ]`, separada por
-coma de la anterior:
-
-```ts
-  {
-    name: "real-backend",
-    use: {
-      ...devices["Desktop Chrome"],
-      baseURL: process.env.E2E_BASE_URL ?? "http://localhost:5173",
-      viewport: { width: 1440, height: 900 },
-      video: "on",
-      trace: "on",
-      screenshot: "off",
-      launchOptions: { slowMo: 250 },
-    },
-  },
-```
-
-`screenshot: "off"` está a propósito: las capturas las toma el script con su
-numeración, y si Playwright también las toma por su cuenta se mezclan con las
-tuyas.
-
-### Cómo compruebas que quedó bien
-
-```
-npx playwright test --list --project=real-backend
-```
-
-Si lista las pruebas sin error, la configuración está bien escrita. Si da un
-error de sintaxis, es una coma.
-
-## 2. Preparar los dos archivos de prueba
-
-```
-mkdir -p e2e/fixtures
-# una imagen cualquiera, para el caso de tipo no permitido
-cp <cualquier>.jpg e2e/fixtures/imagen.jpg
-# un PDF de más de 25 MB, para el 413
-```
-
-## 3. Ajustar `e2e/selectores.ts`
-
-Es el único archivo que depende de cómo está escrito el frontend hoy. Si un
-componente ya tiene `data-testid`, pon ese; si no, deja el texto visible.
-
-## 4. Levantar el backend real
-
-No la API simulada. Las capturas con datos simulados son justamente lo que el
-profesor observó.
-
-```
-docker compose -f backend/docker-compose.yml up -d --wait db
-docker compose -f backend/docker-compose.yml run --rm dbmate up
-LLM_TEMPERATURE=0 LLM_MODEL=gemini-3.5-flash-lite uvicorn platform5e.main:app --port 8000
-npm run dev   # en el frontend
-```
-
-`LLM_TEMPERATURE=0` importa: sin eso dos corridas dan textos distintos y la
-concordancia que el profesor mide se cae.
-
-## 5. Correr
-
-```
-git rev-parse --short HEAD     # déjalo visible antes de lanzar
-npm run test:e2e:real -- e2e/real/full-journey.spec.ts --workers=1
-```
-
-## 6. Qué queda y dónde
+Una sola corrida contra el **backend real** produce toda la evidencia de la
+prueba end-to-end y del documento de caja negra:
 
 | Qué | Dónde |
 | --- | --- |
-| 31 capturas numeradas | `docs/evidence/e2e/full-journey/capturas/` |
-| Índice con fecha y commit | `.../capturas/indice.csv` |
-| Archivos exportados | `docs/evidence/e2e/full-journey/descargas/` |
-| Video `.webm` | `test-results/` → subir a YouTube no listado |
-| Reporte HTML | `playwright-report/` |
+| 31 capturas numeradas (franja con la respuesta HTTP, el commit y la fecha) | `docs/evidence/e2e/full-journey/capturas/` |
+| Índice de capturas (respuesta, fecha, commit y nota de cada una) | `docs/evidence/e2e/full-journey/capturas/indice.csv` |
+| Archivos exportados (Moodle XML, SCORM 1.2 y HTML) | `docs/evidence/e2e/full-journey/descargas/` |
+| Casos que la interfaz no deja provocar, con la prueba de backend que los cubre | `docs/evidence/e2e/full-journey/pasos-no-alcanzados.md` |
+| Errores y avisos del navegador | `docs/evidence/e2e/full-journey/consola-navegador.log` |
+| Video y traza | `test-results/full-journey-…/video.webm` y `trace.zip` |
 
-## Lo que hay que mirar antes de darlo por bueno
+La corrida de referencia (17/12/2026, commit `07718cc`, `1 passed`) está
+versionada en esa carpeta, con su video en `video-recorrido-completo.webm`.
 
-**Las capturas 21 a 24 son casos de error que la interfaz quizá no deje
-alcanzar.** Plan no aprobado, versión vieja, evidencia obsoleta y tercer pedido
-activo se provocan fácil por API, pero si el frontend deshabilita el botón, no
-hay pantalla que capturar. Si pasa eso, documenta esos cuatro con la salida de
-las pruebas de backend que ya los cubren (CP-PLAN-06, CP-PLAN-07, CP-GEN-07) y
-dilo en el documento. Reemplazar la captura por la salida de pytest es
-correcto; inventar la pantalla, no.
+## Requisitos
 
-**La captura 17 tiene el mismo caso.** Si la interfaz ya filtra los tipos por
-modalidad, ese error solo existe por API.
+1. **Backend** en `http://127.0.0.1:8000`, contra PostgreSQL con la extensión
+   `vector` (local o Neon). En Windows, desde `Plataforma_Docente_backend/backend`:
 
-**El bloqueo del paso 06 dura 15 minutos.** Después de provocar el 429, el
-mismo correo no puede iniciar sesión. O esperas, o corres con
-`E2E_EMAIL_ALTERNO` apuntando a una segunda cuenta. Lo que elijas, déjalo
-escrito en el documento: el profesor va a repetir la corrida.
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File .\arrancar-backend.ps1
+   ```
 
-**La captura 26 es la más importante de todas.** Tiene que verse qué generador
-redactó, el modelo o las reglas. Si la interfaz no lo muestra hoy, hay que
-añadir ese aviso antes de correr: sin él no se puede defender el determinismo.
+   El script carga `backend/.env`, fija `LLM_PROVIDER=rules` y
+   `LLM_TEMPERATURE=0` (corrida reproducible), comprueba la conexión a la base
+   y arranca uvicorn. El backend **no lee `.env` por su cuenta**: sin
+   `DATABASE_URL` en el entorno usa SQLite (`demo.db`) sin avisar.
+
+2. **Frontend** en el puerto 5199, desde esta carpeta:
+
+   ```powershell
+   npm run dev -- --port 5199 --strictPort
+   ```
+
+3. **Navegadores de Playwright** instalados: `npx playwright install chromium`.
+
+## Correr
+
+Desde `Plataforma_Docente_frontend` (no desde el backend):
+
+```powershell
+$env:BACKEND_REPO_DIR="<ruta>\Plataforma_Docente_backend"
+npx playwright test e2e/real/full-journey.spec.ts --project=real-backend --workers=1
+```
+
+- Tarda de 3 a 8 minutos. Agrega `--headed` para ver el navegador.
+- En Windows, **no hagas clic dentro de las terminales** mientras corre: el
+  modo de edición rápida («Seleccionar» en el título) congela el proceso.
+- `BACKEND_REPO_DIR` apunta al repositorio del backend: de ahí sale el PDF de
+  prueba (`backend/evaluation/corpus_t067/protocolos_tcp_udp.pdf`).
+
+## Cómo funciona
+
+- **Cada corrida crea una cuenta nueva** (`docente.<aaaammddhhmm>@plataformadocente.test`)
+  y su propio curso, así que dos corridas no chocan. Para repetir una exacta:
+  `$env:RUN_ID="202612171800"`.
+- El bloqueo por intentos (429) se provoca con **otro correo**
+  (`bloqueo.<RUN_ID>@…`): el bloqueo es por correo e IP, y la cuenta de la
+  corrida queda libre.
+- **Los textos de la interfaz están en `e2e/selectores.ts`**, tomados del código
+  de `src/features/`. Si la interfaz cambia un texto, se corrige ahí.
+- `e2e/utils/evidencia.ts` dibuja la franja de cada captura y escribe el índice.
+- El camino principal (registro → curso → material → plan → generación →
+  revisión → exportación) **detiene la prueba si falla**. Los casos de error
+  que la interfaz no deja alcanzar **no la detienen**: se capturan con una nota
+  amarilla que lo explica y quedan en `pasos-no-alcanzados.md`.
+- La importación desde Wikipedia (captura 15) se hace **al final** a propósito:
+  su contenido cambia con el tiempo y, antes de generar, alteraría la evidencia.
+- Cada corrida borra las capturas y descargas de la anterior.
+
+## Si falla
+
+| Síntoma | Causa | Qué hacer |
+| --- | --- | --- |
+| `No encuentro el material …` | Falta `BACKEND_REPO_DIR` | Definirla como arriba |
+| El login responde 503 «No se pudo guardar ni consultar» | Backend en SQLite | Arrancarlo con `arrancar-backend.ps1` |
+| `Executable doesn't exist at …chrome.exe` | Se corrió desde el backend | Correr desde `Plataforma_Docente_frontend` |
+| Una sección «no cargó» | Vite recargando o error de la app | Ver `consola-navegador.log` y repetir |
+| La prueba no avanza y el título dice «Seleccionar» | Modo de edición rápida | `Esc` en esa terminal |
+
+## Documento de caja negra
+
+`docs/evidence/caja-negra/llenar_caja_negra.py`, en el repositorio del backend,
+rellena el documento con las capturas y el índice de una corrida nueva.

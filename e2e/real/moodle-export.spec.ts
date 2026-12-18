@@ -127,4 +127,50 @@ test('de la cuenta nueva a la descarga del Moodle XML, validado con el validador
   const answers = [...xml.matchAll(/<answer fraction="(\d+(?:\.\d+)?)"[^>]*>\s*<text><!\[CDATA\[(.*?)\]\]><\/text>/gs)];
   const right = answers.filter(([, fraction]) => Number(fraction) === 100).map(([, , text]) => text.replace(/<[^>]+>/g, '').trim());
   expect(right).toEqual([correct.trim()]);
+
+  // CP-REV-21 / REV-C9: verificar el historial antes de eliminar el curso.
+  await page.goto('/downloads');
+  await expect(page.getByRole('heading', { name: 'Mis descargas' })).toBeVisible();
+
+  const historyRow = page.getByRole('row').filter({
+    hasText: download.suggestedFilename(),
+  });
+
+  await expect(historyRow).toBeVisible();
+  await expect(historyRow).toContainText('Redes TA-002');
+  const originalHistory = await historyRow.getByRole('cell').allTextContents();
+
+  await testInfo.attach('CP-REV-21-01-historial-antes', {
+    body: await page.screenshot({ fullPage: true }),
+    contentType: 'image/png',
+  });
+
+  // Eliminar exclusivamente el curso creado por esta prueba.
+  await page.goto('/courses');
+  await page.getByRole('link', { name: 'Entrar al curso' }).click();
+  await expect(page.getByRole('heading', { name: 'Redes TA-002', exact: true })).toBeVisible();
+
+  await page.getByRole('button', { name: 'Eliminar curso', exact: true }).click();
+
+  const dialog = page.getByRole('dialog');
+  await expect(dialog).toBeVisible();
+
+  await testInfo.attach('CP-REV-21-02-confirmacion-eliminacion', {
+    body: await page.screenshot({ fullPage: true }),
+    contentType: 'image/png',
+  });
+
+  await dialog.getByRole('button', { name: 'Confirmar eliminación' }).click();
+  await expect(page.getByRole('heading', { name: 'Mis cursos', exact: true })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Entrar al curso' })).toHaveCount(0);
+
+  // El registro de descarga debe sobrevivir a la eliminación.
+  await page.goto('/downloads');
+  await expect(historyRow).toBeVisible();
+  await expect(historyRow.getByRole('cell')).toHaveText(originalHistory);
+
+  await testInfo.attach('CP-REV-21-03-historial-despues', {
+    body: await page.screenshot({ fullPage: true }),
+    contentType: 'image/png',
+  });
 });

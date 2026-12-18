@@ -61,3 +61,5 @@ El registro de exportacion permanece intacto tras eliminar el curso.
 ## Archivo exportado
 - [Moodle XML](ta002-unidad-1-moodle.xml)
 - SHA-256: A0E965A392BD7C189ABCFFF6929967352C241F503567D8D4B01629D6CB5CA6E5
+
+**Nota:** Las capturas 01 y 03 son idénticas a propósito: el historial no cambia tras eliminar el curso, que es justamente lo que verifica la prueba.
